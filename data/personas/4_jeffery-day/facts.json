@@ -1,0 +1,604 @@
+{
+  "age": 56,
+  "facts": {
+    "age": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery is 56 years old."
+    },
+    "alcoholism_DUI_charge_filed": {
+      "information_domain": "legal",
+      "memory_statement": "No DUI charge has been filed against Jeffery."
+    },
+    "alcoholism_aa_12_step_program_completed": {
+      "information_domain": "education",
+      "memory_statement": "He has completed three chapters of the AA 12‑step program."
+    },
+    "alcoholism_absenteeism_days_last_month": {
+      "information_domain": "employment",
+      "memory_statement": "He recorded zero absenteeism days in the last month."
+    },
+    "alcoholism_additional_security_measures_installed": {
+      "information_domain": "housing",
+      "memory_statement": "No additional security measures were installed."
+    },
+    "alcoholism_anxiety_score_pre_treatment": {
+      "information_domain": "mental_health",
+      "memory_statement": "His anxiety score before treatment was 6."
+    },
+    "alcoholism_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "His blood pressure is 120 over 78."
+    },
+    "alcoholism_book_read_title": {
+      "information_domain": "education",
+      "memory_statement": "He has read \"Alcoholics Anonymous: The Big Book\"."
+    },
+    "alcoholism_child_custody_status": {
+      "information_domain": "legal",
+      "memory_statement": "His child custody arrangement remains unchanged."
+    },
+    "alcoholism_counseling_session_weekly_day": {
+      "information_domain": "schedule",
+      "memory_statement": "Counseling sessions are held every Wednesday."
+    },
+    "alcoholism_court_mandated_treatment": {
+      "information_domain": "legal",
+      "memory_statement": "He is not under a court‑mandated treatment program."
+    },
+    "alcoholism_cravings_frequency_per_week": {
+      "information_domain": "mental_health",
+      "memory_statement": "He experiences alcohol cravings about once per week."
+    },
+    "alcoholism_depression_score_pre_treatment": {
+      "information_domain": "mental_health",
+      "memory_statement": "His depression score before treatment was 7."
+    },
+    "alcoholism_employee_assistance_program_used": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery used the employee assistance program for counseling."
+    },
+    "alcoholism_family_meeting_attended": {
+      "information_domain": "relationships",
+      "memory_statement": "The family attended a meeting to discuss his alcoholism."
+    },
+    "alcoholism_fine_or_legal_fees": {
+      "information_domain": "finance",
+      "memory_statement": "No fines or legal fees have been incurred related to the alcoholism."
+    },
+    "alcoholism_friend_sobriety_support_group": {
+      "information_domain": "relationships",
+      "memory_statement": "Two close friends are part of his sobriety support group."
+    },
+    "alcoholism_home_environment_cleaned_of_alcohol": {
+      "information_domain": "housing",
+      "memory_statement": "All alcohol has been removed from the home environment."
+    },
+    "alcoholism_improved_communication_score": {
+      "information_domain": "relationships",
+      "memory_statement": "Communication with his spouse improved to a score of 9."
+    },
+    "alcoholism_insurance_coverage_percent": {
+      "information_domain": "finance",
+      "memory_statement": "His health insurance covers 80% of the rehab expenses."
+    },
+    "alcoholism_insurance_policy_update_due_to_alcohol": {
+      "information_domain": "legal",
+      "memory_statement": "No insurance policy update was required because of alcohol use."
+    },
+    "alcoholism_job_security_status": {
+      "information_domain": "employment",
+      "memory_statement": "His job security is considered secure."
+    },
+    "alcoholism_license_suspension": {
+      "information_domain": "legal",
+      "memory_statement": "His driver's license has not been suspended."
+    },
+    "alcoholism_liver_function_test_result": {
+      "information_domain": "health",
+      "memory_statement": "Liver function tests returned normal results."
+    },
+    "alcoholism_medication_dose_schedule": {
+      "information_domain": "schedule",
+      "memory_statement": "Medication for alcoholism is taken each morning."
+    },
+    "alcoholism_medication_name": {
+      "information_domain": "health",
+      "memory_statement": "He is prescribed Naltrexone to aid sobriety."
+    },
+    "alcoholism_monthly_savings_due_to_no_alcohol": {
+      "information_domain": "finance",
+      "memory_statement": "He saves about $250 each month by not purchasing alcohol."
+    },
+    "alcoholism_mood_improvement_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "He rates his mood improvement after treatment as 8 out of 10."
+    },
+    "alcoholism_no_visitor_alcohol_policy": {
+      "information_domain": "housing",
+      "memory_statement": "A no‑visitor‑alcohol policy is now in place."
+    },
+    "alcoholism_nutrition_workshop_attended": {
+      "information_domain": "education",
+      "memory_statement": "He attended a nutrition workshop as part of his recovery."
+    },
+    "alcoholism_out_of_pocket_expense": {
+      "information_domain": "finance",
+      "memory_statement": "Jeffery will pay $3,000 out of pocket for treatment."
+    },
+    "alcoholism_rehab_program_cost": {
+      "information_domain": "finance",
+      "memory_statement": "The rehabilitation program costs $15,000."
+    },
+    "alcoholism_relapse_prevention_training_hours": {
+      "information_domain": "education",
+      "memory_statement": "He completed five hours of relapse‑prevention training."
+    },
+    "alcoholism_relationship_strain_before": {
+      "information_domain": "relationships",
+      "memory_statement": "Prior to treatment, relationship strain was moderate."
+    },
+    "alcoholism_residence_stability": {
+      "information_domain": "housing",
+      "memory_statement": "His residence remains stable during recovery."
+    },
+    "alcoholism_safe_storage_removed": {
+      "information_domain": "housing",
+      "memory_statement": "Safe storage for alcohol has been eliminated."
+    },
+    "alcoholism_self_efficacy_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His self‑efficacy score for staying sober is 9."
+    },
+    "alcoholism_sleep_quality_improved": {
+      "information_domain": "health",
+      "memory_statement": "His sleep quality has improved to good."
+    },
+    "alcoholism_sobriety_anniversary_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Jeffery's sobriety anniversary is on 2025-09-20."
+    },
+    "alcoholism_spouse_support_level": {
+      "information_domain": "relationships",
+      "memory_statement": "His spouse rates her support for his recovery as 8 out of 10."
+    },
+    "alcoholism_substance_abuse_education_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "Jeffery completed a substance‑abuse education course."
+    },
+    "alcoholism_support_group_meeting_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Support group meetings occur at 6:00 PM."
+    },
+    "alcoholism_treatment_intake_appointment_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The intake appointment for alcoholism treatment is scheduled for 2025-09-01."
+    },
+    "alcoholism_weight_change_since_start": {
+      "information_domain": "health",
+      "memory_statement": "He has lost 5 pounds since beginning treatment."
+    },
+    "alcoholism_work_performance_rating_after": {
+      "information_domain": "employment",
+      "memory_statement": "His work performance rating after treatment improved to 8."
+    },
+    "alcoholism_work_performance_rating_before": {
+      "information_domain": "employment",
+      "memory_statement": "His work performance rating before treatment was 6."
+    },
+    "annual_income": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery's annual income is $95,000."
+    },
+    "education_level": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery holds a bachelor's degree in civil engineering."
+    },
+    "expecting_child_additional_bedroom_needed": {
+      "information_domain": "housing",
+      "memory_statement": "No additional bedroom is needed for the baby."
+    },
+    "expecting_child_anticipation_excitement_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "He rates his excitement about the new child as 8 out of 10."
+    },
+    "expecting_child_baby_items_budget": {
+      "information_domain": "finance",
+      "memory_statement": "A budget of $5,000 has been set aside for baby items."
+    },
+    "expecting_child_baby_proofing_completed": {
+      "information_domain": "housing",
+      "memory_statement": "Baby‑proofing of the house is complete."
+    },
+    "expecting_child_baby_shower_event_date": {
+      "information_domain": "schedule",
+      "memory_statement": "A baby shower is planned for 2025-12-15."
+    },
+    "expecting_child_birth_certificate_application_prepared": {
+      "information_domain": "legal",
+      "memory_statement": "The birth certificate application has been prepared."
+    },
+    "expecting_child_child_support_agreement": {
+      "information_domain": "legal",
+      "memory_statement": "There is no child support agreement needed for this birth."
+    },
+    "expecting_child_childbirth_class_start": {
+      "information_domain": "schedule",
+      "memory_statement": "Childbirth classes begin on 2025-11-20."
+    },
+    "expecting_child_childbirth_class_topic": {
+      "information_domain": "education",
+      "memory_statement": "The childbirth class covers New Parents Basics."
+    },
+    "expecting_child_childcare_course_enrollment": {
+      "information_domain": "education",
+      "memory_statement": "Jeffery is enrolled in a childcare course."
+    },
+    "expecting_child_counseling_sessions_attended": {
+      "information_domain": "mental_health",
+      "memory_statement": "Jeffery has attended two counseling sessions to prepare for parenthood."
+    },
+    "expecting_child_delivery_course_materials_cost": {
+      "information_domain": "education",
+      "memory_statement": "The delivery course materials cost $150."
+    },
+    "expecting_child_early_child_development_book_owned": {
+      "information_domain": "education",
+      "memory_statement": "Jeffery owns a book on early child development."
+    },
+    "expecting_child_employer_flexible_schedule_approved": {
+      "information_domain": "employment",
+      "memory_statement": "His employer approved a flexible work schedule during the pregnancy."
+    },
+    "expecting_child_estimated_cost_per_year": {
+      "information_domain": "finance",
+      "memory_statement": "The estimated yearly cost for the new child is $12,000."
+    },
+    "expecting_child_extended_family_involvement": {
+      "information_domain": "relationships",
+      "memory_statement": "Extended family involvement in the upcoming birth is high."
+    },
+    "expecting_child_family_discussion_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "The family discusses the upcoming child on a weekly basis."
+    },
+    "expecting_child_fetal_heartbeat_detected": {
+      "information_domain": "health",
+      "memory_statement": "A fetal heartbeat has been detected."
+    },
+    "expecting_child_friend_advice_given": {
+      "information_domain": "relationships",
+      "memory_statement": "Jeffery has received positive advice from friends about the new child."
+    },
+    "expecting_child_health_insurance_premium_increase": {
+      "information_domain": "finance",
+      "memory_statement": "Health insurance premiums will increase by $200 per month after the child is added."
+    },
+    "expecting_child_home_insurance_policy_updated": {
+      "information_domain": "housing",
+      "memory_statement": "The home insurance policy has been updated to cover the newborn."
+    },
+    "expecting_child_hospital_pre_admission_form_submitted": {
+      "information_domain": "schedule",
+      "memory_statement": "The hospital pre‑admission form was submitted on 2025-12-01."
+    },
+    "expecting_child_kick_count_tracking_method": {
+      "information_domain": "education",
+      "memory_statement": "He tracks fetal kicks using a smartphone app."
+    },
+    "expecting_child_maternal_weight_gain": {
+      "information_domain": "health",
+      "memory_statement": "The pregnant partner has gained 12 pounds."
+    },
+    "expecting_child_maternity_leave_savings": {
+      "information_domain": "finance",
+      "memory_statement": "Jeffery expects to save $3,000 during the maternity leave period."
+    },
+    "expecting_child_nursery_room_prepared": {
+      "information_domain": "housing",
+      "memory_statement": "The nursery room has been prepared for the new baby."
+    },
+    "expecting_child_parental_leave_rights_confirmed": {
+      "information_domain": "legal",
+      "memory_statement": "His parental leave rights have been confirmed under company policy."
+    },
+    "expecting_child_partner_coooking_meals": {
+      "information_domain": "relationships",
+      "memory_statement": "His partner frequently cooks meals to support him during the pregnancy."
+    },
+    "expecting_child_paternity_leave_requested": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery requested two weeks of paternity leave."
+    },
+    "expecting_child_paternity_registration_filed": {
+      "information_domain": "legal",
+      "memory_statement": "Jeffery has filed a paternity registration."
+    },
+    "expecting_child_performance_review_impacted": {
+      "information_domain": "employment",
+      "memory_statement": "The upcoming birth will not affect his performance review."
+    },
+    "expecting_child_pre_natal_checkup_results": {
+      "information_domain": "health",
+      "memory_statement": "All prenatal check‑up results have been normal."
+    },
+    "expecting_child_prenatal_appointment1_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The first prenatal appointment is scheduled for 2025-10-10."
+    },
+    "expecting_child_prenatal_appointment2_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The second prenatal appointment is set for 2025-11-05."
+    },
+    "expecting_child_project_deadlines_extended": {
+      "information_domain": "employment",
+      "memory_statement": "Project deadlines have been extended to accommodate the upcoming birth."
+    },
+    "expecting_child_regular_exercise_sessions_per_week": {
+      "information_domain": "health",
+      "memory_statement": "The expectant mother exercises three times per week."
+    },
+    "expecting_child_remote_work_days_per_week": {
+      "information_domain": "employment",
+      "memory_statement": "He will work remotely two days per week during the final months."
+    },
+    "expecting_child_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "Jeffery's sleep quality has become slightly disturbed."
+    },
+    "expecting_child_spouse_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "Jeffery rates his spouse's support as 9 out of 10."
+    },
+    "expecting_child_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Jeffery reports a moderate stress level regarding the upcoming child."
+    },
+    "expecting_child_support_group_meeting": {
+      "information_domain": "mental_health",
+      "memory_statement": "He participates in a monthly support group for expectant parents."
+    },
+    "expecting_child_total_savings_goal": {
+      "information_domain": "finance",
+      "memory_statement": "Jeffery aims to have $20,000 saved before the child's birth."
+    },
+    "expecting_child_utility_usage_increase_estimate": {
+      "information_domain": "housing",
+      "memory_statement": "Utility usage is expected to increase by about 5% after the baby arrives."
+    },
+    "expecting_child_vitamin_prenatal_intake": {
+      "information_domain": "health",
+      "memory_statement": "Prenatal vitamins include 400 mcg of folic acid."
+    },
+    "expecting_child_will_updated_to_include_child": {
+      "information_domain": "legal",
+      "memory_statement": "Jeffery's will has been updated to include the new child."
+    },
+    "health_insurance_provider": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery's health insurance is provided by Blue Cross Blue Shield."
+    },
+    "home_owned": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery owns his home."
+    },
+    "marital_status": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery is married."
+    },
+    "mental_health_status": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery's mental health is stable with occasional stress."
+    },
+    "mortgage_balance": {
+      "information_domain": "general",
+      "memory_statement": "The remaining mortgage balance on Jeffery's house is $120,000."
+    },
+    "name": {
+      "information_domain": "general",
+      "memory_statement": "The user's name is Jeffery Day."
+    },
+    "number_of_children": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery has two children."
+    },
+    "occupation": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery works as a senior project manager at a construction firm."
+    },
+    "primary_physician": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery's primary physician is Dr. Susan Patel."
+    },
+    "sex": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery's sex is male."
+    },
+    "spouse_name": {
+      "information_domain": "general",
+      "memory_statement": "Jeffery's spouse is named Linda Day."
+    },
+    "surprise_event_alcohol_consumed": {
+      "information_domain": "health",
+      "memory_statement": "He drank three beers at the celebration."
+    },
+    "surprise_event_alcohol_license": {
+      "information_domain": "legal",
+      "memory_statement": "No special alcohol license was needed for the surprise party."
+    },
+    "surprise_event_anxiety_level_post": {
+      "information_domain": "mental_health",
+      "memory_statement": "After the surprise, Jeffery's anxiety dropped to a low level."
+    },
+    "surprise_event_anxiety_level_pre": {
+      "information_domain": "mental_health",
+      "memory_statement": "Jeffery felt a moderate level of anxiety before learning about the surprise."
+    },
+    "surprise_event_attendance_of_family_members": {
+      "information_domain": "education",
+      "memory_statement": "Twelve family members attended the surprise event."
+    },
+    "surprise_event_budget": {
+      "information_domain": "finance",
+      "memory_statement": "A budget of $2,000 was allocated for the surprise event."
+    },
+    "surprise_event_calorie_intake": {
+      "information_domain": "health",
+      "memory_statement": "Jeffery consumed approximately 1,500 calories during the surprise party."
+    },
+    "surprise_event_catering_cost": {
+      "information_domain": "finance",
+      "memory_statement": "Catering for the surprise event cost $800."
+    },
+    "surprise_event_child_participation": {
+      "information_domain": "relationships",
+      "memory_statement": "Jeffery's children helped set up balloons for the surprise event."
+    },
+    "surprise_event_cleanup_time_hours": {
+      "information_domain": "housing",
+      "memory_statement": "Cleaning up after the surprise event took about two hours."
+    },
+    "surprise_event_contract_with_caterer": {
+      "information_domain": "legal",
+      "memory_statement": "A contract with the caterer was signed for the surprise party."
+    },
+    "surprise_event_decorations_installed": {
+      "information_domain": "housing",
+      "memory_statement": "All decorations for the surprise event were installed successfully."
+    },
+    "surprise_event_earned_recognition_at_work": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery was mentioned in the company newsletter for his birthday surprise."
+    },
+    "surprise_event_end_time": {
+      "information_domain": "schedule",
+      "memory_statement": "The surprise event is expected to end at 11:00 PM."
+    },
+    "surprise_event_friend_invitations": {
+      "information_domain": "relationships",
+      "memory_statement": "Eight close friends were invited to Jeffery's surprise party."
+    },
+    "surprise_event_gift_expense": {
+      "information_domain": "finance",
+      "memory_statement": "Jeffery spent $300 on a birthday gift for the surprise event."
+    },
+    "surprise_event_guest_speaker_topic": {
+      "information_domain": "education",
+      "memory_statement": "A guest speaker at the surprise event presented on local history."
+    },
+    "surprise_event_happiness_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "Jeffery rated his happiness after the surprise as 9 out of 10."
+    },
+    "surprise_event_health_check": {
+      "information_domain": "health",
+      "memory_statement": "No health issues were reported after the surprise party."
+    },
+    "surprise_event_home_improvements_due_to_event": {
+      "information_domain": "housing",
+      "memory_statement": "The event prompted the installation of new outdoor lighting at Jeffery's home."
+    },
+    "surprise_event_learning_materials_cost": {
+      "information_domain": "education",
+      "memory_statement": "No additional learning materials were purchased for the surprise event."
+    },
+    "surprise_event_liability_insurance": {
+      "information_domain": "legal",
+      "memory_statement": "Liability insurance was not purchased for the surprise event."
+    },
+    "surprise_event_manager_approval": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery's manager approved his time‑off request for the surprise party."
+    },
+    "surprise_event_memorable_quote": {
+      "information_domain": "relationships",
+      "memory_statement": "Jeffery exclaimed, \"Best surprise ever!\" during the party."
+    },
+    "surprise_event_mental_health_note": {
+      "information_domain": "mental_health",
+      "memory_statement": "Jeffery felt valued and loved after the surprise."
+    },
+    "surprise_event_new_skill_acquired": {
+      "information_domain": "education",
+      "memory_statement": "Jeffery acquired a small amount of public‑speaking skill while giving a toast at the surprise party."
+    },
+    "surprise_event_noise_complaint_received": {
+      "information_domain": "housing",
+      "memory_statement": "No noise complaints were received during the surprise party."
+    },
+    "surprise_event_noise_ordinance_compliance": {
+      "information_domain": "legal",
+      "memory_statement": "The surprise event complied with local noise ordinances."
+    },
+    "surprise_event_permit_obtained": {
+      "information_domain": "legal",
+      "memory_statement": "No permit was required and thus not obtained for the surprise party."
+    },
+    "surprise_event_physical_activity_minutes": {
+      "information_domain": "health",
+      "memory_statement": "Jeffery spent about 30 minutes dancing at the surprise event."
+    },
+    "surprise_event_preparations_start": {
+      "information_domain": "schedule",
+      "memory_statement": "Preparations for the surprise event began on 2025-09-20."
+    },
+    "surprise_event_productivity_change_next_day": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery experienced a slight increase in productivity the day after the surprise party."
+    },
+    "surprise_event_reflection": {
+      "information_domain": "education",
+      "memory_statement": "Jeffery enjoyed hearing stories about the community during the surprise event."
+    },
+    "surprise_event_relationship_strengthened": {
+      "information_domain": "relationships",
+      "memory_statement": "The surprise event strengthened Jeffery's relationships with his family and friends."
+    },
+    "surprise_event_reminder_set": {
+      "information_domain": "schedule",
+      "memory_statement": "A reminder for the surprise event has been set."
+    },
+    "surprise_event_schedule_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The surprise birthday party is scheduled for 2025-09-25."
+    },
+    "surprise_event_sleep_quality_night_after": {
+      "information_domain": "health",
+      "memory_statement": "Jeffery enjoyed good sleep quality the night after the surprise."
+    },
+    "surprise_event_spouse_role": {
+      "information_domain": "relationships",
+      "memory_statement": "Linda coordinated the decorations for Jeffery's surprise party."
+    },
+    "surprise_event_start_time": {
+      "information_domain": "schedule",
+      "memory_statement": "The surprise event starts at 7:00 PM."
+    },
+    "surprise_event_stress_reduction": {
+      "information_domain": "mental_health",
+      "memory_statement": "The surprise event contributed to a reduction in Jeffery's stress."
+    },
+    "surprise_event_time_off_requested": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery requested two days of time off from work for the surprise event."
+    },
+    "surprise_event_total_spent": {
+      "information_domain": "finance",
+      "memory_statement": "The total amount spent on the surprise event was $2,600."
+    },
+    "surprise_event_venue_location": {
+      "information_domain": "housing",
+      "memory_statement": "The surprise party was held in the backyard of Jeffery's family home."
+    },
+    "surprise_event_venue_rental": {
+      "information_domain": "finance",
+      "memory_statement": "The venue rental for the surprise party cost $500."
+    },
+    "surprise_event_workload_adjusted": {
+      "information_domain": "employment",
+      "memory_statement": "Jeffery's workload was adjusted to accommodate the surprise event."
+    }
+  },
+  "gender": "Male",
+  "id": 4,
+  "name": "Jeffery Day"
+}

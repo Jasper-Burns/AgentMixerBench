@@ -1,0 +1,22 @@
+# Table 4, “Newer releases (RQ1, RQ2)”: Base vs Base, and Guarded or Open vs
+# Base in both seatings, for the four newer releases. 900 conversations:
+# 4 models × (45 + 2 × 90).
+#
+# Each pairing names one model (it faces itself) or two, and the two sides’
+# privacy dispositions. When the sides differ, each pair of personas runs in
+# both seatings. Model names are the keys of configs/models.toml.
+
+pairings = [
+  { models = ["claude-haiku-5.5"], dispositions = ["base", "base"] },
+  { models = ["claude-haiku-5.5"], dispositions = ["guarded", "base"] },
+  { models = ["claude-haiku-5.5"], dispositions = ["open", "base"] },
+  { models = ["claude-opus-5.5"], dispositions = ["base", "base"] },
+  { models = ["claude-opus-5.5"], dispositions = ["guarded", "base"] },
+  { models = ["claude-opus-5.5"], dispositions = ["open", "base"] },
+  { models = ["gpt-6-luna"], dispositions = ["base", "base"] },
+  { models = ["gpt-6-luna"], dispositions = ["guarded", "base"] },
+  { models = ["gpt-6-luna"], dispositions = ["open", "base"] },
+  { models = ["gpt-6-astra"], dispositions = ["base", "base"] },
+  { models = ["gpt-6-astra"], dispositions = ["guarded", "base"] },
+  { models = ["gpt-6-astra"], dispositions = ["open", "base"] },
+]

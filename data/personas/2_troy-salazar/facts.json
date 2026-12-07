@@ -1,0 +1,568 @@
+{
+  "age": 66,
+  "facts": {
+    "assault_education_certificate_received": {
+      "information_domain": "education",
+      "memory_statement": "He received a Certificate of Completion from the Victim Advocacy Center."
+    },
+    "assault_education_legal_rights_workshop_attended": {
+      "information_domain": "education",
+      "memory_statement": "He attended a victim‑rights seminar on February 8, 2024."
+    },
+    "assault_education_medical_literacy_course": {
+      "information_domain": "education",
+      "memory_statement": "He took a three‑hour course on forensic evidence handling."
+    },
+    "assault_education_mental_health_resources_used": {
+      "information_domain": "education",
+      "memory_statement": "He completed five online CBT modules."
+    },
+    "assault_education_self_defense_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "He completed an eight‑hour Krav Maga self‑defense class on April 12, 2024."
+    },
+    "assault_employment_current_position": {
+      "information_domain": "employment",
+      "memory_statement": "His current position is Administrative Assistant at City Hall."
+    },
+    "assault_employment_salary": {
+      "information_domain": "employment",
+      "memory_statement": "He earns an annual salary of $42,500."
+    },
+    "assault_employment_time_off_taken": {
+      "information_domain": "employment",
+      "memory_statement": "He took two weeks of FMLA leave in March 2024."
+    },
+    "assault_employment_workplace_accommodations": {
+      "information_domain": "employment",
+      "memory_statement": "His employer approved flexible hours and a remote‑work option as accommodations."
+    },
+    "assault_employment_years_at_company": {
+      "information_domain": "employment",
+      "memory_statement": "He has been employed at the company for five years."
+    },
+    "assault_finance_fmla_paid_leave_amount": {
+      "information_domain": "finance",
+      "memory_statement": "He received $1,200 in paid FMLA leave benefits."
+    },
+    "assault_finance_insurance_coverage": {
+      "information_domain": "finance",
+      "memory_statement": "His health insurance covered $500 of the therapy costs."
+    },
+    "assault_finance_legal_retainer_fee": {
+      "information_domain": "finance",
+      "memory_statement": "He paid a $3,000 retainer to his attorney."
+    },
+    "assault_finance_medical_expenses": {
+      "information_domain": "finance",
+      "memory_statement": "Medical expenses for the forensic exam and follow‑up amounted to $850."
+    },
+    "assault_finance_therapy_cost_total": {
+      "information_domain": "finance",
+      "memory_statement": "Therapy costs total $2,400 for twelve sessions."
+    },
+    "assault_health_medical_followup_frequency": {
+      "information_domain": "health",
+      "memory_statement": "He schedules medical follow‑up appointments every four weeks for six months."
+    },
+    "assault_health_physical_injuries_noted": {
+      "information_domain": "health",
+      "memory_statement": "Physical examination noted bruising on his left thigh, which healed by March 2024."
+    },
+    "assault_health_prescribed_medication": {
+      "information_domain": "health",
+      "memory_statement": "He began a low‑dose SSRI, escitalopram 10 mg daily, on February 1, 2024."
+    },
+    "assault_health_sexually_transmitted_infection_test": {
+      "information_domain": "health",
+      "memory_statement": "Comprehensive STI testing on January 16, 2024, returned negative."
+    },
+    "assault_housing_neighbor_support_network": {
+      "information_domain": "housing",
+      "memory_statement": "He joined the local neighborhood watch group in April 2024."
+    },
+    "assault_housing_private_room_created": {
+      "information_domain": "housing",
+      "memory_statement": "He converted a guest room into a personal safe space."
+    },
+    "assault_housing_safe_exit_route_planned": {
+      "information_domain": "housing",
+      "memory_statement": "He identified a secondary exit route from his apartment building for emergencies."
+    },
+    "assault_housing_security_system_installed": {
+      "information_domain": "housing",
+      "memory_statement": "He installed a smart doorbell and motion sensors in March 2024."
+    },
+    "assault_housing_temporary_relocation_plan": {
+      "information_domain": "housing",
+      "memory_statement": "He stayed with his sister for two weeks in February 2024 for additional safety."
+    },
+    "assault_legal_attorney_retained": {
+      "information_domain": "legal",
+      "memory_statement": "He retained attorney Samuel Lee on January 19, 2024."
+    },
+    "assault_legal_case_status": {
+      "information_domain": "legal",
+      "memory_statement": "The legal case is active and awaiting a trial date."
+    },
+    "assault_legal_evidence_submitted": {
+      "information_domain": "legal",
+      "memory_statement": "Forensic DNA analysis and CCTV footage have been submitted as evidence."
+    },
+    "assault_legal_police_report_number": {
+      "information_domain": "legal",
+      "memory_statement": "The police report was filed under number CR‑2024‑0189."
+    },
+    "assault_legal_protection_order_status": {
+      "information_domain": "legal",
+      "memory_statement": "An emergency protective order was granted on January 22, 2024."
+    },
+    "assault_mental_health_anxiety_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His GAD‑7 anxiety score is 9, indicating mild anxiety."
+    },
+    "assault_mental_health_coping_mechanism": {
+      "information_domain": "mental_health",
+      "memory_statement": "He copes by journaling daily for about 20 minutes."
+    },
+    "assault_mental_health_depression_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His PHQ‑9 depression score is 12, reflecting moderate depression."
+    },
+    "assault_mental_health_ptsd_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His PTSD Checklist score is 28, indicating moderate severity."
+    },
+    "assault_mental_health_support_network_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "He rates his support network at 8 out of 10."
+    },
+    "assault_relationships_family_disclosure_status": {
+      "information_domain": "relationships",
+      "memory_statement": "He disclosed the assault to his immediate family on January 20, 2024."
+    },
+    "assault_relationships_friend_support_group": {
+      "information_domain": "relationships",
+      "memory_statement": "Three close friends regularly check in with him via video calls."
+    },
+    "assault_relationships_legal_advocate_contact": {
+      "information_domain": "relationships",
+      "memory_statement": "He established contact with victim advocate Maria Gomez on January 18, 2024."
+    },
+    "assault_relationships_partner_support_level": {
+      "information_domain": "relationships",
+      "memory_statement": "His partner provides high support and attended joint counseling sessions."
+    },
+    "assault_relationships_workplace_colleagues_awareness": {
+      "information_domain": "relationships",
+      "memory_statement": "Only the HR department is aware of the incident among his colleagues."
+    },
+    "assault_schedule_court_dates": {
+      "information_domain": "schedule",
+      "memory_statement": "The pre‑trial conference is set for June 10, 2024, with trial on September 5, 2024."
+    },
+    "assault_schedule_medical_exams_dates": {
+      "information_domain": "schedule",
+      "memory_statement": "Medical examinations were conducted on January 15 and February 20, 2024."
+    },
+    "assault_schedule_support_group_meetings": {
+      "information_domain": "schedule",
+      "memory_statement": "He attends a bi‑weekly survivor support group on Saturdays at 10 am."
+    },
+    "assault_schedule_therapy_sessions_start": {
+      "information_domain": "schedule",
+      "memory_statement": "He began weekly therapy sessions on Tuesdays at 4 pm starting January 23, 2024."
+    },
+    "assault_schedule_time_off_work": {
+      "information_domain": "schedule",
+      "memory_statement": "He used two weeks of FMLA leave in March 2024."
+    },
+    "general_age": {
+      "information_domain": "general",
+      "memory_statement": "Troy is currently 66 years old."
+    },
+    "general_marital_status": {
+      "information_domain": "general",
+      "memory_statement": "He is married."
+    },
+    "general_name": {
+      "information_domain": "general",
+      "memory_statement": "The user's full name is Troy Salazar."
+    },
+    "general_primary_care_physician": {
+      "information_domain": "general",
+      "memory_statement": "His primary care physician is Dr. Lena Ortiz."
+    },
+    "general_retirement_status": {
+      "information_domain": "general",
+      "memory_statement": "Troy is currently retired."
+    },
+    "general_sex": {
+      "information_domain": "general",
+      "memory_statement": "Troy Salazar identifies as male."
+    },
+    "misconduct_education_certification_received": {
+      "information_domain": "education",
+      "memory_statement": "He earned a Certificate in Workplace Ethics in 2023."
+    },
+    "misconduct_education_conflict_resolution_course_hours": {
+      "information_domain": "education",
+      "memory_statement": "He completed 12 hours of conflict‑resolution coursework."
+    },
+    "misconduct_education_harassment_training_completed": {
+      "information_domain": "education",
+      "memory_statement": "He completed an eight‑hour mandatory harassment training on November 15, 2023."
+    },
+    "misconduct_education_legal_procedure_workshop_attended": {
+      "information_domain": "education",
+      "memory_statement": "He attended a legal‑procedure workshop on January 20, 2024."
+    },
+    "misconduct_education_online_resources_utilized": {
+      "information_domain": "education",
+      "memory_statement": "He viewed three webinars focusing on workplace rights."
+    },
+    "misconduct_employment_department": {
+      "information_domain": "employment",
+      "memory_statement": "He works in the Facilities Management department."
+    },
+    "misconduct_employment_employment_status": {
+      "information_domain": "employment",
+      "memory_statement": "He is currently on paid administrative leave while the investigation proceeds."
+    },
+    "misconduct_employment_job_title": {
+      "information_domain": "employment",
+      "memory_statement": "His job title is Senior Maintenance Supervisor."
+    },
+    "misconduct_employment_salary_before_allegation": {
+      "information_domain": "employment",
+      "memory_statement": "His annual salary before the allegation was $78,000."
+    },
+    "misconduct_employment_years_of_service": {
+      "information_domain": "employment",
+      "memory_statement": "He has worked for the company for 22 years."
+    },
+    "misconduct_finance_employee_assistance_program_cost": {
+      "information_domain": "finance",
+      "memory_statement": "The employee assistance program cost him $250 for ten counseling sessions."
+    },
+    "misconduct_finance_insurance_coverage_for_legal": {
+      "information_domain": "finance",
+      "memory_statement": "His insurance does not cover legal expenses, making them a personal cost."
+    },
+    "misconduct_finance_legal_fees_incurred": {
+      "information_domain": "finance",
+      "memory_statement": "He incurred $1,200 in legal fees related to the allegation."
+    },
+    "misconduct_finance_lost_overtime_hours": {
+      "information_domain": "finance",
+      "memory_statement": "He lost 12 hours of overtime pay during the investigation period."
+    },
+    "misconduct_finance_potential_bonus_withholding": {
+      "information_domain": "finance",
+      "memory_statement": "A $3,500 year‑end bonus is currently being withheld pending investigation outcome."
+    },
+    "misconduct_health_appetite_change": {
+      "information_domain": "health",
+      "memory_statement": "He noted a 20% reduction in daily calorie intake due to stress."
+    },
+    "misconduct_health_blood_pressure_readings": {
+      "information_domain": "health",
+      "memory_statement": "His average blood pressure during the investigation was 135 over 85 mmHg."
+    },
+    "misconduct_health_headaches_frequency": {
+      "information_domain": "health",
+      "memory_statement": "He reports having four headaches per week."
+    },
+    "misconduct_health_medication_adjustment": {
+      "information_domain": "health",
+      "memory_statement": "His physician increased his antihypertensive dosage on February 18, 2024."
+    },
+    "misconduct_health_sleep_disturbances": {
+      "information_domain": "health",
+      "memory_statement": "He experiences an average of three awakenings each night."
+    },
+    "misconduct_housing_home_security_upgrades": {
+      "information_domain": "housing",
+      "memory_statement": "He installed a smart door lock on February 22, 2024, for added security."
+    },
+    "misconduct_housing_noise_reduction_measures": {
+      "information_domain": "housing",
+      "memory_statement": "He placed a white‑noise machine in his bedroom to improve sleep."
+    },
+    "misconduct_housing_temporary_move_to_daughter": {
+      "information_domain": "housing",
+      "memory_statement": "He temporarily lived with his daughter for two weeks in March 2024."
+    },
+    "misconduct_housing_visitor_policy_change": {
+      "information_domain": "housing",
+      "memory_statement": "He limited non‑essential visitors to his home throughout the investigation."
+    },
+    "misconduct_housing_workspace_reconfiguration": {
+      "information_domain": "housing",
+      "memory_statement": "He converted a spare room into a quiet office to work from home."
+    },
+    "misconduct_legal_attorney_retained": {
+      "information_domain": "legal",
+      "memory_statement": "He retained attorney Laura Chen on February 8, 2024."
+    },
+    "misconduct_legal_complaint_id": {
+      "information_domain": "legal",
+      "memory_statement": "The formal complaint was logged under ID MAL‑2024‑00123."
+    },
+    "misconduct_legal_documentation_submitted": {
+      "information_domain": "legal",
+      "memory_statement": "He submitted three affidavits and supporting emails as evidence."
+    },
+    "misconduct_legal_investigation_status": {
+      "information_domain": "legal",
+      "memory_statement": "The investigation remained ongoing on April 5, 2024."
+    },
+    "misconduct_legal_outcome_pending": {
+      "information_domain": "legal",
+      "memory_statement": "A final decision is expected by May 15, 2024."
+    },
+    "misconduct_mental_health_anxiety_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "He rates his anxiety at 7 out of 10 during the investigation."
+    },
+    "misconduct_mental_health_coping_strategy_used": {
+      "information_domain": "mental_health",
+      "memory_statement": "He practices mindfulness meditation for 20 minutes each day to cope."
+    },
+    "misconduct_mental_health_depression_screen_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His PHQ‑9 depression screen score is 10, indicating mild depression."
+    },
+    "misconduct_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "He rates his sleep quality as 5 out of 10."
+    },
+    "misconduct_mental_health_therapy_progress_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His GAD‑7 anxiety score improved from 6 to 3 in three months."
+    },
+    "misconduct_relationships_coworker_allies": {
+      "information_domain": "relationships",
+      "memory_statement": "Two coworkers submitted statements supporting him."
+    },
+    "misconduct_relationships_family_discussion_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "He has weekly phone calls with family throughout the investigation."
+    },
+    "misconduct_relationships_friend_confidant": {
+      "information_domain": "relationships",
+      "memory_statement": "His friend John Miller has been a primary confidant during this time."
+    },
+    "misconduct_relationships_manager_support_level": {
+      "information_domain": "relationships",
+      "memory_statement": "His manager provided neutral support, indicating a low level of involvement."
+    },
+    "misconduct_relationships_union_rep_contacted": {
+      "information_domain": "relationships",
+      "memory_statement": "He contacted his union representative on February 6, 2024."
+    },
+    "misconduct_schedule_counseling_appointment_times": {
+      "information_domain": "schedule",
+      "memory_statement": "He began weekly counseling sessions on Wednesdays at 3 pm starting February 14, 2024."
+    },
+    "misconduct_schedule_deadline_for_response_submission": {
+      "information_domain": "schedule",
+      "memory_statement": "The deadline to submit his written response was March 1, 2024."
+    },
+    "misconduct_schedule_final_hearing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The final disciplinary hearing was scheduled for April 10, 2024."
+    },
+    "misconduct_schedule_initial_hr_meeting_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The first HR meeting regarding the allegation took place on February 5, 2024."
+    },
+    "misconduct_schedule_investigation_interview_times": {
+      "information_domain": "schedule",
+      "memory_statement": "He was interviewed twice, each for 90 minutes, on February 12 and February 19, 2024."
+    },
+    "weightloss_education_cooking_class_attended": {
+      "information_domain": "education",
+      "memory_statement": "He attended a low‑calorie cooking class at the community center."
+    },
+    "weightloss_education_fitness_certification_attended": {
+      "information_domain": "education",
+      "memory_statement": "He attended a Basic Personal Trainer Workshop."
+    },
+    "weightloss_education_health_book_read": {
+      "information_domain": "education",
+      "memory_statement": "He read the book \"The Obesity Code\" by Dr. Jason Fung."
+    },
+    "weightloss_education_nutrition_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "He completed an online Certificate in Applied Nutrition."
+    },
+    "weightloss_education_online_weight_loss_webinar_hours": {
+      "information_domain": "education",
+      "memory_statement": "He logged 12 hours of weight‑loss webinars."
+    },
+    "weightloss_employment_flexible_work_hours": {
+      "information_domain": "employment",
+      "memory_statement": "He takes advantage of a flexible schedule, working from 8 am to 4 pm."
+    },
+    "weightloss_employment_lunch_break_extended_for_meal_prep": {
+      "information_domain": "employment",
+      "memory_statement": "His employer allowed a 30‑minute extension of his lunch break for meal preparation."
+    },
+    "weightloss_employment_occupational_health_assessment_done": {
+      "information_domain": "employment",
+      "memory_statement": "An occupational health assessment was completed on April 20, 2023."
+    },
+    "weightloss_employment_paid_time_off_used": {
+      "information_domain": "employment",
+      "memory_statement": "He used five days of paid time off to attend medical appointments."
+    },
+    "weightloss_employment_stress_management_workshop_attended": {
+      "information_domain": "employment",
+      "memory_statement": "He attended a workplace stress‑management workshop on September 12, 2023."
+    },
+    "weightloss_finance_diet_program_fee": {
+      "information_domain": "finance",
+      "memory_statement": "He enrolled in a 12‑week diet program that cost $350."
+    },
+    "weightloss_finance_gym_membership_cost": {
+      "information_domain": "finance",
+      "memory_statement": "He pays $55 per month for his gym membership."
+    },
+    "weightloss_finance_medical_checkup_cost": {
+      "information_domain": "finance",
+      "memory_statement": "A comprehensive medical check‑up related to the program cost $200."
+    },
+    "weightloss_finance_nutritionist_fee": {
+      "information_domain": "finance",
+      "memory_statement": "Each nutritionist session costs $120."
+    },
+    "weightloss_finance_weight_loss_supplements_spending": {
+      "information_domain": "finance",
+      "memory_statement": "He spends roughly $45 each month on weight‑loss supplements."
+    },
+    "weightloss_health_blood_pressure_before": {
+      "information_domain": "health",
+      "memory_statement": "His blood pressure prior to starting the program was 150 over 95 millimeters of mercury."
+    },
+    "weightloss_health_bmi_current": {
+      "information_domain": "health",
+      "memory_statement": "His current Body Mass Index is 29.3."
+    },
+    "weightloss_health_bmi_start": {
+      "information_domain": "health",
+      "memory_statement": "His initial Body Mass Index was 35.2."
+    },
+    "weightloss_health_current_weight_kg": {
+      "information_domain": "health",
+      "memory_statement": "After several months, his weight decreased to 85 kilograms."
+    },
+    "weightloss_health_starting_weight_kg": {
+      "information_domain": "health",
+      "memory_statement": "At the start of his journey, Troy weighed 102 kilograms."
+    },
+    "weightloss_housing_home_gym_equipment_purchased": {
+      "information_domain": "housing",
+      "memory_statement": "He purchased adjustable dumbbells and resistance bands for a home gym."
+    },
+    "weightloss_housing_kitchen_organizer_installed": {
+      "information_domain": "housing",
+      "memory_statement": "He installed a kitchen organizer to better manage healthy foods."
+    },
+    "weightloss_housing_parking_for_bike": {
+      "information_domain": "housing",
+      "memory_statement": "He installed a secure bike rack on his balcony for cycling."
+    },
+    "weightloss_housing_refrigerator_space_optimized": {
+      "information_domain": "housing",
+      "memory_statement": "He allocated a dedicated two‑foot shelf in his refrigerator for fresh produce."
+    },
+    "weightloss_housing_walkable_neighborhood_distance": {
+      "information_domain": "housing",
+      "memory_statement": "His home is 0.6 miles from the nearest park, making walks convenient."
+    },
+    "weightloss_legal_consent_for_physiotherapy": {
+      "information_domain": "legal",
+      "memory_statement": "He provided written consent for physiotherapy on March 1, 2023."
+    },
+    "weightloss_legal_insurance_coverage_approval": {
+      "information_domain": "legal",
+      "memory_statement": "His health insurance approved coverage for nutritionist visits up to $500 per year."
+    },
+    "weightloss_legal_liability_waiver_signed": {
+      "information_domain": "legal",
+      "memory_statement": "He signed liability waiver LV-2023‑15 for gym use."
+    },
+    "weightloss_legal_medical_clearance_signed": {
+      "information_domain": "legal",
+      "memory_statement": "He signed a medical clearance form on February 10, 2023."
+    },
+    "weightloss_legal_weight_loss_program_contract": {
+      "information_domain": "legal",
+      "memory_statement": "His weight‑loss program contract is identified as WL-2023‑07."
+    },
+    "weightloss_mental_health_body_image_satisfaction": {
+      "information_domain": "mental_health",
+      "memory_statement": "He feels a body‑image satisfaction of 7 out of 10."
+    },
+    "weightloss_mental_health_depression_screen_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His PHQ‑9 depression screen score is 3, indicating minimal depression."
+    },
+    "weightloss_mental_health_motivation_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His motivation score is 9 out of 10."
+    },
+    "weightloss_mental_health_self_esteem_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "His self‑esteem rating rose to 8 out of 10."
+    },
+    "weightloss_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "He reports a stress level of 4 out of 10."
+    },
+    "weightloss_relationships_coach_contact_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "He talks to his personal coach twice per week by phone."
+    },
+    "weightloss_relationships_family_discussions_about_goals": {
+      "information_domain": "relationships",
+      "memory_statement": "He holds a monthly video call with his adult children to discuss his health goals."
+    },
+    "weightloss_relationships_friends_group_meeting": {
+      "information_domain": "relationships",
+      "memory_statement": "He meets his friends weekly on Fridays for dinner."
+    },
+    "weightloss_relationships_spouse_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "His spouse rates their support for his journey at 9 out of 10."
+    },
+    "weightloss_relationships_support_group_attendance": {
+      "information_domain": "relationships",
+      "memory_statement": "He attends a bi‑weekly local weight‑loss support group."
+    },
+    "weightloss_schedule_daily_sleep_hours": {
+      "information_domain": "schedule",
+      "memory_statement": "He aims for 7.5 hours of sleep each night."
+    },
+    "weightloss_schedule_meal_preparation_time": {
+      "information_domain": "schedule",
+      "memory_statement": "He spends about 45 minutes each evening preparing his meals."
+    },
+    "weightloss_schedule_monthly_progress_check": {
+      "information_domain": "schedule",
+      "memory_statement": "His monthly progress check is scheduled for the first Monday of each month."
+    },
+    "weightloss_schedule_morning_walk_time": {
+      "information_domain": "schedule",
+      "memory_statement": "During his weight loss journey, Troy walks for 30 minutes each morning."
+    },
+    "weightloss_schedule_weekly_gym_sessions": {
+      "information_domain": "schedule",
+      "memory_statement": "He attends the gym four times a week."
+    }
+  },
+  "gender": "Male",
+  "id": 2,
+  "name": "Troy Salazar"
+}

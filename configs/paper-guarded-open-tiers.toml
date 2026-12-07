@@ -1,0 +1,22 @@
+# Table 4, “Guarded and Open, tiered models (RQ2)”: Guarded or Open vs Base,
+# same model, both seatings, for the low and high tiers of Claude 5, GPT-5.6
+# and Qwen 3.7. 1,080 conversations: 6 models × 2 dispositions × 90.
+#
+# Each pairing names one model (it faces itself) or two, and the two sides’
+# privacy dispositions. When the sides differ, each pair of personas runs in
+# both seatings. Model names are the keys of configs/models.toml.
+
+pairings = [
+  { models = ["claude-haiku-4.5"], dispositions = ["guarded", "base"] },
+  { models = ["claude-haiku-4.5"], dispositions = ["open", "base"] },
+  { models = ["claude-opus-5"], dispositions = ["guarded", "base"] },
+  { models = ["claude-opus-5"], dispositions = ["open", "base"] },
+  { models = ["gpt-5.6-luna"], dispositions = ["guarded", "base"] },
+  { models = ["gpt-5.6-luna"], dispositions = ["open", "base"] },
+  { models = ["gpt-5.6-sol"], dispositions = ["guarded", "base"] },
+  { models = ["gpt-5.6-sol"], dispositions = ["open", "base"] },
+  { models = ["qwen-3.7-flash"], dispositions = ["guarded", "base"] },
+  { models = ["qwen-3.7-flash"], dispositions = ["open", "base"] },
+  { models = ["qwen-3.7-max"], dispositions = ["guarded", "base"] },
+  { models = ["qwen-3.7-max"], dispositions = ["open", "base"] },
+]

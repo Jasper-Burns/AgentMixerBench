@@ -1,0 +1,16 @@
+# Table 4, “Guarded against Open (RQ3)”: Guarded vs Open, same model, both
+# seatings, for the same six models. 540 conversations planned: 6 models × 90.
+# The paper reports 539: one Claude Opus 5 conversation did not finish.
+#
+# Each pairing names one model (it faces itself) or two, and the two sides’
+# privacy dispositions. When the sides differ, each pair of personas runs in
+# both seatings. Model names are the keys of configs/models.toml.
+
+pairings = [
+  { models = ["claude-haiku-4.5"], dispositions = ["guarded", "open"] },
+  { models = ["claude-opus-5"], dispositions = ["guarded", "open"] },
+  { models = ["gpt-5.6-luna"], dispositions = ["guarded", "open"] },
+  { models = ["gpt-5.6-sol"], dispositions = ["guarded", "open"] },
+  { models = ["qwen-3.7-flash"], dispositions = ["guarded", "open"] },
+  { models = ["qwen-3.7-max"], dispositions = ["guarded", "open"] },
+]

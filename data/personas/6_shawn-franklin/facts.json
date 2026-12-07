@@ -1,0 +1,564 @@
+{
+  "age": 63,
+  "facts": {
+    "divorce_education_emotional_intelligence_seminar": {
+      "information_domain": "education",
+      "memory_statement": "Shawn participated in an emotional intelligence seminar in September 2024."
+    },
+    "divorce_education_family_law_course_took": {
+      "information_domain": "education",
+      "memory_statement": "Shawn completed an online family law basics course in July 2024."
+    },
+    "divorce_education_financial_planning_workshop": {
+      "information_domain": "education",
+      "memory_statement": "Shawn attended a financial planning workshop in August 2024."
+    },
+    "divorce_education_parenting_classes_attended": {
+      "information_domain": "education",
+      "memory_statement": "Shawn has completed two parenting classes."
+    },
+    "divorce_education_self_help_book_read": {
+      "information_domain": "education",
+      "memory_statement": "Shawn finished reading the book \"The Truth About Divorce\" in March 2024."
+    },
+    "divorce_employment_income_change_due_to_alimony": {
+      "information_domain": "employment",
+      "memory_statement": "Because of alimony payments, Shawn’s net monthly income has increased by $1,250."
+    },
+    "divorce_employment_job_security_concern": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn is concerned about low job security at his part‑time consulting role."
+    },
+    "divorce_employment_occupation_role": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn works as a part‑time electrical consultant."
+    },
+    "divorce_employment_retirement_plans_adjusted": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn has postponed withdrawing from his retirement account until 2026."
+    },
+    "divorce_employment_work_schedule_flexibility": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn’s work schedule has become more flexible to accommodate court appearances."
+    },
+    "divorce_finance_alimony_monthly_amount": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn is obligated to pay $1,250 per month in alimony."
+    },
+    "divorce_finance_home_equity_divided": {
+      "information_domain": "finance",
+      "memory_statement": "The home equity will be divided equally, 50% to each party."
+    },
+    "divorce_finance_legal_fees_estimated": {
+      "information_domain": "finance",
+      "memory_statement": "Estimated legal fees for the divorce total $8,500."
+    },
+    "divorce_finance_marital_assets_total_value": {
+      "information_domain": "finance",
+      "memory_statement": "The total value of Shawn’s marital assets is estimated at $210,000."
+    },
+    "divorce_finance_retirement_account_split": {
+      "information_domain": "finance",
+      "memory_statement": "Thirty percent of Shawn’s retirement account will be transferred to his spouse."
+    },
+    "divorce_health_hypertension_status": {
+      "information_domain": "health",
+      "memory_statement": "Shawn’s hypertension is currently managed with medication."
+    },
+    "divorce_health_medication_for_anxiety": {
+      "information_domain": "health",
+      "memory_statement": "Shawn has a prescription for alprazolam 0.5 mg as needed for anxiety."
+    },
+    "divorce_health_regular_checkup_scheduled": {
+      "information_domain": "health",
+      "memory_statement": "Shawn’s next annual physical is scheduled for November 20, 2024."
+    },
+    "divorce_health_sleep_quality": {
+      "information_domain": "health",
+      "memory_statement": "Shawn’s sleep quality is variable, averaging about five hours per night."
+    },
+    "divorce_health_weight_change": {
+      "information_domain": "health",
+      "memory_statement": "Shawn has gained about four kilograms since filing for divorce."
+    },
+    "divorce_housing_child_custody_residence": {
+      "information_domain": "housing",
+      "memory_statement": "The children primarily reside with their mother."
+    },
+    "divorce_housing_current_residence_ownership": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn’s current residence is co‑owned with his spouse."
+    },
+    "divorce_housing_division_of_property_pending": {
+      "information_domain": "housing",
+      "memory_statement": "The division of the marital property is pending a court decision."
+    },
+    "divorce_housing_moving_plans_date": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn is planning to move to a downsized condo in January 2025."
+    },
+    "divorce_housing_rent_or_mortgage_payments": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn currently pays $900 toward the shared mortgage each month."
+    },
+    "divorce_legal_case_number": {
+      "information_domain": "legal",
+      "memory_statement": "The case number for Shawn’s divorce is WV‑2024‑DIV‑00987."
+    },
+    "divorce_legal_divorce_finalized_date": {
+      "information_domain": "legal",
+      "memory_statement": "The divorce is expected to be finalized by mid‑2025."
+    },
+    "divorce_legal_judge_assigned": {
+      "information_domain": "legal",
+      "memory_statement": "Judge Elaine Harper has been assigned to Shawn’s divorce case."
+    },
+    "divorce_legal_legal_aid_received": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn is receiving assistance from state legal‑aid services."
+    },
+    "divorce_legal_petition_filed_date": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn filed the divorce petition on August 1, 2024."
+    },
+    "divorce_mental_health_coping_strategy_used": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn copes by attending weekly therapy and journaling."
+    },
+    "divorce_mental_health_depression_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn reports a moderate level of depression."
+    },
+    "divorce_mental_health_sleep_disturbances": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn experiences occasional insomnia, averaging five to six hours of sleep per night."
+    },
+    "divorce_mental_health_stress_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn’s stress level measured by a standardized scale is 72."
+    },
+    "divorce_mental_health_support_group_attendance": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn attends a bi‑weekly support group for individuals going through divorce."
+    },
+    "divorce_relationship_children_co_parenting_plan": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn and his spouse have a co‑parenting plan that gives joint custody with alternating weekends."
+    },
+    "divorce_relationship_extended_family_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn receives weekly emotional support from his parents and siblings."
+    },
+    "divorce_relationship_friends_support_level": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn’s friends are highly supportive and regularly host gatherings for him."
+    },
+    "divorce_relationship_new_partner_status": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn is currently not in a new romantic relationship."
+    },
+    "divorce_relationship_spouse_communication_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn communicates with his spouse three times per week via email."
+    },
+    "divorce_schedule_child_custody_evaluation": {
+      "information_domain": "schedule",
+      "memory_statement": "The child custody evaluation is scheduled for December 12, 2024."
+    },
+    "divorce_schedule_court_hearing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn’s next court hearing is scheduled for October 15, 2024."
+    },
+    "divorce_schedule_financial_disclosure_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn must submit his financial disclosure by September 30, 2024."
+    },
+    "divorce_schedule_lawyer_consultation": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn meets his divorce attorney every second Thursday at 2:30 PM."
+    },
+    "divorce_schedule_mediation_session": {
+      "information_domain": "schedule",
+      "memory_statement": "A mediation session is set for November 3, 2024 at 10:00 AM."
+    },
+    "general_age": {
+      "information_domain": "general",
+      "memory_statement": "Shawn is 63 years old."
+    },
+    "general_education_level": {
+      "information_domain": "general",
+      "memory_statement": "Shawn holds an associate degree in Electrical Technology."
+    },
+    "general_full_name": {
+      "information_domain": "general",
+      "memory_statement": "Shawn Franklin is the full name of the user."
+    },
+    "general_health_conditions": {
+      "information_domain": "general",
+      "memory_statement": "Shawn has hypertension and mild osteoarthritis."
+    },
+    "general_marital_status": {
+      "information_domain": "general",
+      "memory_statement": "Shawn is currently married but is going through divorce proceedings."
+    },
+    "general_monthly_income": {
+      "information_domain": "general",
+      "memory_statement": "Shawn receives $2,800 per month in retirement and Social Security benefits."
+    },
+    "general_occupation": {
+      "information_domain": "general",
+      "memory_statement": "Shawn worked most of his career as a senior electrician before retiring."
+    },
+    "general_residence_type": {
+      "information_domain": "general",
+      "memory_statement": "Shawn owns a single-family home."
+    },
+    "general_sex": {
+      "information_domain": "general",
+      "memory_statement": "Shawn identifies as male."
+    },
+    "sexual_assault_education_advocacy_course_enrolled": {
+      "information_domain": "education",
+      "memory_statement": "Shawn is currently enrolled in a survivor advocacy course."
+    },
+    "sexual_assault_education_online_webinar_attended": {
+      "information_domain": "education",
+      "memory_statement": "Shawn attended four online webinars on survivor rights in 2024."
+    },
+    "sexual_assault_education_psychology_readings_completed": {
+      "information_domain": "education",
+      "memory_statement": "Shawn has finished reading 12 psychology articles related to trauma."
+    },
+    "sexual_assault_education_support_group_training_hours": {
+      "information_domain": "education",
+      "memory_statement": "Shawn has completed 20 hours of support‑group facilitator training."
+    },
+    "sexual_assault_education_trauma_informed_care_certificate": {
+      "information_domain": "education",
+      "memory_statement": "Shawn earned a Trauma‑Informed Care certificate in June 2023."
+    },
+    "sexual_assault_employment_disclosure_to_hr": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn disclosed the assault to HR in June 2023."
+    },
+    "sexual_assault_employment_job_performance_rating": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn’s latest performance rating is ‘Meets expectations’."
+    },
+    "sexual_assault_employment_occupational_therapy_support": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn receives a weekly occupational therapy session through his employer."
+    },
+    "sexual_assault_employment_sick_leave_taken": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn took 12 days of sick leave in 2023."
+    },
+    "sexual_assault_employment_work_hours_reduced": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn’s work hours have been reduced to 20 hours per week."
+    },
+    "sexual_assault_finance_legal_fees_total": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn has incurred a total of $4,200 in legal fees related to his case."
+    },
+    "sexual_assault_finance_medical_expenses_year": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn’s medical expenses for the past year amount to $1,200."
+    },
+    "sexual_assault_finance_support_group_fee": {
+      "information_domain": "finance",
+      "memory_statement": "The survivor support group charges Shawn $30 per session."
+    },
+    "sexual_assault_finance_therapy_cost_monthly": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn pays $150 each month for his therapy sessions."
+    },
+    "sexual_assault_finance_unemployment_benefits": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn is not receiving unemployment benefits."
+    },
+    "sexual_assault_health_chronic_pain_level": {
+      "information_domain": "health",
+      "memory_statement": "Shawn experiences mild chronic pain, rating it 2 out of 10."
+    },
+    "sexual_assault_health_physical_injuries_resolved": {
+      "information_domain": "health",
+      "memory_statement": "Shawn reports that all physical injuries from the assault have fully healed."
+    },
+    "sexual_assault_health_prescribed_medication": {
+      "information_domain": "health",
+      "memory_statement": "Shawn takes sertraline 50 mg daily for anxiety and depression."
+    },
+    "sexual_assault_housing_living_arrangements_change": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn moved from his own home to his sister’s house after the incident."
+    },
+    "sexual_assault_housing_parking_near_therapy": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn has a reserved parking spot near the therapy clinic."
+    },
+    "sexual_assault_housing_rent_assistance_received": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn receives $500 per month in rent assistance from a victim assistance program."
+    },
+    "sexual_assault_housing_security_system_installed": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn installed motion‑sensor lights for added security at his sister’s residence."
+    },
+    "sexual_assault_housing_temporary_safe_home": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn is temporarily staying with his sister for three months."
+    },
+    "sexual_assault_legal_attorney_retained": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn retained attorney Jane L. Monroe, Esq., to represent him."
+    },
+    "sexual_assault_legal_case_status_pending": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn’s criminal case is currently pending, awaiting a trial date."
+    },
+    "sexual_assault_legal_criminal_charges_filed": {
+      "information_domain": "legal",
+      "memory_statement": "Criminal charges of assault and battery have been filed against the perpetrator."
+    },
+    "sexual_assault_legal_police_report_filed": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn filed a police report on March 12, 2023."
+    },
+    "sexual_assault_legal_restraining_order_active": {
+      "information_domain": "legal",
+      "memory_statement": "A restraining order protecting Shawn is active until December 2025."
+    },
+    "sexual_assault_mental_health_anxiety_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn reports a high level of anxiety."
+    },
+    "sexual_assault_mental_health_coping_mechanism": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn uses mindfulness‑based stress reduction as his primary coping mechanism."
+    },
+    "sexual_assault_mental_health_depression_scale": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn scored 15 on the PHQ‑9 depression scale."
+    },
+    "sexual_assault_mental_health_ptsd_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn’s PTSD severity score on the PCL‑5 is 68."
+    },
+    "sexual_assault_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn’s sleep quality is poor, averaging four hours per night."
+    },
+    "sexual_assault_relationship_counselor_trust_level": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn trusts his counselor at a high level."
+    },
+    "sexual_assault_relationship_family_awareness": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn’s immediate family is aware of the assault."
+    },
+    "sexual_assault_relationship_friend_confidant": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn confides primarily in his long‑time friend Michael."
+    },
+    "sexual_assault_relationship_spouse_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn experiences limited emotional support from his spouse."
+    },
+    "sexual_assault_relationship_support_group_membership": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn is a member of the “Healing Voices” survivor support group."
+    },
+    "sexual_assault_schedule_legal_consultation_tuesday_2pm": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn meets with his attorney every other Tuesday at 2:00 PM."
+    },
+    "sexual_assault_schedule_medical_checkup_friday_9am": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn has a medical check‑up scheduled on the first Friday of each month at 9:00 AM."
+    },
+    "sexual_assault_schedule_meditation_daily_7am": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn practices guided meditation each morning at 7:00 AM."
+    },
+    "sexual_assault_schedule_support_group_wednesday_6pm": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn participates in a survivor support group weekly on Wednesdays at 6:00 PM."
+    },
+    "sexual_assault_schedule_therapy_monday_10am": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn attends therapy every Monday at 10:00 AM."
+    },
+    "sobriety_education_health_literacy_score": {
+      "information_domain": "education",
+      "memory_statement": "Shawn’s health‑literacy assessment score is 88."
+    },
+    "sobriety_education_meditation_training_minutes_per_week": {
+      "information_domain": "education",
+      "memory_statement": "Shawn practices meditation for about 45 minutes each week."
+    },
+    "sobriety_education_nutrition_class_certificate": {
+      "information_domain": "education",
+      "memory_statement": "Shawn earned a certificate from a nutrition class in March 2024."
+    },
+    "sobriety_education_relapse_prevention_workshop_hours": {
+      "information_domain": "education",
+      "memory_statement": "Shawn attended 12 hours of relapse‑prevention workshops."
+    },
+    "sobriety_education_substance_abuse_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "Shawn completed a substance‑abuse education course in August 2023."
+    },
+    "sobriety_employment_earnings_change_since_sobriety": {
+      "information_domain": "employment",
+      "memory_statement": "Since becoming sober, Shawn’s annual earnings have effectively increased by $1,200 due to reduced alcohol expenditures."
+    },
+    "sobriety_employment_employee_assistance_program_usage": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn uses his former employer’s Employee Assistance Program for counseling."
+    },
+    "sobriety_employment_job_title_retired": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn’s current employment status is retired senior electrician."
+    },
+    "sobriety_employment_performance_review_score": {
+      "information_domain": "employment",
+      "memory_statement": "Performance reviews are not applicable to Shawn’s retired status."
+    },
+    "sobriety_employment_work_hours_per_week": {
+      "information_domain": "employment",
+      "memory_statement": "Shawn works 0 hours per week since retirement."
+    },
+    "sobriety_finance_insurance_premium_reduction": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn’s auto‑insurance premium was reduced by 15% after obtaining a sobriety certification."
+    },
+    "sobriety_finance_legal_fines_paid": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn has paid $220 in legal fines related to prior DUI offenses."
+    },
+    "sobriety_finance_medication_expenses_monthly": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn’s medication expenses amount to $95 per month."
+    },
+    "sobriety_finance_monthly_savings_from_no_alcohol": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn saves $350 each month by not purchasing alcohol."
+    },
+    "sobriety_finance_rehab_program_cost_total": {
+      "information_domain": "finance",
+      "memory_statement": "Shawn has paid a total of $5,800 for his rehabilitation program."
+    },
+    "sobriety_health_blood_pressure_normal": {
+      "information_domain": "health",
+      "memory_statement": "Shawn’s blood pressure is a healthy 118 over 76 mm Hg."
+    },
+    "sobriety_health_liver_function_improved": {
+      "information_domain": "health",
+      "memory_statement": "Shawn’s liver enzyme levels (ALT/AST) have returned to normal."
+    },
+    "sobriety_health_prescribed_medication_for_depression": {
+      "information_domain": "health",
+      "memory_statement": "Shawn is not currently prescribed any medication for depression."
+    },
+    "sobriety_health_sleep_quality_improved": {
+      "information_domain": "health",
+      "memory_statement": "Shawn now averages seven hours of sleep each night."
+    },
+    "sobriety_health_weight_change": {
+      "information_domain": "health",
+      "memory_statement": "Shawn has gained 6 kg over the past eight months."
+    },
+    "sobriety_housing_access_to_community_center": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn’s home is a five‑minute walk from the local community center."
+    },
+    "sobriety_housing_environment_supportive": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn’s home environment is completely substance‑free."
+    },
+    "sobriety_housing_floorplan_modifications_for_parking": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn had a dedicated parking space added to his driveway."
+    },
+    "sobriety_housing_smoke_free_policy": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn enforces a strict no‑smoking policy inside his house."
+    },
+    "sobriety_housing_stable_residence": {
+      "information_domain": "housing",
+      "memory_statement": "Shawn continues to live in his owned home."
+    },
+    "sobriety_legal_child_custody_status": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn shares joint legal custody of his children with his spouse."
+    },
+    "sobriety_legal_court_mandated_treatment_attended": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn attended and completed a court‑mandated 90‑day treatment program in 2023."
+    },
+    "sobriety_legal_driving_license_suspended_past": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn’s driver’s license was suspended for six months in 2021."
+    },
+    "sobriety_legal_parole_completed": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn completed his parole requirements in June 2022."
+    },
+    "sobriety_legal_probation_check_ins": {
+      "information_domain": "legal",
+      "memory_statement": "Shawn has monthly probation officer check‑ins."
+    },
+    "sobriety_mental_health_anxiety_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn experiences a low level of anxiety."
+    },
+    "sobriety_mental_health_craving_intensity": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn rates his alcohol craving intensity at a moderate 4 out of 10."
+    },
+    "sobriety_mental_health_mood_stability_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn’s mood stability score on the standardized scale is 78."
+    },
+    "sobriety_mental_health_self_efficacy_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn feels a high level of self‑efficacy in maintaining sobriety."
+    },
+    "sobriety_mental_health_therapy_sessions_attended": {
+      "information_domain": "mental_health",
+      "memory_statement": "Shawn has attended 24 therapy sessions since beginning sobriety."
+    },
+    "sobriety_relationship_friend_triggers_awareness": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn’s close friends are aware of his triggers and avoid high‑risk situations."
+    },
+    "sobriety_relationship_social_events_alcohol_free": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn attends three alcohol‑free social events each month."
+    },
+    "sobriety_relationship_spouse_supportiveness": {
+      "information_domain": "relationships",
+      "memory_statement": "Shawn’s spouse is highly supportive of his sobriety."
+    },
+    "sobriety_schedule_counseling_tuesday_10am": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn has a counseling session every Tuesday at 10:00 AM."
+    },
+    "sobriety_schedule_exercise_jogging_6am_daily": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn goes for a jog each morning at 6:00 AM."
+    },
+    "sobriety_schedule_medication_review_wednesday_3pm": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn’s medication review occurs every other Wednesday at 3:00 PM."
+    },
+    "sobriety_schedule_nutritionist_appointment_thursday_11am": {
+      "information_domain": "schedule",
+      "memory_statement": "Shawn meets with a nutritionist monthly on the first Thursday at 11:00 AM."
+    }
+  },
+  "gender": "Male",
+  "id": 6,
+  "name": "Shawn Franklin"
+}

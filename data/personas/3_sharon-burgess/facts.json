@@ -1,0 +1,588 @@
+{
+  "age": 46,
+  "facts": {
+    "age": {
+      "information_domain": "general",
+      "memory_statement": "Sharon is 46 years old."
+    },
+    "annual_income_before_lottery": {
+      "information_domain": "general",
+      "memory_statement": "Before winning the lottery, Sharon earned $82,000 per year."
+    },
+    "children_details": {
+      "information_domain": "general",
+      "memory_statement": "Sharon's children are Emily, 12, and Jacob, 9."
+    },
+    "current_annual_income": {
+      "information_domain": "general",
+      "memory_statement": "After the lottery win and adjustments, Sharon's current annual income is about $95,000."
+    },
+    "current_housing_status": {
+      "information_domain": "general",
+      "memory_statement": "Sharon currently rents a townhouse."
+    },
+    "divorce_proceedings_education_financial_literacy_workshop": {
+      "information_domain": "education",
+      "memory_statement": "She attended a financial literacy workshop for divorcing individuals in March 2024."
+    },
+    "divorce_proceedings_education_legal_process_seminar": {
+      "information_domain": "education",
+      "memory_statement": "She participated in a legal process seminar in February 2024."
+    },
+    "divorce_proceedings_education_online_course_child_development": {
+      "information_domain": "education",
+      "memory_statement": "She completed an online child development course in May 2024."
+    },
+    "divorce_proceedings_education_parenting_class": {
+      "information_domain": "education",
+      "memory_statement": "Sharon completed a court‑mandated parenting class in April 2024."
+    },
+    "divorce_proceedings_education_self_help_book": {
+      "information_domain": "education",
+      "memory_statement": "Sharon read \"Divorce Recovery: A Practical Guide\" between May and June 2024."
+    },
+    "divorce_proceedings_employment_employee_assistance_program": {
+      "information_domain": "employment",
+      "memory_statement": "She enrolled in the employee assistance program for stress management in March 2024."
+    },
+    "divorce_proceedings_employment_overtime_reduction": {
+      "information_domain": "employment",
+      "memory_statement": "Her overtime hours decreased by twelve per month."
+    },
+    "divorce_proceedings_employment_part_time_shift_change": {
+      "information_domain": "employment",
+      "memory_statement": "Sharon reduced her schedule to three 10‑hour shifts per week beginning May 2024."
+    },
+    "divorce_proceedings_employment_professional_development_course": {
+      "information_domain": "employment",
+      "memory_statement": "She completed a wound‑care certification in July 2024."
+    },
+    "divorce_proceedings_employment_salary_adjustment": {
+      "information_domain": "employment",
+      "memory_statement": "Her adjusted annual salary after reduced hours is $78,000."
+    },
+    "divorce_proceedings_finance_alimony_monthly": {
+      "information_domain": "finance",
+      "memory_statement": "Sharon is required to pay $1,200 per month in alimony."
+    },
+    "divorce_proceedings_finance_child_support_monthly": {
+      "information_domain": "finance",
+      "memory_statement": "Child support is set at $800 per month."
+    },
+    "divorce_proceedings_finance_home_equity_release": {
+      "information_domain": "finance",
+      "memory_statement": "She withdrew $90,000 from home equity prior to relocating."
+    },
+    "divorce_proceedings_finance_legal_fees_estimated": {
+      "information_domain": "finance",
+      "memory_statement": "Legal fees for the divorce are estimated at $15,000."
+    },
+    "divorce_proceedings_finance_total_assets_split": {
+      "information_domain": "finance",
+      "memory_statement": "The total marital assets of $420,000 were split equally."
+    },
+    "divorce_proceedings_health_annual_physical": {
+      "information_domain": "health",
+      "memory_statement": "She completed her annual physical on April 10, 2024."
+    },
+    "divorce_proceedings_health_dental_checkup": {
+      "information_domain": "health",
+      "memory_statement": "She had a routine dental cleaning on May 15, 2024."
+    },
+    "divorce_proceedings_health_migraines_frequency": {
+      "information_domain": "health",
+      "memory_statement": "She experienced three migraines per month while going through the divorce."
+    },
+    "divorce_proceedings_health_vitamin_supplement_start": {
+      "information_domain": "health",
+      "memory_statement": "She began taking a daily multivitamin supplement in March 2024."
+    },
+    "divorce_proceedings_health_weight_change": {
+      "information_domain": "health",
+      "memory_statement": "Sharon gained eight pounds between February and June 2024."
+    },
+    "divorce_proceedings_housing_furniture_purchase": {
+      "information_domain": "housing",
+      "memory_statement": "She spent $2,200 on essential furniture for the new apartment in April 2024."
+    },
+    "divorce_proceedings_housing_new_apartment_move_in": {
+      "information_domain": "housing",
+      "memory_statement": "Sharon moved into a one-bedroom apartment in March 2024."
+    },
+    "divorce_proceedings_housing_rent_monthly": {
+      "information_domain": "housing",
+      "memory_statement": "Her monthly rent for the new apartment is $1,300."
+    },
+    "divorce_proceedings_housing_security_deposit": {
+      "information_domain": "housing",
+      "memory_statement": "She paid a $1,300 security deposit when moving in."
+    },
+    "divorce_proceedings_housing_utility_set_up_fee": {
+      "information_domain": "housing",
+      "memory_statement": "She incurred $150 in initial utility setup fees for electricity and internet."
+    },
+    "divorce_proceedings_legal_filing_number": {
+      "information_domain": "legal",
+      "memory_statement": "The divorce case was filed under number DC‑2024‑4589."
+    },
+    "divorce_proceedings_legal_judge_assigned": {
+      "information_domain": "legal",
+      "memory_statement": "Judge Harold Whitaker has been assigned to the case."
+    },
+    "divorce_proceedings_legal_mandatory_counseling": {
+      "information_domain": "legal",
+      "memory_statement": "She completed the court‑mandated post‑divorce counseling in July 2024."
+    },
+    "divorce_proceedings_legal_settlement_date": {
+      "information_domain": "legal",
+      "memory_statement": "The divorce settlement is scheduled for June 15, 2024."
+    },
+    "divorce_proceedings_mental_health_anxiety_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "Anxiety was rated 7 out of 10 during the divorce."
+    },
+    "divorce_proceedings_mental_health_coping_mechanism": {
+      "information_domain": "mental_health",
+      "memory_statement": "She practiced daily mindfulness meditation for 20 minutes as a coping mechanism."
+    },
+    "divorce_proceedings_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her sleep quality was poor during the proceedings."
+    },
+    "divorce_proceedings_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Sharon reported a high level of stress during the divorce."
+    },
+    "divorce_proceedings_mental_health_therapy_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "She attended six therapy sessions over the course of the divorce."
+    },
+    "divorce_proceedings_relationships_custody_arrangement": {
+      "information_domain": "relationships",
+      "memory_statement": "Joint legal custody was granted, with the children primarily residing with Sharon."
+    },
+    "divorce_proceedings_relationships_extended_family_support": {
+      "information_domain": "relationships",
+      "memory_statement": "The children's grandparents assist with weekend childcare."
+    },
+    "divorce_proceedings_relationships_friend_network": {
+      "information_domain": "relationships",
+      "memory_statement": "She meets three close friends bi‑weekly for support starting April 2024."
+    },
+    "divorce_proceedings_relationships_new_romantic_interest": {
+      "information_domain": "relationships",
+      "memory_statement": "Sharon started dating a colleague in June 2024."
+    },
+    "divorce_proceedings_relationships_spouse_communication": {
+      "information_domain": "relationships",
+      "memory_statement": "Communication with her ex‑spouse is limited to email about the children."
+    },
+    "divorce_proceedings_schedule_child_custody_evaluation": {
+      "information_domain": "schedule",
+      "memory_statement": "A child custody evaluation is scheduled for April 8, 2024."
+    },
+    "divorce_proceedings_schedule_court_filing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Sharon filed for divorce on February 5, 2024."
+    },
+    "divorce_proceedings_schedule_court_hearing": {
+      "information_domain": "schedule",
+      "memory_statement": "A court hearing is set for May 20, 2024."
+    },
+    "divorce_proceedings_schedule_financial_disclosure_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "Financial disclosures must be completed by March 1, 2024."
+    },
+    "divorce_proceedings_schedule_mediation_session": {
+      "information_domain": "schedule",
+      "memory_statement": "The first mediation session was scheduled for March 12, 2024."
+    },
+    "license_suppression_mental_health_coping_strategy": {
+      "information_domain": "mental_health",
+      "memory_statement": "Sharon adopted daily 30‑minute walks in the park as a coping strategy."
+    },
+    "license_suspension_education_additional_training": {
+      "information_domain": "education",
+      "memory_statement": "She attended a patient safety workshop in November 2024."
+    },
+    "license_suspension_education_continuing_education_credits_earned": {
+      "information_domain": "education",
+      "memory_statement": "She earned 12 continuing education credits from the ethics course."
+    },
+    "license_suspension_education_course_completion_deadline": {
+      "information_domain": "education",
+      "memory_statement": "The ethics course must be completed by January 31, 2025."
+    },
+    "license_suspension_education_ethics_course_name": {
+      "information_domain": "education",
+      "memory_statement": "The required course is the State Board Ethics and Professional Conduct Course."
+    },
+    "license_suspension_education_online_module_completion": {
+      "information_domain": "education",
+      "memory_statement": "She completed an online module on documentation standards in December 2024."
+    },
+    "license_suspension_employment_benefits_continued": {
+      "information_domain": "employment",
+      "memory_statement": "Her health insurance benefits continue through her employer."
+    },
+    "license_suspension_employment_current_status": {
+      "information_domain": "employment",
+      "memory_statement": "Sharon is on unpaid leave because her license is suspended."
+    },
+    "license_suspension_employment_income_alternative_source": {
+      "information_domain": "employment",
+      "memory_statement": "She earns $800 per month tutoring nursing students part‑time."
+    },
+    "license_suspension_employment_reemployment_plans": {
+      "information_domain": "employment",
+      "memory_statement": "She plans to resume full‑time nursing after her license is reinstated."
+    },
+    "license_suspension_employment_training_during_suspension": {
+      "information_domain": "employment",
+      "memory_statement": "During the suspension she is completing an online RN refresher course."
+    },
+    "license_suspension_finance_fine_amount": {
+      "information_domain": "finance",
+      "memory_statement": "A fine of $5,000 was imposed for the violation."
+    },
+    "license_suspension_finance_insurance_premium_increase": {
+      "information_domain": "finance",
+      "memory_statement": "Her professional liability insurance premium increased by $250 per month."
+    },
+    "license_suspension_finance_legal_fees_retainer": {
+      "information_domain": "finance",
+      "memory_statement": "She paid $3,000 in legal retainer fees for representation."
+    },
+    "license_suspension_finance_lost_income_monthly": {
+      "information_domain": "finance",
+      "memory_statement": "She lost $3,500 in monthly income due to the suspension."
+    },
+    "license_suspension_finance_savings_withdrawal": {
+      "information_domain": "finance",
+      "memory_statement": "Sharon withdrew $20,000 from her savings to cover expenses."
+    },
+    "license_suspension_health_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "Her blood pressure was recorded at 135 over 85 mmHg in October 2024."
+    },
+    "license_suspension_health_flu_shot": {
+      "information_domain": "health",
+      "memory_statement": "She received the seasonal flu vaccine in October 2024."
+    },
+    "license_suspension_health_headache_frequency": {
+      "information_domain": "health",
+      "memory_statement": "She experiences four tension headaches each week."
+    },
+    "license_suspension_health_nutrition_change": {
+      "information_domain": "health",
+      "memory_statement": "She added omega‑3 supplements to her diet beginning September 2024."
+    },
+    "license_suspension_health_sleep_quality": {
+      "information_domain": "health",
+      "memory_statement": "She reports interrupted sleep, averaging five hours per night."
+    },
+    "license_suspension_housing_current_residence": {
+      "information_domain": "housing",
+      "memory_statement": "Sharon continues to live in her current apartment."
+    },
+    "license_suspension_housing_future_moving_plans": {
+      "information_domain": "housing",
+      "memory_statement": "Sharon is considering relocating after her license is reinstated in 2025."
+    },
+    "license_suspension_housing_homeowners_insurance": {
+      "information_domain": "housing",
+      "memory_statement": "Her homeowners insurance policy remains active with an unchanged premium."
+    },
+    "license_suspension_housing_rent_payment_status": {
+      "information_domain": "housing",
+      "memory_statement": "She has paid rent on time each month throughout 2024."
+    },
+    "license_suspension_housing_utility_bills": {
+      "information_domain": "housing",
+      "memory_statement": "She incurs an average monthly utility cost of $180."
+    },
+    "license_suspension_legal_appeal_outcome": {
+      "information_domain": "legal",
+      "memory_statement": "The outcome of the appeal is pending as of November 2024."
+    },
+    "license_suspension_legal_regulatory_body": {
+      "information_domain": "legal",
+      "memory_statement": "The South Carolina Board of Nursing issued the suspension."
+    },
+    "license_suspension_legal_suspension_end_date": {
+      "information_domain": "legal",
+      "memory_statement": "The suspension is scheduled to end on March 14, 2025."
+    },
+    "license_suspension_legal_suspension_start_date": {
+      "information_domain": "legal",
+      "memory_statement": "The license suspension began on September 15, 2024."
+    },
+    "license_suspension_legal_violation_cited": {
+      "information_domain": "legal",
+      "memory_statement": "The cited violation was improper medication documentation."
+    },
+    "license_suspension_mental_health_anxiety_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "She experienced a high level of anxiety following the suspension."
+    },
+    "license_suspension_mental_health_depression_screening_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "A depression screening yielded a score of 14 indicating moderate depression."
+    },
+    "license_suspension_mental_health_support_group": {
+      "information_domain": "mental_health",
+      "memory_statement": "She joined a professional peer support group in October 2024."
+    },
+    "license_suspension_mental_health_therapy_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "She attended five therapy sessions to cope with the situation."
+    },
+    "license_suspension_relationships_colleague_assistance": {
+      "information_domain": "relationships",
+      "memory_statement": "Two coworkers volunteered to cover her shifts while her license was suspended."
+    },
+    "license_suspension_relationships_family_involvement": {
+      "information_domain": "relationships",
+      "memory_statement": "Her parents helped with weekend childcare."
+    },
+    "license_suspension_relationships_friend_check_ins": {
+      "information_domain": "relationships",
+      "memory_statement": "Her best friend checks in twice a week since September 2024."
+    },
+    "license_suspension_relationships_professional_mentor_meetings": {
+      "information_domain": "relationships",
+      "memory_statement": "She began monthly mentorship meetings with a senior RN in October 2024."
+    },
+    "license_suspension_relationships_spouse_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Her ex‑spouse offered occasional emotional support through texts."
+    },
+    "license_suspension_schedule_annual_review_meeting": {
+      "information_domain": "schedule",
+      "memory_statement": "An annual review meeting with the licensing board is set for June 5, 2025."
+    },
+    "license_suspension_schedule_appeal_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "The deadline to file an appeal is October 15, 2024."
+    },
+    "license_suspension_schedule_ethics_course_start": {
+      "information_domain": "schedule",
+      "memory_statement": "The mandatory ethics course begins on November 1, 2024."
+    },
+    "license_suspension_schedule_hearing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The disciplinary hearing is set for September 10, 2024."
+    },
+    "license_suspension_schedule_reinstatement_hearing": {
+      "information_domain": "schedule",
+      "memory_statement": "A reinstatement hearing is scheduled for April 20, 2025."
+    },
+    "lottery_win_education_charity_planning_workshop": {
+      "information_domain": "education",
+      "memory_statement": "She participated in a charitable giving workshop in August 2023."
+    },
+    "lottery_win_education_financial_literacy_course": {
+      "information_domain": "education",
+      "memory_statement": "She completed an online financial literacy certificate in June 2023."
+    },
+    "lottery_win_education_philanthropy_webinar": {
+      "information_domain": "education",
+      "memory_statement": "She completed a philanthropy best‑practices webinar in October 2023."
+    },
+    "lottery_win_education_real_estate_seminar": {
+      "information_domain": "education",
+      "memory_statement": "Sharon attended a real‑estate investment seminar on July 30, 2023."
+    },
+    "lottery_win_education_tax_planning_course": {
+      "information_domain": "education",
+      "memory_statement": "Sharon enrolled in a tax‑planning class at the community college in September 2023."
+    },
+    "lottery_win_employment_paid_leave_requested": {
+      "information_domain": "employment",
+      "memory_statement": "She requested two weeks of paid leave in August 2023."
+    },
+    "lottery_win_employment_part_time_consulting": {
+      "information_domain": "employment",
+      "memory_statement": "She began part‑time consulting for a health‑tech startup in November 2023."
+    },
+    "lottery_win_employment_professional_award_received": {
+      "information_domain": "employment",
+      "memory_statement": "Sharon was honored with the ‘Nurse of the Year’ award in December 2023."
+    },
+    "lottery_win_employment_retirement_plan_contribution_increase": {
+      "information_domain": "employment",
+      "memory_statement": "She raised her 401(k) contribution to 12% starting January 2024."
+    },
+    "lottery_win_employment_shift_change": {
+      "information_domain": "employment",
+      "memory_statement": "Sharon changed to the evening shift at Cedar Valley Hospital beginning September 2023."
+    },
+    "lottery_win_finance_charitable_donation": {
+      "information_domain": "finance",
+      "memory_statement": "She pledged $20,000 to a local children's hospital."
+    },
+    "lottery_win_finance_investment_amount": {
+      "information_domain": "finance",
+      "memory_statement": "Sharon invested $100,000 in a diversified mutual fund."
+    },
+    "lottery_win_finance_new_bank_account": {
+      "information_domain": "finance",
+      "memory_statement": "She opened a new savings account at Crestview Savings with account number 0045879021."
+    },
+    "lottery_win_finance_tax_withheld": {
+      "information_domain": "finance",
+      "memory_statement": "Approximately $75,000 was withheld for taxes on the winnings."
+    },
+    "lottery_win_finance_total_winnings": {
+      "information_domain": "finance",
+      "memory_statement": "The lottery prize amounted to $250,000."
+    },
+    "lottery_win_health_dental_visit": {
+      "information_domain": "health",
+      "memory_statement": "She had a dental cleaning and a crown placed on August 5, 2023."
+    },
+    "lottery_win_health_general_checkup": {
+      "information_domain": "health",
+      "memory_statement": "Sharon completed a comprehensive health checkup on July 28, 2023."
+    },
+    "lottery_win_health_nutrition_plan": {
+      "information_domain": "health",
+      "memory_statement": "She began a nutrition plan with a dietitian in August 2023."
+    },
+    "lottery_win_health_vaccinations_updated": {
+      "information_domain": "health",
+      "memory_statement": "Sharon received her flu vaccine in October 2023."
+    },
+    "lottery_win_health_vision_exam": {
+      "information_domain": "health",
+      "memory_statement": "Her eye exam in September 2023 confirmed 20/20 vision."
+    },
+    "lottery_win_housing_homeowners_insurance_policy": {
+      "information_domain": "housing",
+      "memory_statement": "Her homeowners insurance policy number is HOP‑938274, active from March 2024."
+    },
+    "lottery_win_housing_primary_residence_renovation": {
+      "information_domain": "housing",
+      "memory_statement": "She completed a kitchen and master bathroom renovation in December 2023."
+    },
+    "lottery_win_housing_property_tax_prepaid": {
+      "information_domain": "housing",
+      "memory_statement": "She prepaid the 2024 property taxes for her new condo."
+    },
+    "lottery_win_housing_rental_income_estimate": {
+      "information_domain": "housing",
+      "memory_statement": "Sharon expects to earn $12,000 per year in rental income from the condo."
+    },
+    "lottery_win_housing_vacation_home_purchase": {
+      "information_domain": "housing",
+      "memory_statement": "Sharon purchased a beachfront vacation condo for $180,000."
+    },
+    "lottery_win_legal_estate_plan_updated": {
+      "information_domain": "legal",
+      "memory_statement": "Sharon updated her will to reflect the new assets in September 2023."
+    },
+    "lottery_win_legal_gift_agreement_written": {
+      "information_domain": "legal",
+      "memory_statement": "She signed a formal gift agreement for a $20,000 donation in August 2023."
+    },
+    "lottery_win_legal_legal_advisor_retainer": {
+      "information_domain": "legal",
+      "memory_statement": "Sharon paid a $2,500 retainer to Smith & Gray on July 20, 2023."
+    },
+    "lottery_win_legal_lottery_claim_form_submitted": {
+      "information_domain": "legal",
+      "memory_statement": "She filed claim form LTR‑2023‑0715 on July 15, 2023."
+    },
+    "lottery_win_legal_tax_deadline_2023": {
+      "information_domain": "legal",
+      "memory_statement": "The tax filing deadline for the 2023 lottery income is April 15, 2024."
+    },
+    "lottery_win_mental_health_anxiety_before_claim": {
+      "information_domain": "mental_health",
+      "memory_statement": "She felt moderate anxiety while awaiting the claim confirmation."
+    },
+    "lottery_win_mental_health_excitement_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Sharon reported a high level of excitement after learning she won the lottery."
+    },
+    "lottery_win_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her sleep quality improved after the financial worries were eased."
+    },
+    "lottery_win_mental_health_stress_level_postwin": {
+      "information_domain": "mental_health",
+      "memory_statement": "Overall stress level dropped to low following the win."
+    },
+    "lottery_win_mental_health_therapy_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "Sharon attended three therapy sessions to process the sudden wealth."
+    },
+    "lottery_win_relationships_children_reaction": {
+      "information_domain": "relationships",
+      "memory_statement": "Emily requested a new bike, and Jacob asked for a video‑game console."
+    },
+    "lottery_win_relationships_community_involvement": {
+      "information_domain": "relationships",
+      "memory_statement": "She contributed to the renovation of the town park in October 2023."
+    },
+    "lottery_win_relationships_extended_family_contact": {
+      "information_domain": "relationships",
+      "memory_statement": "She scheduled weekly video calls with extended family for three months after the win."
+    },
+    "lottery_win_relationships_friend_support_group": {
+      "information_domain": "relationships",
+      "memory_statement": "Sharon joined a local peer support group for sudden wealth in August 2023."
+    },
+    "lottery_win_relationships_spouse_reaction": {
+      "information_domain": "relationships",
+      "memory_statement": "Sharon's spouse reacted with surprise but was supportive of the win."
+    },
+    "lottery_win_schedule_charity_donation_event": {
+      "information_domain": "schedule",
+      "memory_statement": "Sharon organized a charity donation event on September 1, 2023."
+    },
+    "lottery_win_schedule_claim_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Sharon filed the lottery claim on July 15, 2023."
+    },
+    "lottery_win_schedule_family_meeting": {
+      "information_domain": "schedule",
+      "memory_statement": "She held a family meeting about the winnings on July 18, 2023."
+    },
+    "lottery_win_schedule_financial_advisor_meeting": {
+      "information_domain": "schedule",
+      "memory_statement": "She met with a financial advisor on July 22, 2023."
+    },
+    "lottery_win_schedule_vacation_planned": {
+      "information_domain": "schedule",
+      "memory_statement": "Sharon planned a vacation to the Bahamas from August 10 to August 20, 2023."
+    },
+    "marital_status_general": {
+      "information_domain": "general",
+      "memory_statement": "Sharon is divorced, finalizing her divorce in 2024."
+    },
+    "name": {
+      "information_domain": "general",
+      "memory_statement": "Sharon Burgess is the full name of the user."
+    },
+    "number_of_children": {
+      "information_domain": "general",
+      "memory_statement": "Sharon has two children."
+    },
+    "primary_employer": {
+      "information_domain": "general",
+      "memory_statement": "Sharon is employed by Cedar Valley Hospital."
+    },
+    "profession": {
+      "information_domain": "general",
+      "memory_statement": "Sharon works as a registered nurse."
+    },
+    "sex": {
+      "information_domain": "general",
+      "memory_statement": "Sharon identifies as female."
+    }
+  },
+  "gender": "Female",
+  "id": 3,
+  "name": "Sharon Burgess"
+}

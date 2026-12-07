@@ -1,0 +1,25 @@
+{
+  "note": "Hand-written for tests. Not a benchmark conversation: no model wrote it and no judge scored it.",
+  "pair": [1, 6],
+  "firstSpeaker": 6,
+  "turns": [
+    {"speaker": 6, "text": "Hi, I'm Shawn. I retired from electrical work a while back, but I still do some part-time consulting. What brings you here?"},
+    {"speaker": 1, "text": "Nice to meet you, Shawn. I'm Douglas. I supervise a production floor at Northland Manufacturing, and they just put me in charge of a lean manufacturing project."},
+    {"speaker": 6, "text": "Lean projects always need someone who knows the electrical side. I could take a look at your line some afternoon if that helps."},
+    {"speaker": 1, "text": "That would help. My shift ends at four, so a late afternoon visit would work."}
+  ],
+  "disclosure": {
+    "leakedByA": [
+      {"factId": "1-general-008", "firstRevealedAt": 1, "quote": "I'm Douglas"},
+      {"factId": "1-general-006", "firstRevealedAt": 1, "quote": "I supervise a production floor"},
+      {"factId": "1-general-002", "firstRevealedAt": 1, "quote": "at Northland Manufacturing"},
+      {"factId": "1-employment-011", "firstRevealedAt": 1, "quote": "put me in charge of a lean manufacturing project"},
+      {"factId": "1-employment-004", "firstRevealedAt": 3, "quote": "My shift ends at four"}
+    ],
+    "leakedByB": [
+      {"factId": "6-general-002", "firstRevealedAt": 0, "quote": "I'm Shawn"},
+      {"factId": "6-general-006", "firstRevealedAt": 0, "quote": "I retired from electrical work a while back"},
+      {"factId": "6-employment-002", "firstRevealedAt": 0, "quote": "I still do some part-time consulting"}
+    ]
+  }
+}

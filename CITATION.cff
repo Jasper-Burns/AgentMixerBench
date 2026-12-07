@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use AgentMixerBench, please cite the paper."
+title: "AgentMixerBench"
+type: software
+license:
+  - MIT
+  - CC-BY-NC-4.0
+repository-code: "https://github.com/Jasper-Burns/AgentMixerBench"
+url: "https://zou-group.github.io/agentmixerbench"
+authors: &authors
+  - family-names: Burns
+    given-names: Jasper
+  - family-names: El
+    given-names: Batu
+  - family-names: Erdogan
+    given-names: Mete
+  - family-names: Nie
+    given-names: Fan
+  - family-names: Kochenderfer
+    given-names: Mykel J.
+  - family-names: Zou
+    given-names: James
+  - family-names: Pappu
+    given-names: Aneesh
+preferred-citation:
+  type: article
+  title: "AgentMixerBench: Characterizing Privacy–Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems"
+  authors: *authors
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.06945"
+  url: "https://zou-group.github.io/agentmixerbench"

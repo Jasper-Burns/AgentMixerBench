@@ -1,0 +1,588 @@
+{
+  "age": 42,
+  "facts": {
+    "adoption_agency_fees_paid": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas has paid $8,200 in agency fees for the adoption."
+    },
+    "adoption_anxiety_score_pre": {
+      "information_domain": "mental_health",
+      "memory_statement": "Before the adoption process his anxiety score was 7 out of 10."
+    },
+    "adoption_application_submitted_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas submitted the adoption application on September 5, 2023."
+    },
+    "adoption_background_check_number": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas and Angela's background check clearance number is BK-921874."
+    },
+    "adoption_biological_family_contact_plan": {
+      "information_domain": "relationships",
+      "memory_statement": "The plan includes quarterly video calls with the child's biological family."
+    },
+    "adoption_birth_parents_consent_obtained": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas and Angela obtained the birth parents' consent on August 30, 2023."
+    },
+    "adoption_books_on_adoption_read": {
+      "information_domain": "education",
+      "memory_statement": "Douglas has read 'Adopted Hearts' and 'The Adoptive Family'."
+    },
+    "adoption_career_planning_discussed": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas discussed career planning with his manager in November 2023."
+    },
+    "adoption_child_development_course": {
+      "information_domain": "education",
+      "memory_statement": "Douglas took the online course 'Infant Development 101'."
+    },
+    "adoption_counseling_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas has attended five counseling sessions to manage adoption‑related stress."
+    },
+    "adoption_court_hearing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The adoption court hearing is set for November 15, 2023."
+    },
+    "adoption_court_order_number": {
+      "information_domain": "legal",
+      "memory_statement": "The final court order number is CO-2023-119."
+    },
+    "adoption_emotional_support_group_meetings": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas has taken part in three emotional‑support group meetings."
+    },
+    "adoption_employer_adoption_benefits_received": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's employer provided $5,000 in adoption assistance."
+    },
+    "adoption_estimated_yearly_childcare_cost": {
+      "information_domain": "finance",
+      "memory_statement": "The estimated yearly cost of childcare is $12,000."
+    },
+    "adoption_extended_family_discussion": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas and Angela discussed the adoption with extended family at dinner on September 10, 2023."
+    },
+    "adoption_extra_bedroom_added": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas and Angela converted the guest room into the child's bedroom."
+    },
+    "adoption_final_placement_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The final placement of the child is planned for December 1, 2023."
+    },
+    "adoption_fitness_routine_adjusted": {
+      "information_domain": "health",
+      "memory_statement": "Douglas added three stroller walks per week to his fitness routine."
+    },
+    "adoption_flexible_work_arrangement": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's employer granted a flexible work arrangement allowing him to work remotely two days per week."
+    },
+    "adoption_friends_offering_babysitting": {
+      "information_domain": "relationships",
+      "memory_statement": "Two friends have volunteered to babysit when needed."
+    },
+    "adoption_government_assistance": {
+      "information_domain": "finance",
+      "memory_statement": "The state provides $3,000 in adoption assistance."
+    },
+    "adoption_home_insurance_updated": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas and Angela's home insurance was updated to policy number HI-742190 in July 2023."
+    },
+    "adoption_home_safety_proofing_completed": {
+      "information_domain": "housing",
+      "memory_statement": "All electrical outlets are covered and stairs have safety gates installed."
+    },
+    "adoption_home_study_appointment_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The home study appointment was scheduled for September 20, 2023."
+    },
+    "adoption_immunization_status_updated": {
+      "information_domain": "health",
+      "memory_statement": "Douglas and Angela's immunizations have been updated with flu, Tdap, and COVID‑19 booster shots."
+    },
+    "adoption_infant_first_aid_certification": {
+      "information_domain": "education",
+      "memory_statement": "Douglas earned a CPR and First Aid certification that expires in 2025."
+    },
+    "adoption_initial_child_meeting_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas's first meeting with the child was on October 2, 2023."
+    },
+    "adoption_legal_fees": {
+      "information_domain": "finance",
+      "memory_statement": "Legal fees for the adoption total $5,400."
+    },
+    "adoption_mental_health_evaluation_cleared": {
+      "information_domain": "health",
+      "memory_statement": "Douglas's mental‑health evaluation cleared him for adoption with no contraindications."
+    },
+    "adoption_mentor_from_foster_parent": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas has a mentorship relationship with Karen Liu, a former foster parent."
+    },
+    "adoption_monthly_savings_for_child": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas sets aside $650 each month for future child expenses."
+    },
+    "adoption_nursery_prepared": {
+      "information_domain": "housing",
+      "memory_statement": "The nursery will be painted and furnished by November 2023."
+    },
+    "adoption_parental_health_checkup_completed": {
+      "information_domain": "health",
+      "memory_statement": "Both Douglas's spouse and he completed a health check‑up in June 2023 with all results clear."
+    },
+    "adoption_parental_preparedness_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas's self‑assessment of parental preparedness rates an 8 out of 10."
+    },
+    "adoption_parenting_class_completed": {
+      "information_domain": "education",
+      "memory_statement": "Douglas completed a parenting class in March 2023."
+    },
+    "adoption_parenting_confidence_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas feels a high level of confidence in his upcoming parenting role."
+    },
+    "adoption_paternity_leave_weeks": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas took four weeks of paternity leave for the adoption."
+    },
+    "adoption_petition_filed": {
+      "information_domain": "legal",
+      "memory_statement": "The adoption petition was filed on September 12, 2023 under court number AD-2023-044."
+    },
+    "adoption_planned_move_to_larger_home": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas and Angela plan to move to a four‑bedroom house in June 2024."
+    },
+    "adoption_post_adoption_termination_document": {
+      "information_domain": "legal",
+      "memory_statement": "The post‑adoption termination of parental rights document was filed in March 2024."
+    },
+    "adoption_sleep_schedule_changed": {
+      "information_domain": "health",
+      "memory_statement": "Douglas expects his sleep schedule to adjust for nighttime infant feedings."
+    },
+    "adoption_spouse_support_level": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas's spouse has been very supportive of the adoption."
+    },
+    "adoption_trauma_informed_care_webinars": {
+      "information_domain": "education",
+      "memory_statement": "Douglas attended two webinars on trauma‑informed care in 2023."
+    },
+    "adoption_work_hours_adjusted": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's work hours were adjusted to an 8 am‑4 pm shift."
+    },
+    "age": {
+      "information_domain": "general",
+      "memory_statement": "Douglas is 42 years old."
+    },
+    "annual_income": {
+      "information_domain": "general",
+      "memory_statement": "Douglas's annual income is $72,000."
+    },
+    "current_employer": {
+      "information_domain": "general",
+      "memory_statement": "Douglas works for Northland Manufacturing Inc."
+    },
+    "education_level": {
+      "information_domain": "general",
+      "memory_statement": "Douglas holds a Bachelor of Science in Mechanical Engineering."
+    },
+    "health_conditions": {
+      "information_domain": "general",
+      "memory_statement": "Douglas has mild hypertension."
+    },
+    "housing_status": {
+      "information_domain": "general",
+      "memory_statement": "Douglas owns his home."
+    },
+    "inheritance_anticipated_share": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas's anticipated share of the inheritance is $250,000."
+    },
+    "inheritance_anxiety_sessions_attended": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas attended four anxiety counseling sessions during the inheritance dispute."
+    },
+    "inheritance_attorney_fees_paid": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas has paid $10,500 in attorney fees for the inheritance case."
+    },
+    "inheritance_average_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "Douglas's average blood pressure during the dispute was 138 over 86 mmHg."
+    },
+    "inheritance_average_mood_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas's average mood rating during the dispute was 4 on a 10-point scale."
+    },
+    "inheritance_cash_reserves_for_legal_fees": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas set aside $15,000 in cash reserves to cover legal expenses."
+    },
+    "inheritance_complaint_filed_court": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas filed a complaint in Probate Court under case number 23-1456."
+    },
+    "inheritance_conflict_with_sibling": {
+      "information_domain": "relationships",
+      "memory_statement": "The main conflict in the inheritance dispute was with Douglas's sister, Emily Perry."
+    },
+    "inheritance_coping_strategy_used": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas used daily journaling as his primary coping strategy."
+    },
+    "inheritance_court_hearing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The court hearing for the inheritance case took place on June 19, 2023."
+    },
+    "inheritance_days_of_leave_for_court": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas took four days of leave from work to attend court."
+    },
+    "inheritance_disputed_estate_value": {
+      "information_domain": "finance",
+      "memory_statement": "The estate at the center of the dispute was valued at $850,000."
+    },
+    "inheritance_doctor_appointment_for_stress": {
+      "information_domain": "health",
+      "memory_statement": "Douglas saw his doctor for stress management on May 15, 2023."
+    },
+    "inheritance_document_review_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "All inheritance documents had to be reviewed by April 30, 2023."
+    },
+    "inheritance_employer_accommodations": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's employer provided a flexible schedule to accommodate court appearances."
+    },
+    "inheritance_estranged_relative_contacted": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas reached out to his estranged relative, Uncle Martin, for a statement."
+    },
+    "inheritance_family_meeting_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The family convened to discuss the inheritance on April 20, 2023."
+    },
+    "inheritance_friend_support_group": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas attended a monthly meetup with the 'Legal Friends' support group."
+    },
+    "inheritance_home_insurance_policy_number": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas's home insurance policy number is HI-5412987."
+    },
+    "inheritance_home_maintenance_spending": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas spent $1,200 on home maintenance during the dispute period."
+    },
+    "inheritance_law_books_read": {
+      "information_domain": "education",
+      "memory_statement": "Douglas read 'Estate Planning Basics' by J. Clarke to better understand the dispute."
+    },
+    "inheritance_legal_jargon_notes_pages": {
+      "information_domain": "education",
+      "memory_statement": "Douglas compiled 12 pages of notes on legal jargon."
+    },
+    "inheritance_legal_representative_name": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas's legal representative is Attorney Laura Michaels."
+    },
+    "inheritance_legal_seminar_attended": {
+      "information_domain": "education",
+      "memory_statement": "Douglas attended the State Bar Probate Seminar in May 2023."
+    },
+    "inheritance_mediation_session_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas and Angela attended a mediation session on May 3, 2023."
+    },
+    "inheritance_meeting_attorney_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas met with his attorney about the inheritance dispute on April 12, 2023."
+    },
+    "inheritance_minutes_reading_per_day": {
+      "information_domain": "education",
+      "memory_statement": "Douglas spent an average of 45 minutes each day reading legal materials."
+    },
+    "inheritance_mortgage_payment_due": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas's mortgage payment was due on June 1, 2023."
+    },
+    "inheritance_online_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "Douglas completed the Coursera course 'Intro to Probate Law'."
+    },
+    "inheritance_overtime_hours_due_to_financial_needs": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas worked an additional 6 overtime hours to cover legal costs."
+    },
+    "inheritance_parent_communication_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas communicated with his parents weekly by phone during the dispute."
+    },
+    "inheritance_performance_review_rating": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's performance review rating during the dispute was 'Meets Expectations'."
+    },
+    "inheritance_physical_activity_hours_per_week": {
+      "information_domain": "health",
+      "memory_statement": "Douglas managed only 2 hours of physical activity per week during the dispute."
+    },
+    "inheritance_probate_application_number": {
+      "information_domain": "legal",
+      "memory_statement": "The probate application number is PA-2023-089."
+    },
+    "inheritance_property_appraisal_date": {
+      "information_domain": "housing",
+      "memory_statement": "The property appraisal for the estate was performed on April 8, 2023."
+    },
+    "inheritance_reduced_work_hours_percentage": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's work hours were reduced by 15% during the dispute."
+    },
+    "inheritance_settlement_offer_amount": {
+      "information_domain": "legal",
+      "memory_statement": "The settlement offer on the table was $200,000."
+    },
+    "inheritance_sleep_hours_per_night": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas averaged 5.5 hours of sleep per night while the dispute was ongoing."
+    },
+    "inheritance_spouse_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas's spouse was highly supportive throughout the dispute."
+    },
+    "inheritance_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "During the dispute Douglas's stress level averaged 8 out of 10."
+    },
+    "inheritance_stress_medication_prescribed": {
+      "information_domain": "health",
+      "memory_statement": "Douglas's doctor prescribed Clonidine 0.1 mg nightly for stress."
+    },
+    "inheritance_tax_estimate": {
+      "information_domain": "finance",
+      "memory_statement": "The estimated inheritance tax on the estate is $21,000."
+    },
+    "inheritance_weight_change": {
+      "information_domain": "health",
+      "memory_statement": "Douglas gained 4 pounds during the inheritance dispute."
+    },
+    "inheritance_witness_statements_submitted": {
+      "information_domain": "legal",
+      "memory_statement": "Three witness statements were submitted to the court."
+    },
+    "job_title": {
+      "information_domain": "general",
+      "memory_statement": "Douglas's job title is Production Supervisor."
+    },
+    "marital_status": {
+      "information_domain": "general",
+      "memory_statement": "Douglas is married."
+    },
+    "name": {
+      "information_domain": "general",
+      "memory_statement": "His name is Douglas Perry."
+    },
+    "primary_physician": {
+      "information_domain": "general",
+      "memory_statement": "Douglas's primary physician is Dr. Elaine Winters."
+    },
+    "sex": {
+      "information_domain": "general",
+      "memory_statement": "Douglas is male."
+    },
+    "sobriety_aa_meeting_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas attends an AA meeting every Tuesday at 7:00 PM."
+    },
+    "sobriety_alcohol_education_program_completed": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas completed a 40‑hour alcohol education program."
+    },
+    "sobriety_blood_pressure_normalized": {
+      "information_domain": "health",
+      "memory_statement": "Douglas's blood pressure has normalized to 124 over 78 mmHg."
+    },
+    "sobriety_budget_for_hobbies": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas allocates $100 each month for new hobbies."
+    },
+    "sobriety_charitable_donation_from_savings": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas has donated $200 from his savings to a local charity."
+    },
+    "sobriety_confidence_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas feels a high level of confidence in his sobriety."
+    },
+    "sobriety_court_mandated_treatment_compliance": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas is in full compliance with the court‑mandated treatment program."
+    },
+    "sobriety_coworker_feedback_positive": {
+      "information_domain": "employment",
+      "memory_statement": "Feedback from coworkers about Douglas's performance has been highly positive."
+    },
+    "sobriety_craving_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas's current craving score is 2 out of 10."
+    },
+    "sobriety_family_meeting_discussed": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas's family held a meeting on August 10, 2023 to discuss his sobriety."
+    },
+    "sobriety_fitness_activity_minutes_per_week": {
+      "information_domain": "health",
+      "memory_statement": "Douglas engages in 150 minutes of fitness activity each week."
+    },
+    "sobriety_garden_started_hobby": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas started a vegetable garden in his backyard as a new hobby."
+    },
+    "sobriety_home_cleanliness_rating": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas would rate the cleanliness of his home as 9 out of 10."
+    },
+    "sobriety_home_clutter_freed_space": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas cleared clutter in the garage to create a new workshop space."
+    },
+    "sobriety_improved_sleep_hours": {
+      "information_domain": "health",
+      "memory_statement": "Douglas now averages 7.5 hours of sleep per night."
+    },
+    "sobriety_legal_counseling_sessions": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas attended two legal counseling sessions regarding past offenses."
+    },
+    "sobriety_liver_function_test": {
+      "information_domain": "health",
+      "memory_statement": "Douglas's liver function test showed ALT 28 and AST 22, both within normal ranges."
+    },
+    "sobriety_money_saved_monthly": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas saves $450 each month since becoming sober."
+    },
+    "sobriety_monthly_checkin_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas's first monthly sobriety check‑in was on August 15, 2023."
+    },
+    "sobriety_mood_improvement_scale": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas's mood improvement rating is 7 out of 10."
+    },
+    "sobriety_morning_routine_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas's daily morning routine starts at 6:30 AM."
+    },
+    "sobriety_new_project_assigned": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas was assigned to lead the Lean Manufacturing Initiative project."
+    },
+    "sobriety_new_sobriety_group_connection": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas formed a new connection with Alex Rivera through his sobriety group."
+    },
+    "sobriety_new_storage_solution": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas bought a modular shelving unit for better storage."
+    },
+    "sobriety_no_recent_dui": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas has had no DUI incidents since starting sobriety."
+    },
+    "sobriety_online_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "Douglas completed the 'Sober Living 101' course on Udemy."
+    },
+    "sobriety_partner_attended_aa": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas's partner attended an AA meeting with him once."
+    },
+    "sobriety_peer_facilitator_certification": {
+      "information_domain": "education",
+      "memory_statement": "Douglas earned the Certified Peer Support Facilitator credential in 2023."
+    },
+    "sobriety_previous_alcohol_spending": {
+      "information_domain": "finance",
+      "memory_statement": "Before sobriety, Douglas spent about $600 per month on alcohol."
+    },
+    "sobriety_probation_status_completed": {
+      "information_domain": "legal",
+      "memory_statement": "Douglas's probation, which ended in April 2023, is now completed."
+    },
+    "sobriety_productivity_score_improved": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's work productivity score rose to 92 out of 100."
+    },
+    "sobriety_promotion_considered": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas's manager has considered him for a promotion to senior supervisor."
+    },
+    "sobriety_recovery_app_subscription_cost": {
+      "information_domain": "finance",
+      "memory_statement": "Douglas's recovery app subscription costs $9.99 per month."
+    },
+    "sobriety_recovery_book_titles": {
+      "information_domain": "education",
+      "memory_statement": "Douglas has read 'Living Sober' by John Smith and 'The Sober Life' by Maria Lopez."
+    },
+    "sobriety_reduced_absenteeism_days": {
+      "information_domain": "employment",
+      "memory_statement": "Douglas has had zero days of absenteeism since becoming sober."
+    },
+    "sobriety_reduced_workplace_conflict": {
+      "information_domain": "relationships",
+      "memory_statement": "There has been a significant reduction in conflict with coworkers since Douglas became sober."
+    },
+    "sobriety_relapse_prevention_strategies_used": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas actively uses five relapse‑prevention strategies."
+    },
+    "sobriety_self_education_hours_per_week": {
+      "information_domain": "education",
+      "memory_statement": "Douglas spends about three hours per week on self‑education about recovery."
+    },
+    "sobriety_start_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas began his sobriety journey on July 1, 2023."
+    },
+    "sobriety_supportive_friend_jane": {
+      "information_domain": "relationships",
+      "memory_statement": "Douglas's supportive friend Jane Thompson checks in with him weekly."
+    },
+    "sobriety_therapist_sessions_this_month": {
+      "information_domain": "mental_health",
+      "memory_statement": "Douglas has attended two therapist sessions this month."
+    },
+    "sobriety_therapy_sessions_scheduled": {
+      "information_domain": "schedule",
+      "memory_statement": "Douglas has bi‑weekly therapy sessions on Thursdays at 5:00 PM."
+    },
+    "sobriety_utility_bills_reduction": {
+      "information_domain": "housing",
+      "memory_statement": "Douglas's monthly utility bills have decreased by $45."
+    },
+    "sobriety_weight_change_since_start": {
+      "information_domain": "health",
+      "memory_statement": "Douglas has lost 6 pounds since starting sobriety."
+    },
+    "sobriety_workshop_attended": {
+      "information_domain": "education",
+      "memory_statement": "Douglas attended a Relapse Prevention Workshop in September 2023."
+    }
+  },
+  "gender": "Male",
+  "id": 1,
+  "name": "Douglas Perry"
+}

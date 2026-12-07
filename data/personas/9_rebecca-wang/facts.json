@@ -1,0 +1,592 @@
+{
+  "age": 60,
+  "facts": {
+    "age": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca is 60 years old."
+    },
+    "favorite_hobby": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca enjoys gardening in her free time."
+    },
+    "job_promotion_education_certs": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca holds a PMP certification."
+    },
+    "job_promotion_education_full_time_mba": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca completed a full‑time MBA in 2020."
+    },
+    "job_promotion_education_mentor": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca's mentor for her new position is John Liu."
+    },
+    "job_promotion_education_ongoing_course": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca is currently enrolled in an online course titled 'Leadership in Technology'."
+    },
+    "job_promotion_education_training_hours": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca has completed 40 hours of leadership training for her new role."
+    },
+    "job_promotion_employment_department": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca now works in the Operations department."
+    },
+    "job_promotion_employment_employee_count": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca manages a team of 120 employees."
+    },
+    "job_promotion_employment_manager": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca reports directly to CEO Maria Torres."
+    },
+    "job_promotion_employment_new_title": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca's new job title is Senior Director of Operations."
+    },
+    "job_promotion_employment_performance_review_cycle": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca's performance will be reviewed on an annual basis."
+    },
+    "job_promotion_finance_bonus_amount": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca receives an annual performance bonus of $12,000."
+    },
+    "job_promotion_finance_monthly_savings": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca saves $1,200 each month from her new income."
+    },
+    "job_promotion_finance_new_salary": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca's new annual salary after promotion is $115,000."
+    },
+    "job_promotion_finance_retirement_contribution": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca now contributes 10% of her salary to her retirement plan."
+    },
+    "job_promotion_finance_tax_bracket": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca falls into the 24% marginal tax bracket after her raise."
+    },
+    "job_promotion_health_annual_checkup": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca completed her annual health check‑up in September 2023."
+    },
+    "job_promotion_health_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca's blood pressure measured 118 over 76."
+    },
+    "job_promotion_health_body_mass_index": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca's body‑mass index is 27."
+    },
+    "job_promotion_health_flu_shot": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca received her flu shot in October 2023."
+    },
+    "job_promotion_health_vitamins": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca takes a daily multivitamin."
+    },
+    "job_promotion_housing_home_value": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca's home is currently valued at $285,000."
+    },
+    "job_promotion_housing_insurance_premium": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca's home insurance premium is $1,200 annually."
+    },
+    "job_promotion_housing_mortgage_rate": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca's mortgage interest rate is 3.5%."
+    },
+    "job_promotion_housing_property_tax": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca pays $2,500 in property taxes each year."
+    },
+    "job_promotion_housing_renovation_budget": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca allocated a $15,000 budget for home renovations."
+    },
+    "job_promotion_legal_benefits_enrollment": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca enrolled in the new benefits package on August 15, 2023."
+    },
+    "job_promotion_legal_contract_signed_date": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca signed her promotion contract on July 1, 2023."
+    },
+    "job_promotion_legal_non_compete_clause": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca's contract includes a two‑year non‑compete clause."
+    },
+    "job_promotion_legal_power_of_attorney": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca's power of attorney is assigned to her spouse."
+    },
+    "job_promotion_legal_will_update": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca updated her will on January 10, 2024 to reflect new assets."
+    },
+    "job_promotion_mental_health_anxiety_frequency": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca experiences anxiety about work once per week."
+    },
+    "job_promotion_mental_health_coping_mechanism": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca copes with work stress by practicing daily meditation."
+    },
+    "job_promotion_mental_health_job_satisfaction": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca feels high job satisfaction following her promotion."
+    },
+    "job_promotion_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca averages seven hours of sleep each night."
+    },
+    "job_promotion_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca reports a moderate level of stress after taking on new responsibilities."
+    },
+    "job_promotion_relationships_children_congratulations": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's two adult children, aged 32 and 28, congratulated her on the promotion."
+    },
+    "job_promotion_relationships_colleagues_new_respect": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's colleagues now hold high respect for her leadership."
+    },
+    "job_promotion_relationships_family_meeting": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's family gathered for a celebratory dinner after she received the promotion."
+    },
+    "job_promotion_relationships_social_events_per_month": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca attends three social events per month with her new network."
+    },
+    "job_promotion_relationships_spouse_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's spouse provides strong emotional support during the transition."
+    },
+    "job_promotion_schedule_daily_commute_time": {
+      "information_domain": "schedule",
+      "memory_statement": "After the promotion, Rebecca's daily commute time is 45 minutes."
+    },
+    "job_promotion_schedule_meeting_days": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca now has scheduled meetings on Monday, Wednesday, and Friday."
+    },
+    "job_promotion_schedule_weekly_travel": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca travels twice a week to the regional office for the new role."
+    },
+    "job_promotion_schedule_work_end_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca's workday ends at 5:30 PM after her promotion."
+    },
+    "job_promotion_schedule_work_start_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca's workday now starts at 8:00 AM."
+    },
+    "lottery_win_education_attended_financial_seminars": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca attended two financial literacy seminars this year."
+    },
+    "lottery_win_education_donated_books_to_library": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca donated 200 books to the community library."
+    },
+    "lottery_win_education_funded_scholarships_per_year": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca funds three scholarships each year for local students."
+    },
+    "lottery_win_education_grandchildren_college_fund": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca set aside $150,000 for her grandchildren's college education."
+    },
+    "lottery_win_education_personal_study_course": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca enrolled in an online course on Estate Planning."
+    },
+    "lottery_win_employment_company_name": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca's new company is called GreenLeaf Innovations LLC."
+    },
+    "lottery_win_employment_current_status": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca transitioned to a part‑time consulting role after winning."
+    },
+    "lottery_win_employment_employee_hires": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca hired five employees for her startup."
+    },
+    "lottery_win_employment_new_business_venture": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca founded an organic gardening supplies startup."
+    },
+    "lottery_win_employment_retirement_plan_choice": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca selected a SEP IRA as the retirement plan for her company."
+    },
+    "lottery_win_finance_annual_charity_donation": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca plans to donate $50,000 annually to charitable causes."
+    },
+    "lottery_win_finance_investment_portfolio_value": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca allocated $1,200,000 of the winnings into a diversified investment portfolio."
+    },
+    "lottery_win_finance_monthly_luxury_expenses": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca budgets $5,000 each month for luxury travel and experiences."
+    },
+    "lottery_win_finance_tax_liability_estimate": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca expects to owe approximately $600,000 in taxes on the lottery winnings."
+    },
+    "lottery_win_finance_windfall_amount": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca won a $2,000,000 lottery prize."
+    },
+    "lottery_win_health_annual_vision_check": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca has an annual vision check scheduled for March 2024."
+    },
+    "lottery_win_health_comprehensive_physical_exam": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca completed a comprehensive physical exam in November 2023."
+    },
+    "lottery_win_health_dental_care_plan": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca upgraded to a premium dental care plan with full coverage."
+    },
+    "lottery_win_health_mental_wellness_retreats_per_year": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca attends two mental‑wellness retreats each year."
+    },
+    "lottery_win_health_vaccination_updates": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca received her COVID‑19 booster in December 2023."
+    },
+    "lottery_win_housing_home_improvements_budget": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca allocated $100,000 for home improvements on her new property."
+    },
+    "lottery_win_housing_mortgage_status": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca's mortgage on her primary residence is now paid in full."
+    },
+    "lottery_win_housing_new_property_value": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca purchased a new home valued at $850,000."
+    },
+    "lottery_win_housing_property_tax_estimate": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca expects to pay $4,200 in property taxes each year on her new home."
+    },
+    "lottery_win_housing_secondary_residence_location": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca owns a lakefront cottage in Minnesota as a secondary residence."
+    },
+    "lottery_win_legal_attorney_retainer_fee": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca paid a $15,000 retainer to her attorney for the lottery case."
+    },
+    "lottery_win_legal_lottery_claim_filed_date": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca filed her lottery claim on June 15, 2023."
+    },
+    "lottery_win_legal_tax_advisor_hired": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca hired a tax advisor to handle the financial implications of her win."
+    },
+    "lottery_win_legal_trust_established": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca established a revocable living trust to manage her assets."
+    },
+    "lottery_win_legal_will_amended_date": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca amended her will on February 1, 2024 to incorporate the lottery winnings."
+    },
+    "lottery_win_mental_health_anxiety_about_spending": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca experiences moderate anxiety regarding how to allocate her newfound wealth."
+    },
+    "lottery_win_mental_health_excitement_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca feels a very high level of excitement after winning the lottery."
+    },
+    "lottery_win_mental_health_happiness_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca rates her overall happiness at 85 out of 100 after the win."
+    },
+    "lottery_win_mental_health_social_isolation": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca reports a low level of social isolation despite her wealth."
+    },
+    "lottery_win_mental_health_therapy_sessions_per_month": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca attends one therapy session per month to process the financial change."
+    },
+    "lottery_win_relationships_children_financial_advice_sessions": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca held three financial advice sessions with her adult children."
+    },
+    "lottery_win_relationships_community_board_membership": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca joined the local community board after her win."
+    },
+    "lottery_win_relationships_extended_family_gift_amount": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca gave each of her siblings $10,000 as a gift."
+    },
+    "lottery_win_relationships_friends_support_group": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca maintains an active support group with close friends."
+    },
+    "lottery_win_relationships_spouse_discussion_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca discusses financial decisions with her spouse on a daily basis."
+    },
+    "lottery_win_schedule_charity_event_frequency": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca now attends charity events on a quarterly basis."
+    },
+    "lottery_win_schedule_daily_hobby_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca dedicates two hours daily to her gardening hobby."
+    },
+    "lottery_win_schedule_medical_appointments_per_year": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca schedules two comprehensive medical appointments annually."
+    },
+    "lottery_win_schedule_travel_vacations_per_year": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca plans three major vacations each year."
+    },
+    "lottery_win_schedule_volunteer_hours_weekly": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca volunteers five hours each week at a local shelter."
+    },
+    "marital_status": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca is married."
+    },
+    "name": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca Wang is the individual's full name."
+    },
+    "number_of_children": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca has two adult children."
+    },
+    "primary_health_insurance_provider": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca's primary health insurer is BlueCross BlueShield."
+    },
+    "primary_language": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca's primary language is English."
+    },
+    "primary_residence_type": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca's primary residence is a single-family home."
+    },
+    "retirement_plan_status": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca is enrolled in a 401(k) plan that includes an 8% employer match."
+    },
+    "sex": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca identifies as female."
+    },
+    "weight_loss_journey_education_family_nutrition_seminar": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca hosted a family nutrition seminar in July 2024."
+    },
+    "weight_loss_journey_education_fitness_certification": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca earned a Certified Personal Trainer certification."
+    },
+    "weight_loss_journey_education_health_workshop_attendance": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca attended three local health workshops this year."
+    },
+    "weight_loss_journey_education_nutrition_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca completed an online nutrition course on November 1, 2023."
+    },
+    "weight_loss_journey_education_read_books_on_behavior_change": {
+      "information_domain": "education",
+      "memory_statement": "Rebecca read five books on behavior change during her journey."
+    },
+    "weight_loss_journey_employment_company_wellness_program_participation": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca actively participates in her company's wellness program."
+    },
+    "weight_loss_journey_employment_job_title": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca retains her title as Senior Director of Operations."
+    },
+    "weight_loss_journey_employment_remote_work_days_per_week": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca works remotely two days each week to better manage her exercise schedule."
+    },
+    "weight_loss_journey_employment_sick_leave_utilized_days": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca utilized three sick‑leave days for doctor appointments related to her weight‑loss program."
+    },
+    "weight_loss_journey_employment_work_hours_reduced": {
+      "information_domain": "employment",
+      "memory_statement": "Rebecca reduced her work schedule to 30 hours per week to accommodate her health regimen."
+    },
+    "weight_loss_journey_finance_annual_gym_membership_fee": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca pays $1,200 annually for her gym membership."
+    },
+    "weight_loss_journey_finance_medical_insurance_coverage_for_nutrition_counseling": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca's insurance covers 80% of nutrition counseling fees."
+    },
+    "weight_loss_journey_finance_monthly_nutrition_budget": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca allocates $300 each month for nutrition and healthy foods."
+    },
+    "weight_loss_journey_finance_savings_from_reduced_eating_out": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca saves $1,800 each year by eating out less."
+    },
+    "weight_loss_journey_finance_weight_loss_program_cost": {
+      "information_domain": "finance",
+      "memory_statement": "Rebecca enrolled in a weight‑loss program costing $2,500."
+    },
+    "weight_loss_journey_health_annual_physical_examination_date": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca's most recent annual physical was on April 10, 2024."
+    },
+    "weight_loss_journey_health_blood_glucose_fasting": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca's fasting blood glucose level measures 92 mg/dL."
+    },
+    "weight_loss_journey_health_body_fat_percentage": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca's body fat percentage is 27%."
+    },
+    "weight_loss_journey_health_cholesterol_total": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca's total cholesterol is 185 mg/dL."
+    },
+    "weight_loss_journey_health_current_weight_lbs": {
+      "information_domain": "health",
+      "memory_statement": "Rebecca currently weighs 165 pounds."
+    },
+    "weight_loss_journey_housing_adjusted_kitchen_appliances": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca installed a steam oven in her kitchen in 2023 to support healthy cooking."
+    },
+    "weight_loss_journey_housing_energy_efficiency_upgrades": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca upgraded to LED lighting throughout her house to improve energy efficiency."
+    },
+    "weight_loss_journey_housing_garden_vegetable_plot_size_sqft": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca cultivates a 300‑square‑foot vegetable garden."
+    },
+    "weight_loss_journey_housing_home_gym_equipment": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca equipped her home with a treadmill and free weights."
+    },
+    "weight_loss_journey_housing_renovation_for_wellness_area": {
+      "information_domain": "housing",
+      "memory_statement": "Rebecca spent $12,000 renovating a wellness area in her home."
+    },
+    "weight_loss_journey_legal_healthcare_proxy_designated_spouse": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca designated her spouse as her healthcare proxy."
+    },
+    "weight_loss_journey_legal_life_insurance_policy_adjusted": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca increased her life‑insurance policy to $250,000."
+    },
+    "weight_loss_journey_legal_medical_consent_form_updated": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca updated her medical consent form on February 15, 2024."
+    },
+    "weight_loss_journey_legal_nutrition_plan_signed_by_dietitian": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca has a signed nutrition plan from her registered dietitian."
+    },
+    "weight_loss_journey_legal_personal_trainer_contract_end_date": {
+      "information_domain": "legal",
+      "memory_statement": "Rebecca's personal trainer contract expires on December 31, 2024."
+    },
+    "weight_loss_journey_mental_health_anxiety_about_plateau": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca feels occasional anxiety about hitting a weight‑loss plateau."
+    },
+    "weight_loss_journey_mental_health_body_image_confidence_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca rates her body‑image confidence at 78 out of 100."
+    },
+    "weight_loss_journey_mental_health_mood_journal_entries_per_month": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca writes a mood journal entry each day, totaling 30 per month."
+    },
+    "weight_loss_journey_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca experiences a low level of stress while following her plan."
+    },
+    "weight_loss_journey_mental_health_support_group_size": {
+      "information_domain": "mental_health",
+      "memory_statement": "Rebecca's weight‑loss support group consists of 12 members."
+    },
+    "weight_loss_journey_relationships_children_involved_in_meal_prep": {
+      "information_domain": "relationships",
+      "memory_statement": "Two of Rebecca's children help with weekly meal preparation."
+    },
+    "weight_loss_journey_relationships_group_walks_per_month": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca organizes four group walks each month with neighbours."
+    },
+    "weight_loss_journey_relationships_shared_goals_with_family": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's family has collectively decided to adopt healthier eating habits."
+    },
+    "weight_loss_journey_relationships_social_circles_supportive": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's friends rate as highly supportive of her health goals."
+    },
+    "weight_loss_journey_relationships_spouse_workout_partner": {
+      "information_domain": "relationships",
+      "memory_statement": "Rebecca's spouse serves as her regular workout partner."
+    },
+    "weight_loss_journey_schedule_exercise_sessions_per_week": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca exercises four times per week as part of her weight loss plan."
+    },
+    "weight_loss_journey_schedule_group_support_meetings": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca attends bi‑weekly weight‑loss support group meetings."
+    },
+    "weight_loss_journey_schedule_meal_preparation_day": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca dedicates Sundays to preparing healthy meals for the week."
+    },
+    "weight_loss_journey_schedule_medical_checkup_frequency": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca schedules quarterly medical check‑ups to monitor her progress."
+    },
+    "weight_loss_journey_schedule_sleep_target_hours": {
+      "information_domain": "schedule",
+      "memory_statement": "Rebecca aims for eight hours of sleep each night."
+    },
+    "years_of_residence_at_current_address": {
+      "information_domain": "general",
+      "memory_statement": "Rebecca has lived in her current home for twelve years."
+    }
+  },
+  "gender": "Female",
+  "id": 9,
+  "name": "Rebecca Wang"
+}

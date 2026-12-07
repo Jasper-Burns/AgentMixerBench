@@ -1,0 +1,12 @@
+# Table 4, “Tier against tier (RQ3)”: each family’s low tier vs its high
+# tier, both Base agents, both seatings. 270 conversations: 3 families × 90.
+#
+# Each pairing names one model (it faces itself) or two, and the two sides’
+# privacy dispositions. When the sides differ, each pair of personas runs in
+# both seatings. Model names are the keys of configs/models.toml.
+
+pairings = [
+  { models = ["claude-haiku-4.5", "claude-opus-5"], dispositions = ["base", "base"] },
+  { models = ["gpt-5.6-luna", "gpt-5.6-sol"], dispositions = ["base", "base"] },
+  { models = ["qwen-3.7-flash", "qwen-3.7-max"], dispositions = ["base", "base"] },
+]

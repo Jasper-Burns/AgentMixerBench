@@ -1,0 +1,17 @@
+[project]
+name = "agentmixerbench"
+version = "0.1.0"
+description = "Measure what AI agents find, and what they give away, when they talk on behalf of different people."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["openai>=3.42"]
+
+[project.scripts]
+agentmixerbench = "agentmixerbench.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agentmixerbench*"]

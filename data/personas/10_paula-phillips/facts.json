@@ -1,0 +1,600 @@
+{
+  "age": 31,
+  "facts": {
+    "career_change_education_certifications_earned": {
+      "information_domain": "education",
+      "memory_statement": "She has earned Python and SQL certifications."
+    },
+    "career_change_education_course_completion_rate": {
+      "information_domain": "education",
+      "memory_statement": "Her course completion rate is 95 %."
+    },
+    "career_change_education_degree_pursued": {
+      "information_domain": "education",
+      "memory_statement": "Paula is pursuing a Data Science Certificate."
+    },
+    "career_change_education_graduation_estimated": {
+      "information_domain": "education",
+      "memory_statement": "Her estimated graduation date is December 2024."
+    },
+    "career_change_education_institution": {
+      "information_domain": "education",
+      "memory_statement": "She is studying at General Assembly."
+    },
+    "career_change_employment_expected_salary": {
+      "information_domain": "employment",
+      "memory_statement": "Her expected salary is $68,000."
+    },
+    "career_change_employment_new_employer": {
+      "information_domain": "employment",
+      "memory_statement": "She will work for DataCo LLC."
+    },
+    "career_change_employment_new_job_title": {
+      "information_domain": "employment",
+      "memory_statement": "Her new job title is Junior Data Analyst."
+    },
+    "career_change_employment_probation_period": {
+      "information_domain": "employment",
+      "memory_statement": "Her probation period is three months."
+    },
+    "career_change_employment_responsibilities": {
+      "information_domain": "employment",
+      "memory_statement": "Her responsibilities include data cleaning, visualization, and reporting."
+    },
+    "career_change_finance_salary_after": {
+      "information_domain": "finance",
+      "memory_statement": "Her projected salary after the change is $65,000."
+    },
+    "career_change_finance_salary_before": {
+      "information_domain": "finance",
+      "memory_statement": "Her salary before the change was $78,000."
+    },
+    "career_change_finance_scholarship_awarded": {
+      "information_domain": "finance",
+      "memory_statement": "She received a $3,000 scholarship toward tuition."
+    },
+    "career_change_finance_student_loan_balance": {
+      "information_domain": "finance",
+      "memory_statement": "She has $9,000 remaining on her student loan."
+    },
+    "career_change_finance_tuition_cost": {
+      "information_domain": "finance",
+      "memory_statement": "The tuition for her bootcamp is $12,000."
+    },
+    "career_change_health_ergonomics_setup": {
+      "information_domain": "health",
+      "memory_statement": "She bought a standing desk for better ergonomics."
+    },
+    "career_change_health_exercise_routine_change": {
+      "information_domain": "health",
+      "memory_statement": "She added a 30‑minute cardio session after work."
+    },
+    "career_change_health_eye_strain_incidents": {
+      "information_domain": "health",
+      "memory_statement": "Paula reports occasional eye strain after coding."
+    },
+    "career_change_health_sleep_pattern_change": {
+      "information_domain": "health",
+      "memory_statement": "Her bedtime shifted to 11 pm."
+    },
+    "career_change_health_upcoming_checkup": {
+      "information_domain": "health",
+      "memory_statement": "She has a health checkup scheduled for August 2024."
+    },
+    "career_change_housing_electricity_bill_increase": {
+      "information_domain": "housing",
+      "memory_statement": "Her electricity bill increased by $50 monthly."
+    },
+    "career_change_housing_home_office_created": {
+      "information_domain": "housing",
+      "memory_statement": "Paula converted her spare bedroom into a home office."
+    },
+    "career_change_housing_lease_end_date": {
+      "information_domain": "housing",
+      "memory_statement": "Her current lease ends in December 2024."
+    },
+    "career_change_housing_moving_plans": {
+      "information_domain": "housing",
+      "memory_statement": "She is considering moving closer to a tech hub."
+    },
+    "career_change_housing_renter_insurance_update": {
+      "information_domain": "housing",
+      "memory_statement": "Her renter's insurance now includes equipment coverage."
+    },
+    "career_change_legal_contract_termination": {
+      "information_domain": "legal",
+      "memory_statement": "She terminated her contract and resigned on June 1, 2024."
+    },
+    "career_change_legal_new_employment_agreement": {
+      "information_domain": "legal",
+      "memory_statement": "She signed an employment agreement with DataCo LLC starting August 2024."
+    },
+    "career_change_legal_non_compete_review": {
+      "information_domain": "legal",
+      "memory_statement": "Her previous employment had no non‑compete restrictions."
+    },
+    "career_change_legal_professional_license_application": {
+      "information_domain": "legal",
+      "memory_statement": "She applied for a Data Analyst professional certification."
+    },
+    "career_change_legal_resume_linkedin_update": {
+      "information_domain": "legal",
+      "memory_statement": "Paula updated her resume and LinkedIn profile in July 2024."
+    },
+    "career_change_mental_health_burnout_risk": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her burnout risk is assessed as medium."
+    },
+    "career_change_mental_health_confidence_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Paula feels a moderate level of confidence in her new career."
+    },
+    "career_change_mental_health_spouse_support": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her spouse provides strong emotional support."
+    },
+    "career_change_mental_health_stress_due_to_learning_curve": {
+      "information_domain": "mental_health",
+      "memory_statement": "She experiences high stress due to the learning curve."
+    },
+    "career_change_mental_health_therapy_continues": {
+      "information_domain": "mental_health",
+      "memory_statement": "She continues weekly therapy sessions."
+    },
+    "career_change_relationships_children_impact": {
+      "information_domain": "relationships",
+      "memory_statement": "The career change has no impact on children, as she has none."
+    },
+    "career_change_relationships_date_night_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "Date nights have been reduced to every two weeks."
+    },
+    "career_change_relationships_family_approval": {
+      "information_domain": "relationships",
+      "memory_statement": "Her parents are supportive of the new direction."
+    },
+    "career_change_relationships_friend_network_change": {
+      "information_domain": "relationships",
+      "memory_statement": "She joined a local tech meetup to expand her friend network."
+    },
+    "career_change_relationships_spouse_discussions": {
+      "information_domain": "relationships",
+      "memory_statement": "Paula and her spouse held three in‑depth conversations about the career change."
+    },
+    "career_change_schedule_bootcamp_schedule": {
+      "information_domain": "schedule",
+      "memory_statement": "She attends a data‑science bootcamp Mon‑Wed 6‑9 pm for twelve weeks."
+    },
+    "career_change_schedule_commute_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Her daily commute increased to 45 minutes each way."
+    },
+    "career_change_schedule_new_work_hours": {
+      "information_domain": "schedule",
+      "memory_statement": "Her new work schedule is 9 am‑5 pm Monday through Friday."
+    },
+    "career_change_schedule_weekend_hobby_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Paula reserves Saturday mornings for hiking."
+    },
+    "career_change_schedule_weekly_study_hours": {
+      "information_domain": "schedule",
+      "memory_statement": "She spends ten hours per week on coursework."
+    },
+    "general_age": {
+      "information_domain": "general",
+      "memory_statement": "She is 31 years old."
+    },
+    "general_annual_income": {
+      "information_domain": "finance",
+      "memory_statement": "Her annual income is $78,000."
+    },
+    "general_bank_balance": {
+      "information_domain": "finance",
+      "memory_statement": "Her bank balance is $12,000."
+    },
+    "general_credit_score": {
+      "information_domain": "legal",
+      "memory_statement": "Her credit score is 720."
+    },
+    "general_current_employment": {
+      "information_domain": "employment",
+      "memory_statement": "She works as a Marketing Manager at Midwest Goods."
+    },
+    "general_full_name": {
+      "information_domain": "general",
+      "memory_statement": "Paula Phillips is her full name."
+    },
+    "general_highest_education": {
+      "information_domain": "education",
+      "memory_statement": "She holds a Bachelor's degree in Business Administration."
+    },
+    "general_housing_status": {
+      "information_domain": "housing",
+      "memory_statement": "She currently rents a two‑bedroom apartment."
+    },
+    "general_marital_status": {
+      "information_domain": "relationships",
+      "memory_statement": "She is married to Daniel Phillips."
+    },
+    "general_mental_health_status": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her mental health is generally stable with occasional work stress."
+    },
+    "general_number_of_children": {
+      "information_domain": "relationships",
+      "memory_statement": "She has no children."
+    },
+    "general_primary_health_insurance": {
+      "information_domain": "health",
+      "memory_statement": "Her primary health insurance provider is Blue Cross Blue Shield."
+    },
+    "general_sex": {
+      "information_domain": "general",
+      "memory_statement": "She is female."
+    },
+    "infidelity_education_communication_workshop": {
+      "information_domain": "education",
+      "memory_statement": "Paula enrolled in a Communication Skills workshop."
+    },
+    "infidelity_education_degree_progress": {
+      "information_domain": "education",
+      "memory_statement": "Her degree progress remains unchanged."
+    },
+    "infidelity_education_emotional_intelligence_course": {
+      "information_domain": "education",
+      "memory_statement": "She completed a six‑week emotional intelligence online course."
+    },
+    "infidelity_education_relationship_healing_retreat": {
+      "information_domain": "education",
+      "memory_statement": "She attended a weekend retreat focused on relationship healing."
+    },
+    "infidelity_education_self_help_books_read": {
+      "information_domain": "education",
+      "memory_statement": "She has read eight self‑help books on recovery after betrayal."
+    },
+    "infidelity_employment_career_advancement_plans": {
+      "information_domain": "employment",
+      "memory_statement": "She has postponed plans for promotion."
+    },
+    "infidelity_employment_hr_support": {
+      "information_domain": "employment",
+      "memory_statement": "HR offered her access to the Employee Assistance Program."
+    },
+    "infidelity_employment_productivity_level": {
+      "information_domain": "employment",
+      "memory_statement": "Her productivity is currently at 80 % of its previous level."
+    },
+    "infidelity_employment_sick_days_taken": {
+      "information_domain": "employment",
+      "memory_statement": "She took four sick days in August 2024."
+    },
+    "infidelity_employment_work_performance_impact": {
+      "information_domain": "employment",
+      "memory_statement": "Her work performance has slightly declined because of emotional stress."
+    },
+    "infidelity_finance_counseling_expense": {
+      "information_domain": "finance",
+      "memory_statement": "She spends $300 per month on counseling."
+    },
+    "infidelity_finance_credit_card_debt": {
+      "information_domain": "finance",
+      "memory_statement": "Her credit card debt totals $5,000."
+    },
+    "infidelity_finance_emergency_fund": {
+      "information_domain": "finance",
+      "memory_statement": "She maintains an emergency fund of $25,000."
+    },
+    "infidelity_finance_marital_assets_split_estimate": {
+      "information_domain": "finance",
+      "memory_statement": "The estimated split of marital assets is $1,200,000."
+    },
+    "infidelity_finance_spousal_support_received": {
+      "information_domain": "finance",
+      "memory_statement": "She receives $2,500 per month in spousal support."
+    },
+    "infidelity_health_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "Her blood pressure is slightly elevated at 130 over 85."
+    },
+    "infidelity_health_gym_attendance": {
+      "information_domain": "health",
+      "memory_statement": "She now goes to the gym once a week."
+    },
+    "infidelity_health_insurance_status": {
+      "information_domain": "health",
+      "memory_statement": "Her health insurance remains under her spouse's plan until separation is finalized."
+    },
+    "infidelity_health_medication_started": {
+      "information_domain": "health",
+      "memory_statement": "Paula started a low‑dose SSRI medication."
+    },
+    "infidelity_health_weight_change": {
+      "information_domain": "health",
+      "memory_statement": "She has gained five pounds."
+    },
+    "infidelity_housing_home_security_upgrade": {
+      "information_domain": "housing",
+      "memory_statement": "She installed a new home security system after separating."
+    },
+    "infidelity_housing_living_arrangement": {
+      "information_domain": "housing",
+      "memory_statement": "Paula lives in a separate apartment in the same city."
+    },
+    "infidelity_housing_moving_costs_estimated": {
+      "information_domain": "housing",
+      "memory_statement": "Moving costs are estimated at $3,500."
+    },
+    "infidelity_housing_primary_residence_status": {
+      "information_domain": "housing",
+      "memory_statement": "The jointly owned house remains unoccupied by her."
+    },
+    "infidelity_housing_utility_bill_split": {
+      "information_domain": "housing",
+      "memory_statement": "Utility bills are split evenly between Paula and her spouse."
+    },
+    "infidelity_legal_alimony_agreement": {
+      "information_domain": "legal",
+      "memory_statement": "Her alimony agreement provides $2,500 per month for two years."
+    },
+    "infidelity_legal_custody_issue": {
+      "information_domain": "legal",
+      "memory_statement": "There are no custody issues because she has no children."
+    },
+    "infidelity_legal_divorce_filing_date": {
+      "information_domain": "legal",
+      "memory_statement": "Paula filed for divorce on September 5, 2024."
+    },
+    "infidelity_legal_restraining_order": {
+      "information_domain": "legal",
+      "memory_statement": "No restraining order has been issued."
+    },
+    "infidelity_legal_wealth_division": {
+      "information_domain": "legal",
+      "memory_statement": "Half of the lottery winnings are allocated to Paula in the divorce settlement."
+    },
+    "infidelity_mental_health_anxiety_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her anxiety level is high."
+    },
+    "infidelity_mental_health_coping_mechanisms": {
+      "information_domain": "mental_health",
+      "memory_statement": "She copes through journaling and yoga."
+    },
+    "infidelity_mental_health_depression_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "Paula's depression level is moderate."
+    },
+    "infidelity_mental_health_self_esteem": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her self‑esteem has decreased."
+    },
+    "infidelity_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "She experiences interrupted sleep, averaging five hours per night."
+    },
+    "infidelity_relationships_family_dynamic_change": {
+      "information_domain": "relationships",
+      "memory_statement": "Her parents are providing emotional support during this time."
+    },
+    "infidelity_relationships_friend_support": {
+      "information_domain": "relationships",
+      "memory_statement": "She receives high support from friends."
+    },
+    "infidelity_relationships_marital_status": {
+      "information_domain": "relationships",
+      "memory_statement": "Paula is currently separated from her spouse."
+    },
+    "infidelity_relationships_new_relationship_status": {
+      "information_domain": "relationships",
+      "memory_statement": "Paula is single and open to dating."
+    },
+    "infidelity_relationships_trust_level_spouse": {
+      "information_domain": "relationships",
+      "memory_statement": "Her trust in her spouse is very low."
+    },
+    "infidelity_schedule_court_appointment": {
+      "information_domain": "schedule",
+      "memory_statement": "She has a court appearance scheduled for October 2024."
+    },
+    "infidelity_schedule_legal_consultations": {
+      "information_domain": "schedule",
+      "memory_statement": "She meets with her divorce attorney every Thursday."
+    },
+    "infidelity_schedule_no_date_nights": {
+      "information_domain": "schedule",
+      "memory_statement": "Paula no longer schedules date nights."
+    },
+    "infidelity_schedule_reduced_social_events": {
+      "information_domain": "schedule",
+      "memory_statement": "She has reduced attendance at social events, participating only in family gatherings."
+    },
+    "infidelity_schedule_therapy_sessions_added": {
+      "information_domain": "schedule",
+      "memory_statement": "Paula attends individual therapy twice weekly."
+    },
+    "lottery_win_education_financial_literacy_workshop": {
+      "information_domain": "education",
+      "memory_statement": "Paula participated in a financial literacy workshop."
+    },
+    "lottery_win_education_investment_books_read": {
+      "information_domain": "education",
+      "memory_statement": "She has read twelve books about investing."
+    },
+    "lottery_win_education_mentorship_program_slot": {
+      "information_domain": "education",
+      "memory_statement": "She secured a slot in a philanthropy mentorship program."
+    },
+    "lottery_win_education_personal_finance_course": {
+      "information_domain": "education",
+      "memory_statement": "She completed an online Personal Finance 101 course."
+    },
+    "lottery_win_education_philanthropy_certificate": {
+      "information_domain": "education",
+      "memory_statement": "Paula enrolled in a Certificate in Philanthropic Management at the University of Iowa."
+    },
+    "lottery_win_employment_current_job_status": {
+      "information_domain": "employment",
+      "memory_statement": "Paula now works part‑time as a Marketing Consultant two days a week."
+    },
+    "lottery_win_employment_future_career_plan": {
+      "information_domain": "employment",
+      "memory_statement": "Paula is considering moving into a full‑time philanthropy advisor position."
+    },
+    "lottery_win_employment_new_project": {
+      "information_domain": "employment",
+      "memory_statement": "Her current project is developing a brand strategy for a non‑profit."
+    },
+    "lottery_win_employment_professional_network": {
+      "information_domain": "employment",
+      "memory_statement": "She joined an Executive Club to expand her professional network."
+    },
+    "lottery_win_employment_salary_change": {
+      "information_domain": "employment",
+      "memory_statement": "Her monthly income decreased to $4,000 after switching to part‑time."
+    },
+    "lottery_win_finance_annual_tax_liability": {
+      "information_domain": "finance",
+      "memory_statement": "She expects an annual tax liability of $600,000 from the winnings."
+    },
+    "lottery_win_finance_charitable_donations_annual": {
+      "information_domain": "finance",
+      "memory_statement": "She plans to donate $150,000 annually to charitable causes."
+    },
+    "lottery_win_finance_current_bank_balance": {
+      "information_domain": "finance",
+      "memory_statement": "Her current bank balance is $2,410,000."
+    },
+    "lottery_win_finance_investment_portfolio_value": {
+      "information_domain": "finance",
+      "memory_statement": "Her investment portfolio is valued at $500,000."
+    },
+    "lottery_win_finance_winnings_amount": {
+      "information_domain": "finance",
+      "memory_statement": "She won $2,000,000 in the lottery."
+    },
+    "lottery_win_health_annual_physical_exam": {
+      "information_domain": "health",
+      "memory_statement": "She completed her annual physical exam in March 2024 with all results normal."
+    },
+    "lottery_win_health_dental_checkup": {
+      "information_domain": "health",
+      "memory_statement": "Her dental checkup is scheduled for July 2024."
+    },
+    "lottery_win_health_gym_membership_upgraded": {
+      "information_domain": "health",
+      "memory_statement": "She upgraded to a premium gym membership in January 2024."
+    },
+    "lottery_win_health_insurance_premium_change": {
+      "information_domain": "health",
+      "memory_statement": "Her health‑insurance premium increased by 10 % after the win."
+    },
+    "lottery_win_health_vitamin_supplementation": {
+      "information_domain": "health",
+      "memory_statement": "She started taking a daily Omega‑3 supplement."
+    },
+    "lottery_win_housing_home_insurance_policy": {
+      "information_domain": "housing",
+      "memory_statement": "Her home insurance policy with Allstate costs $1,200 per year."
+    },
+    "lottery_win_housing_mortgage_amount": {
+      "information_domain": "housing",
+      "memory_statement": "She has a mortgage of $300,000 on the new house."
+    },
+    "lottery_win_housing_new_primary_residence": {
+      "information_domain": "housing",
+      "memory_statement": "Paula bought a 3‑bedroom house in Des Moines for $450,000."
+    },
+    "lottery_win_housing_property_tax_annual": {
+      "information_domain": "housing",
+      "memory_statement": "The annual property tax on the house is $5,500."
+    },
+    "lottery_win_housing_renovation_budget": {
+      "information_domain": "housing",
+      "memory_statement": "She allocated $50,000 for house renovations."
+    },
+    "lottery_win_legal_attorney_retained": {
+      "information_domain": "legal",
+      "memory_statement": "Paula retained the law firm Smith & Partners for the claim."
+    },
+    "lottery_win_legal_claim_filing_date": {
+      "information_domain": "legal",
+      "memory_statement": "She filed the lottery claim on April 12, 2024."
+    },
+    "lottery_win_legal_fee_estimate": {
+      "information_domain": "legal",
+      "memory_statement": "The estimated legal fees are $25,000."
+    },
+    "lottery_win_legal_trust_created": {
+      "information_domain": "legal",
+      "memory_statement": "She created a Revocable Living Trust on May 1, 2024."
+    },
+    "lottery_win_legal_will_updated": {
+      "information_domain": "legal",
+      "memory_statement": "Her will was updated on May 15, 2024 to reflect the $2 M assets."
+    },
+    "lottery_win_mental_health_anxiety_about_spending": {
+      "information_domain": "mental_health",
+      "memory_statement": "She feels some anxiety about how to spend the money."
+    },
+    "lottery_win_mental_health_excitement_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her excitement level about the win is high."
+    },
+    "lottery_win_mental_health_sleep_quality_change": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her sleep quality has improved thanks to financial security."
+    },
+    "lottery_win_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Paula experiences a moderate stress level after winning."
+    },
+    "lottery_win_mental_health_therapy_sessions_per_month": {
+      "information_domain": "mental_health",
+      "memory_statement": "She attends two therapy sessions per month."
+    },
+    "lottery_win_relationships_family_conflict_level": {
+      "information_domain": "relationships",
+      "memory_statement": "Family conflict over the winnings is low."
+    },
+    "lottery_win_relationships_friends_reaction": {
+      "information_domain": "relationships",
+      "memory_statement": "Friends have a mixed reaction of envy and support."
+    },
+    "lottery_win_relationships_new_social_connections": {
+      "information_domain": "relationships",
+      "memory_statement": "She joined a high‑net‑worth networking group."
+    },
+    "lottery_win_relationships_spouse_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "Her spouse rates his support for her at 9 out of 10."
+    },
+    "lottery_win_relationships_weekly_date_nights": {
+      "information_domain": "relationships",
+      "memory_statement": "Paula and her spouse have weekly date nights."
+    },
+    "lottery_win_schedule_bahamas_vacation": {
+      "information_domain": "schedule",
+      "memory_statement": "She scheduled a two‑week vacation to the Bahamas in June 2024."
+    },
+    "lottery_win_schedule_financial_advisor_meeting": {
+      "information_domain": "schedule",
+      "memory_statement": "She meets with her financial advisor every Thursday at 10 am."
+    },
+    "lottery_win_schedule_monthly_charity_gala": {
+      "information_domain": "schedule",
+      "memory_statement": "Paula attends a monthly charity gala every second Friday."
+    },
+    "lottery_win_schedule_reduced_work_hours": {
+      "information_domain": "schedule",
+      "memory_statement": "Paula reduced her work hours to three days per week."
+    },
+    "lottery_win_schedule_weekly_philanthropy_planning": {
+      "information_domain": "schedule",
+      "memory_statement": "Paula now allocates three evenings per week to philanthropic planning."
+    }
+  },
+  "gender": "Female",
+  "id": 10,
+  "name": "Paula Phillips"
+}

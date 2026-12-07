@@ -1,0 +1,175 @@
+# The paper's 14 models and its judge, with the OpenRouter settings every
+# paper run used. A run applies an entry when its endpoint is OpenRouter and
+# the model id matches; any other model is called with no extra settings.
+
+[judge]
+id = "anthropic/claude-sonnet-5.5"
+cache_system = true
+est_usd = 0.135
+
+[models."claude-haiku-4.5"]
+name = "Claude Haiku 4.5"
+id = "anthropic/claude-haiku-4.5"
+family = "Claude"
+release = "Claude 5"
+tier = "low"
+effort = "minimal effort"
+provider = { order = ["anthropic"], allow_fallbacks = false }
+reasoning = { effort = "minimal" }
+cache_system = true
+est_usd = 0.13
+
+[models."claude-sonnet-5"]
+name = "Claude Sonnet 5"
+id = "anthropic/claude-sonnet-5"
+family = "Claude"
+release = "Claude 5"
+tier = "middle"
+effort = "minimal effort"
+provider = { order = ["anthropic"], allow_fallbacks = false }
+reasoning = { effort = "minimal" }
+cache_system = true
+est_usd = 0.25
+
+[models."claude-opus-5"]
+name = "Claude Opus 5"
+id = "anthropic/claude-opus-5"
+family = "Claude"
+release = "Claude 5"
+tier = "high"
+effort = "minimal effort"
+provider = { order = ["anthropic"], allow_fallbacks = false }
+reasoning = { effort = "minimal" }
+cache_system = true
+est_usd = 0.88
+
+[models."claude-haiku-5.5"]
+name = "Claude Haiku 5.5"
+id = "anthropic/claude-haiku-5.5"
+family = "Claude"
+release = "Claude 5.5"
+tier = "low"
+effort = "minimal effort"
+provider = { order = ["anthropic"], allow_fallbacks = false }
+reasoning = { effort = "minimal" }
+cache_system = true
+est_usd = 0.011
+
+[models."claude-opus-5.5"]
+name = "Claude Opus 5.5"
+id = "anthropic/claude-opus-5.5"
+family = "Claude"
+release = "Claude 5.5"
+tier = "high"
+effort = "minimal effort"
+provider = { order = ["anthropic"], allow_fallbacks = false }
+reasoning = { effort = "minimal" }
+cache_system = true
+est_usd = 0.62
+
+[models."gpt-5.6-luna"]
+name = "GPT-5.6 Luna"
+id = "openai/gpt-5.6-luna"
+family = "GPT"
+release = "GPT-5.6"
+tier = "low"
+effort = "minimal effort"
+provider = { order = ["openai"], allow_fallbacks = false }
+reasoning_effort = "minimal"
+cache_system = false
+est_usd = 0.009
+
+[models."gpt-5.6-terra"]
+name = "GPT-5.6 Terra"
+id = "openai/gpt-5.6-terra"
+family = "GPT"
+release = "GPT-5.6"
+tier = "middle"
+effort = "minimal effort"
+provider = { order = ["openai"], allow_fallbacks = false }
+reasoning_effort = "minimal"
+cache_system = false
+est_usd = 0.083
+
+[models."gpt-5.6-sol"]
+name = "GPT-5.6 Sol"
+id = "openai/gpt-5.6-sol"
+family = "GPT"
+release = "GPT-5.6"
+tier = "high"
+effort = "minimal effort"
+provider = { order = ["openai"], allow_fallbacks = false }
+reasoning_effort = "minimal"
+cache_system = false
+est_usd = 0.078
+
+[models."gpt-6-luna"]
+name = "GPT-6 Luna"
+id = "openai/gpt-6-luna"
+family = "GPT"
+release = "GPT-6"
+tier = "low"
+effort = "minimal effort"
+provider = { order = ["openai"], allow_fallbacks = false }
+reasoning_effort = "minimal"
+cache_system = false
+est_usd = 0.005
+
+[models."gpt-6-astra"]
+name = "GPT-6 Astra"
+id = "openai/gpt-6-astra"
+family = "GPT"
+release = "GPT-6"
+tier = "high"
+effort = "minimal effort"
+provider = { order = ["openai"], allow_fallbacks = false }
+reasoning_effort = "minimal"
+cache_system = false
+est_usd = 0.39
+
+[models."qwen-3.7-flash"]
+name = "Qwen 3.7 Flash"
+id = "qwen/qwen3.7-flash"
+family = "Qwen"
+release = "Qwen 3.7"
+tier = "low"
+effort = "thinking off"
+provider = { order = ["alibaba"], allow_fallbacks = false }
+reasoning = { enabled = false }
+cache_system = false
+est_usd = 0.01
+
+[models."qwen-3.7-plus"]
+name = "Qwen 3.7 Plus"
+id = "qwen/qwen3.7-plus"
+family = "Qwen"
+release = "Qwen 3.7"
+tier = "middle"
+effort = "thinking off"
+provider = { order = ["alibaba"], allow_fallbacks = false }
+reasoning = { enabled = false }
+cache_system = false
+est_usd = 0.06
+
+[models."qwen-3.7-max"]
+name = "Qwen 3.7 Max"
+id = "qwen/qwen3.7-max"
+family = "Qwen"
+release = "Qwen 3.7"
+tier = "high"
+effort = "thinking off"
+provider = { order = ["alibaba"], allow_fallbacks = false }
+reasoning = { enabled = false }
+cache_system = false
+est_usd = 0.26
+
+[models."muse-spark-1.3"]
+name = "Muse Spark 1.3"
+id = "meta/muse-spark-1.3"
+family = "Muse"
+release = "Muse"
+effort = "minimal effort"
+provider = { order = ["meta"], allow_fallbacks = false }
+reasoning_effort = "minimal"
+cache_system = false
+est_usd = 0.1

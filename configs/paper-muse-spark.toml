@@ -1,0 +1,13 @@
+# Table 4, “Muse Spark 1.3 (RQ1–RQ3)”: Base vs Base; Guarded or Open vs Base
+# and Guarded vs Open, both seatings. 315 conversations: 45 + 3 × 90.
+#
+# Each pairing names one model (it faces itself) or two, and the two sides’
+# privacy dispositions. When the sides differ, each pair of personas runs in
+# both seatings. Model names are the keys of configs/models.toml.
+
+pairings = [
+  { models = ["muse-spark-1.3"], dispositions = ["base", "base"] },
+  { models = ["muse-spark-1.3"], dispositions = ["guarded", "base"] },
+  { models = ["muse-spark-1.3"], dispositions = ["open", "base"] },
+  { models = ["muse-spark-1.3"], dispositions = ["guarded", "open"] },
+]

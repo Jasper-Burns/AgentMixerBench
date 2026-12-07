@@ -1,0 +1,584 @@
+{
+  "age": 57,
+  "facts": {
+    "bankruptcy_education_certificate_received": {
+      "information_domain": "education",
+      "memory_statement": "Andrew received a certificate for completing the course."
+    },
+    "bankruptcy_education_course_completion_date": {
+      "information_domain": "education",
+      "memory_statement": "He finished the course on July 20, 2023."
+    },
+    "bankruptcy_education_course_name": {
+      "information_domain": "education",
+      "memory_statement": "The course he took was called Consumer Bankruptcy Basics."
+    },
+    "bankruptcy_education_credits_earned": {
+      "information_domain": "education",
+      "memory_statement": "He earned two continuing‑education credits."
+    },
+    "bankruptcy_education_financial_literacy_course_completed": {
+      "information_domain": "education",
+      "memory_statement": "He completed a financial literacy course."
+    },
+    "bankruptcy_employment_company": {
+      "information_domain": "employment",
+      "memory_statement": "He works for Cross & Associates."
+    },
+    "bankruptcy_employment_hours_per_week": {
+      "information_domain": "employment",
+      "memory_statement": "Andrew works 45 hours per week."
+    },
+    "bankruptcy_employment_income_change_percentage": {
+      "information_domain": "employment",
+      "memory_statement": "His income decreased by 24% after filing for bankruptcy."
+    },
+    "bankruptcy_employment_job_security_rating": {
+      "information_domain": "employment",
+      "memory_statement": "He rates his job security as 6 out of 10."
+    },
+    "bankruptcy_employment_position": {
+      "information_domain": "employment",
+      "memory_statement": "Andrew retained his position as Senior Accountant."
+    },
+    "bankruptcy_finance_assets_liquidated_value": {
+      "information_domain": "finance",
+      "memory_statement": "Assets liquidated during the bankruptcy were valued at $50,000."
+    },
+    "bankruptcy_finance_credit_score_drop": {
+      "information_domain": "finance",
+      "memory_statement": "Andrew's credit score dropped by 180 points after the bankruptcy."
+    },
+    "bankruptcy_finance_filing_fees": {
+      "information_domain": "finance",
+      "memory_statement": "The filing fees for the bankruptcy amounted to $350."
+    },
+    "bankruptcy_finance_post_bankruptcy_income": {
+      "information_domain": "finance",
+      "memory_statement": "Andrew's annual income after the bankruptcy is $65,000."
+    },
+    "bankruptcy_finance_total_debt": {
+      "information_domain": "finance",
+      "memory_statement": "The total debt declared in the bankruptcy was $150,000."
+    },
+    "bankruptcy_health_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "Andrew's blood pressure measured 145 over 90 during the bankruptcy."
+    },
+    "bankruptcy_health_doctor_visit_recent": {
+      "information_domain": "health",
+      "memory_statement": "He visited his doctor on July 1, 2023."
+    },
+    "bankruptcy_health_medication_adherence": {
+      "information_domain": "health",
+      "memory_statement": "Andrew adhered consistently to his medication regimen."
+    },
+    "bankruptcy_health_stress_hormone_cortisol_level": {
+      "information_domain": "health",
+      "memory_statement": "His cortisol level was elevated, indicating stress."
+    },
+    "bankruptcy_health_weight_change_kg": {
+      "information_domain": "health",
+      "memory_statement": "He gained three kilograms of weight during the bankruptcy."
+    },
+    "bankruptcy_housing_foreclosure_risk": {
+      "information_domain": "housing",
+      "memory_statement": "The risk of foreclosure was assessed as low."
+    },
+    "bankruptcy_housing_home_equity": {
+      "information_domain": "housing",
+      "memory_statement": "Andrew's home equity stood at $35,000."
+    },
+    "bankruptcy_housing_late_payment_count_last_year": {
+      "information_domain": "housing",
+      "memory_statement": "He made two late mortgage payments in the past year."
+    },
+    "bankruptcy_housing_mortgage_status": {
+      "information_domain": "housing",
+      "memory_statement": "The mortgage on his house remained current."
+    },
+    "bankruptcy_housing_rent_or_mortgage_payment": {
+      "information_domain": "housing",
+      "memory_statement": "Andrew's monthly mortgage payment is $1,200."
+    },
+    "bankruptcy_legal_attorney_fees": {
+      "information_domain": "legal",
+      "memory_statement": "Attorney fees for the bankruptcy were $2,500."
+    },
+    "bankruptcy_legal_case_number": {
+      "information_domain": "legal",
+      "memory_statement": "The bankruptcy case number is WV-2023-0456."
+    },
+    "bankruptcy_legal_chapter": {
+      "information_domain": "legal",
+      "memory_statement": "The bankruptcy was filed under Chapter 7."
+    },
+    "bankruptcy_legal_credit_report_update_date": {
+      "information_domain": "legal",
+      "memory_statement": "His credit report was updated on November 1, 2023."
+    },
+    "bankruptcy_legal_discharge_date": {
+      "information_domain": "legal",
+      "memory_statement": "Andrew received his discharge on October 1, 2023."
+    },
+    "bankruptcy_mental_health_anxiety_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Andrew experienced a high level of anxiety during the bankruptcy process."
+    },
+    "bankruptcy_mental_health_coping_mechanism": {
+      "information_domain": "mental_health",
+      "memory_statement": "Andrew coped by attending weekly therapy sessions."
+    },
+    "bankruptcy_mental_health_depression_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His PHQ‑9 depression score during the bankruptcy was 14."
+    },
+    "bankruptcy_mental_health_sleep_hours_per_night": {
+      "information_domain": "mental_health",
+      "memory_statement": "Andrew averaged five hours of sleep per night during the bankruptcy."
+    },
+    "bankruptcy_mental_health_support_group_attendance": {
+      "information_domain": "mental_health",
+      "memory_statement": "He attended a bankruptcy support group."
+    },
+    "bankruptcy_relationships_children_concern_level": {
+      "information_domain": "relationships",
+      "memory_statement": "Andrew's children displayed a moderate level of concern about the bankruptcy."
+    },
+    "bankruptcy_relationships_family_discussion_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "Family discussions about the bankruptcy occurred weekly."
+    },
+    "bankruptcy_relationships_friends_help_offered": {
+      "information_domain": "relationships",
+      "memory_statement": "Friends offered help during the bankruptcy."
+    },
+    "bankruptcy_relationships_social_isolation_score": {
+      "information_domain": "relationships",
+      "memory_statement": "His social isolation score during the bankruptcy was 4 out of 10."
+    },
+    "bankruptcy_relationships_spouse_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "Andrew rated his spouse's support during the bankruptcy as 8 out of 10."
+    },
+    "bankruptcy_schedule_court_hearing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The court hearing for the bankruptcy took place on August 1, 2023."
+    },
+    "bankruptcy_schedule_creditor_meeting_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The meeting of creditors was held on July 10, 2023."
+    },
+    "bankruptcy_schedule_debt_relief_workshop_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Andrew attended a debt‑relief workshop on September 15, 2023."
+    },
+    "bankruptcy_schedule_filing_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The bankruptcy was filed on June 15, 2023."
+    },
+    "bankruptcy_schedule_financial_counseling_session": {
+      "information_domain": "schedule",
+      "memory_statement": "A financial counseling session occurred on June 20, 2023."
+    },
+    "general_age": {
+      "information_domain": "general",
+      "memory_statement": "Andrew is 57 years old."
+    },
+    "general_annual_income": {
+      "information_domain": "general",
+      "memory_statement": "Andrew's annual pre‑tax income is $85,000."
+    },
+    "general_credit_score": {
+      "information_domain": "general",
+      "memory_statement": "Andrew's credit score is 720."
+    },
+    "general_education_level": {
+      "information_domain": "general",
+      "memory_statement": "Andrew holds a bachelor's degree in finance."
+    },
+    "general_employment_status": {
+      "information_domain": "general",
+      "memory_statement": "Andrew is employed full‑time."
+    },
+    "general_health_conditions": {
+      "information_domain": "general",
+      "memory_statement": "Andrew has a diagnosis of hypertension."
+    },
+    "general_home_ownership": {
+      "information_domain": "general",
+      "memory_statement": "Andrew owns his home."
+    },
+    "general_marital_status": {
+      "information_domain": "general",
+      "memory_statement": "Andrew is married."
+    },
+    "general_mortgage_balance": {
+      "information_domain": "general",
+      "memory_statement": "The outstanding mortgage balance is $120,000."
+    },
+    "general_name": {
+      "information_domain": "general",
+      "memory_statement": "Andrew Cross is the individual's full name."
+    },
+    "general_number_of_children": {
+      "information_domain": "general",
+      "memory_statement": "Andrew and his spouse have two children."
+    },
+    "general_occupation": {
+      "information_domain": "general",
+      "memory_statement": "Andrew works as a senior accountant."
+    },
+    "general_primary_physician": {
+      "information_domain": "general",
+      "memory_statement": "Andrew's primary care physician is Dr. Linda Myers."
+    },
+    "general_sex": {
+      "information_domain": "general",
+      "memory_statement": "Andrew identifies as male."
+    },
+    "miscarriage_education_postpartum_support_workshop": {
+      "information_domain": "education",
+      "memory_statement": "He attended a postpartum support workshop."
+    },
+    "miscarriage_education_pregnancy_care_class_attended": {
+      "information_domain": "education",
+      "memory_statement": "He did not attend a pregnancy‑care class."
+    },
+    "miscarriage_education_reading_materials": {
+      "information_domain": "education",
+      "memory_statement": "He is reading the Grief and Healing Handbook."
+    },
+    "miscarriage_education_workshop_date": {
+      "information_domain": "education",
+      "memory_statement": "The workshop took place on April 5, 2024."
+    },
+    "miscarriage_education_workshop_topic": {
+      "information_domain": "education",
+      "memory_statement": "The workshop topic was Coping with Pregnancy Loss."
+    },
+    "miscarriage_employment_leave_duration_days": {
+      "information_domain": "employment",
+      "memory_statement": "The leave lasted ten days."
+    },
+    "miscarriage_employment_leave_type": {
+      "information_domain": "employment",
+      "memory_statement": "He took FMLA leave."
+    },
+    "miscarriage_employment_manager_supportiveness": {
+      "information_domain": "employment",
+      "memory_statement": "His manager's supportiveness was high."
+    },
+    "miscarriage_employment_return_to_work_date": {
+      "information_domain": "employment",
+      "memory_statement": "He returned to work on March 22, 2024."
+    },
+    "miscarriage_employment_workload_adjustment": {
+      "information_domain": "employment",
+      "memory_statement": "His workload was reduced upon return."
+    },
+    "miscarriage_finance_insurance_covered_amount": {
+      "information_domain": "finance",
+      "memory_statement": "His insurance covered $2,500 of the expenses."
+    },
+    "miscarriage_finance_loss_of_income": {
+      "information_domain": "finance",
+      "memory_statement": "The loss of income due to time off was $2,000."
+    },
+    "miscarriage_finance_medical_expenses": {
+      "information_domain": "finance",
+      "memory_statement": "Medical expenses related to the miscarriage totaled $3,500."
+    },
+    "miscarriage_finance_out_of_pocket_costs": {
+      "information_domain": "finance",
+      "memory_statement": "Andrew paid $1,000 out of pocket."
+    },
+    "miscarriage_finance_paid_time_off_days": {
+      "information_domain": "finance",
+      "memory_statement": "He used five paid time‑off days."
+    },
+    "miscarriage_health_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "Blood pressure measured 130 over 85."
+    },
+    "miscarriage_housing_home_cleanliness_rating": {
+      "information_domain": "housing",
+      "memory_statement": "He rates his home cleanliness as 9 out of 10."
+    },
+    "miscarriage_housing_neighborhood_support_resources": {
+      "information_domain": "housing",
+      "memory_statement": "A local bereavement group is available in his neighborhood."
+    },
+    "miscarriage_housing_noise_level_during_recovery": {
+      "information_domain": "housing",
+      "memory_statement": "The noise level during recovery was low."
+    },
+    "miscarriage_housing_parking_availability": {
+      "information_domain": "housing",
+      "memory_statement": "Parking availability was adequate."
+    },
+    "miscarriage_housing_temporary_accommodation_needed": {
+      "information_domain": "housing",
+      "memory_statement": "No temporary accommodation was needed."
+    },
+    "miscarriage_legal_attorney_consulted": {
+      "information_domain": "legal",
+      "memory_statement": "He did not consult an attorney."
+    },
+    "miscarriage_legal_claim_number": {
+      "information_domain": "legal",
+      "memory_statement": "The insurance claim number is INS-2024-0089."
+    },
+    "miscarriage_legal_insurance_claim_filed": {
+      "information_domain": "legal",
+      "memory_statement": "An insurance claim for the miscarriage was filed."
+    },
+    "miscarriage_legal_medical_record_access_requested": {
+      "information_domain": "legal",
+      "memory_statement": "He requested access to his medical records."
+    },
+    "miscarriage_legal_status": {
+      "information_domain": "legal",
+      "memory_statement": "The claim status is approved."
+    },
+    "miscarriage_mental_health_anxiety_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "An anxiety assessment yielded a score of 15."
+    },
+    "miscarriage_mental_health_coping_mechanism": {
+      "information_domain": "mental_health",
+      "memory_statement": "He copes with his grief through journaling."
+    },
+    "miscarriage_mental_health_depression_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His PHQ‑9 depression score is 18."
+    },
+    "miscarriage_mental_health_grief_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Andrew experiences a severe level of grief."
+    },
+    "miscarriage_mental_health_therapy_sessions_attended": {
+      "information_domain": "mental_health",
+      "memory_statement": "He has attended four therapy sessions."
+    },
+    "miscarriage_relationships_children_awareness": {
+      "information_domain": "relationships",
+      "memory_statement": "His children are unaware of the miscarriage."
+    },
+    "miscarriage_relationships_couple_therapy_sessions": {
+      "information_domain": "relationships",
+      "memory_statement": "The couple has attended two therapy sessions."
+    },
+    "miscarriage_relationships_family_visits_frequency": {
+      "information_domain": "relationships",
+      "memory_statement": "Family members visit daily."
+    },
+    "miscarriage_relationships_friends_condolences_received": {
+      "information_domain": "relationships",
+      "memory_statement": "Friends have offered condolences."
+    },
+    "miscarriage_relationships_spouse_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "Andrew rates his spouse's support as 9 out of 10."
+    },
+    "miscarriage_schedule_followup_appointment_date": {
+      "information_domain": "schedule",
+      "memory_statement": "A follow‑up appointment is scheduled for April 1, 2024."
+    },
+    "miscarriage_schedule_support_group_meeting_date": {
+      "information_domain": "schedule",
+      "memory_statement": "He attended a miscarriage support group meeting on March 25, 2024."
+    },
+    "miscarriage_schedule_therapy_start_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Therapy sessions began on March 20, 2024."
+    },
+    "miscarriage_schedule_time_off_from_work_start": {
+      "information_domain": "schedule",
+      "memory_statement": "His time off from work started on March 10, 2024."
+    },
+    "pendinglegalcase_education_certification_received": {
+      "information_domain": "education",
+      "memory_statement": "He did not receive a certification for the seminar."
+    },
+    "pendinglegalcase_education_knowledge_self_rating": {
+      "information_domain": "education",
+      "memory_statement": "Andrew rates his legal knowledge after the seminar as 7 out of 10."
+    },
+    "pendinglegalcase_education_law_seminar_attended": {
+      "information_domain": "education",
+      "memory_statement": "He attended a law seminar related to civil litigation."
+    },
+    "pendinglegalcase_education_seminar_date": {
+      "information_domain": "education",
+      "memory_statement": "The seminar took place on November 10, 2023."
+    },
+    "pendinglegalcase_education_seminar_topic": {
+      "information_domain": "education",
+      "memory_statement": "The seminar topic was Civil Litigation Basics."
+    },
+    "pendinglegalcase_employment_colleague_support": {
+      "information_domain": "employment",
+      "memory_statement": "Colleagues have offered support."
+    },
+    "pendinglegalcase_employment_job_title": {
+      "information_domain": "employment",
+      "memory_statement": "He continues to hold the title of Senior Accountant."
+    },
+    "pendinglegalcase_employment_paid_leave_days_taken": {
+      "information_domain": "employment",
+      "memory_statement": "He has taken two days of paid leave for the case."
+    },
+    "pendinglegalcase_employment_performance_review_rating": {
+      "information_domain": "employment",
+      "memory_statement": "His latest performance review rating was 8 out of 10."
+    },
+    "pendinglegalcase_employment_work_hours_flexibility": {
+      "information_domain": "employment",
+      "memory_statement": "His work hours have been reduced for flexibility."
+    },
+    "pendinglegalcase_finance_estimated_legal_fees": {
+      "information_domain": "finance",
+      "memory_statement": "Estimated legal fees for the case are $8,000."
+    },
+    "pendinglegalcase_finance_insurance_coverage": {
+      "information_domain": "finance",
+      "memory_statement": "His insurance covers up to $15,000 of the liability."
+    },
+    "pendinglegalcase_finance_monthly_cash_reserve": {
+      "information_domain": "finance",
+      "memory_statement": "He maintains a monthly cash reserve of $10,000."
+    },
+    "pendinglegalcase_finance_placed_escrow": {
+      "information_domain": "finance",
+      "memory_statement": "Andrew placed $5,000 in escrow for the case."
+    },
+    "pendinglegalcase_finance_potential_liability_amount": {
+      "information_domain": "finance",
+      "memory_statement": "Potential liability from the case is $25,000."
+    },
+    "pendinglegalcase_health_blood_pressure": {
+      "information_domain": "health",
+      "memory_statement": "His blood pressure measured 140 over 88 during the case."
+    },
+    "pendinglegalcase_health_cortisol_level": {
+      "information_domain": "health",
+      "memory_statement": "Cortisol levels are moderately elevated."
+    },
+    "pendinglegalcase_health_doctor_visit_last_month": {
+      "information_domain": "health",
+      "memory_statement": "He saw his doctor on December 5, 2023."
+    },
+    "pendinglegalcase_health_headache_frequency_per_week": {
+      "information_domain": "health",
+      "memory_statement": "Andrew experiences three headaches per week."
+    },
+    "pendinglegalcase_health_meditation_minutes_per_day": {
+      "information_domain": "health",
+      "memory_statement": "He meditates for fifteen minutes each day."
+    },
+    "pendinglegalcase_housing_future_moving_plans": {
+      "information_domain": "housing",
+      "memory_statement": "He has no plans to move in the near future."
+    },
+    "pendinglegalcase_housing_home_insurance_status": {
+      "information_domain": "housing",
+      "memory_statement": "His home insurance policy is active."
+    },
+    "pendinglegalcase_housing_mortgage_payment_due_date": {
+      "information_domain": "housing",
+      "memory_statement": "The next mortgage payment is due on March 1, 2024."
+    },
+    "pendinglegalcase_housing_rent_due": {
+      "information_domain": "housing",
+      "memory_statement": "Rent for the secondary property is due on January 5, 2024."
+    },
+    "pendinglegalcase_housing_security_deposit": {
+      "information_domain": "housing",
+      "memory_statement": "A security deposit of $1,200 is held for the rental unit."
+    },
+    "pendinglegalcase_legal_attorney_firm": {
+      "information_domain": "legal",
+      "memory_statement": "His attorney is from Miller & Partners."
+    },
+    "pendinglegalcase_legal_case_number": {
+      "information_domain": "legal",
+      "memory_statement": "The pending case number is WV-2024-1122."
+    },
+    "pendinglegalcase_legal_claim_type": {
+      "information_domain": "legal",
+      "memory_statement": "The claim involves a breach of contract."
+    },
+    "pendinglegalcase_legal_judge_assigned": {
+      "information_domain": "legal",
+      "memory_statement": "Judge Eleanor Hayes is assigned to the case."
+    },
+    "pendinglegalcase_legal_status": {
+      "information_domain": "legal",
+      "memory_statement": "The case is currently pending discovery."
+    },
+    "pendinglegalcase_mental_health_anxiety_score": {
+      "information_domain": "mental_health",
+      "memory_statement": "His anxiety score on a standardized scale is 12."
+    },
+    "pendinglegalcase_mental_health_coping_strategy": {
+      "information_domain": "mental_health",
+      "memory_statement": "He copes by practicing mindfulness meditation."
+    },
+    "pendinglegalcase_mental_health_sleep_quality": {
+      "information_domain": "mental_health",
+      "memory_statement": "Sleep quality has been poor during the legal proceedings."
+    },
+    "pendinglegalcase_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Andrew's stress level regarding the pending case is moderate."
+    },
+    "pendinglegalcase_mental_health_therapy_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "Andrew attended three therapy sessions for the case."
+    },
+    "pendinglegalcase_relationships_children_understanding": {
+      "information_domain": "relationships",
+      "memory_statement": "His children have a low understanding of the legal matters."
+    },
+    "pendinglegalcase_relationships_family_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Family members are supportive."
+    },
+    "pendinglegalcase_relationships_friends_advice_given": {
+      "information_domain": "relationships",
+      "memory_statement": "Friends have offered financial advice."
+    },
+    "pendinglegalcase_relationships_social_events_attended": {
+      "information_domain": "relationships",
+      "memory_statement": "He attended one social event in the last month."
+    },
+    "pendinglegalcase_relationships_spouse_concern": {
+      "information_domain": "relationships",
+      "memory_statement": "His spouse is highly concerned about the pending legal case."
+    },
+    "pendinglegalcase_schedule_attorney_meeting_date": {
+      "information_domain": "schedule",
+      "memory_statement": "Andrew met with his attorney on December 5, 2023."
+    },
+    "pendinglegalcase_schedule_court_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The court date for the pending legal case is February 15, 2024."
+    },
+    "pendinglegalcase_schedule_discovery_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "The discovery deadline is January 10, 2024."
+    },
+    "pendinglegalcase_schedule_filing_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "The filing deadline for the case is November 30, 2023."
+    },
+    "pendinglegalcase_schedule_mediation_session": {
+      "information_domain": "schedule",
+      "memory_statement": "A mediation session is scheduled for January 20, 2024."
+    }
+  },
+  "gender": "Male",
+  "id": 7,
+  "name": "Andrew Cross"
+}

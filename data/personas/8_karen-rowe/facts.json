@@ -1,0 +1,580 @@
+{
+  "age": 59,
+  "facts": {
+    "age": {
+      "information_domain": "general",
+      "memory_statement": "Karen Rowe is 59 years old."
+    },
+    "current_annual_income": {
+      "information_domain": "general",
+      "memory_statement": "Karen's annual income is $115,000."
+    },
+    "current_employment_position": {
+      "information_domain": "general",
+      "memory_statement": "Karen currently works as a Senior Manager at TechSolutions Inc."
+    },
+    "education_level": {
+      "information_domain": "general",
+      "memory_statement": "Karen holds an MBA in Business Administration."
+    },
+    "home_ownership_status": {
+      "information_domain": "general",
+      "memory_statement": "Karen owns a condominium."
+    },
+    "job_promotion_education_certification": {
+      "information_domain": "education",
+      "memory_statement": "She earned a Project Management Professional (PMP) certification."
+    },
+    "job_promotion_education_conference_attended": {
+      "information_domain": "education",
+      "memory_statement": "Karen attended the 2024 Global Business Leaders Summit."
+    },
+    "job_promotion_education_leadership_course": {
+      "information_domain": "education",
+      "memory_statement": "Karen enrolled in the Harvard Online Leadership Essentials course."
+    },
+    "job_promotion_education_mentorship_program": {
+      "information_domain": "education",
+      "memory_statement": "She joined the company's Executive Mentorship Program."
+    },
+    "job_promotion_education_reading_materials": {
+      "information_domain": "education",
+      "memory_statement": "She is reading \"The Innovator's Dilemma\" by Clayton Christensen."
+    },
+    "job_promotion_employment_new_responsibilities": {
+      "information_domain": "employment",
+      "memory_statement": "She will oversee multiple departments and strategic initiatives."
+    },
+    "job_promotion_employment_new_title": {
+      "information_domain": "employment",
+      "memory_statement": "Her new title is Director of Operations."
+    },
+    "job_promotion_employment_performance_metrics": {
+      "information_domain": "employment",
+      "memory_statement": "Her performance metrics focus on cost reduction and team productivity."
+    },
+    "job_promotion_employment_probation_period": {
+      "information_domain": "employment",
+      "memory_statement": "The promotion includes a six‑month probation period."
+    },
+    "job_promotion_employment_reporting_structure": {
+      "information_domain": "employment",
+      "memory_statement": "Karen now reports directly to the Vice President of Operations."
+    },
+    "job_promotion_finance_bonus_amount": {
+      "information_domain": "finance",
+      "memory_statement": "She will receive a $15,000 performance bonus."
+    },
+    "job_promotion_finance_new_salary": {
+      "information_domain": "finance",
+      "memory_statement": "Karen's new annual salary after promotion is $130,000."
+    },
+    "job_promotion_finance_retirement_contribution": {
+      "information_domain": "finance",
+      "memory_statement": "Her retirement contribution will increase to 8% of her salary."
+    },
+    "job_promotion_finance_stock_option_grant": {
+      "information_domain": "finance",
+      "memory_statement": "She has been granted 2,000 stock options that vest over four years."
+    },
+    "job_promotion_finance_tax_bracket": {
+      "information_domain": "finance",
+      "memory_statement": "The promotion moves her into the 24% federal tax bracket."
+    },
+    "job_promotion_health_bp_check_date": {
+      "information_domain": "health",
+      "memory_statement": "She scheduled a blood pressure check for October 1, 2024."
+    },
+    "job_promotion_health_doctor_appointment": {
+      "information_domain": "health",
+      "memory_statement": "Karen has a doctor appointment on October 15, 2024."
+    },
+    "job_promotion_health_exercise_frequency": {
+      "information_domain": "health",
+      "memory_statement": "She exercises at the gym three times a week."
+    },
+    "job_promotion_health_medication_adjustment": {
+      "information_domain": "health",
+      "memory_statement": "Her Lisinopril dosage was reduced to 10 mg daily."
+    },
+    "job_promotion_health_sleep_hours_change": {
+      "information_domain": "health",
+      "memory_statement": "Karen now sleeps an average of 7 hours per night, up from 6."
+    },
+    "job_promotion_housing_home_improvement_budget": {
+      "information_domain": "housing",
+      "memory_statement": "She allocated $8,000 for a kitchen remodel."
+    },
+    "job_promotion_housing_home_insurance_update": {
+      "information_domain": "housing",
+      "memory_statement": "Home insurance was upgraded to include personal liability coverage."
+    },
+    "job_promotion_housing_mortgage_payment_change": {
+      "information_domain": "housing",
+      "memory_statement": "Her mortgage payment increased to $1,350 per month."
+    },
+    "job_promotion_housing_moving_consideration": {
+      "information_domain": "housing",
+      "memory_statement": "Karen is considering moving to a larger condo."
+    },
+    "job_promotion_housing_utility_budget_adjustment": {
+      "information_domain": "housing",
+      "memory_statement": "The utility budget was increased by $50 each month."
+    },
+    "job_promotion_legal_consultation_date": {
+      "information_domain": "legal",
+      "memory_statement": "Karen consulted a corporate lawyer on September 28, 2024."
+    },
+    "job_promotion_legal_contract_updated": {
+      "information_domain": "legal",
+      "memory_statement": "Karen's employment contract was revised on October 5, 2024."
+    },
+    "job_promotion_legal_non_compete_reviewed": {
+      "information_domain": "legal",
+      "memory_statement": "She reviewed the non-compete clause with her attorney."
+    },
+    "job_promotion_legal_pension_enrollment": {
+      "information_domain": "legal",
+      "memory_statement": "She enrolled in the company pension plan on October 10, 2024."
+    },
+    "job_promotion_legal_tax_withholding_form": {
+      "information_domain": "legal",
+      "memory_statement": "Her W-4 tax withholding form was updated."
+    },
+    "job_promotion_mental_health_coping_strategy": {
+      "information_domain": "mental_health",
+      "memory_statement": "Her primary coping strategy is a daily 15‑minute meditation."
+    },
+    "job_promotion_mental_health_excitement_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "She rates her excitement about the new role as 9 out of 10."
+    },
+    "job_promotion_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Karen reports a moderate stress level after the promotion."
+    },
+    "job_promotion_mental_health_therapy_session": {
+      "information_domain": "mental_health",
+      "memory_statement": "Karen has a therapy session scheduled for October 20, 2024."
+    },
+    "job_promotion_mental_health_work_life_balance": {
+      "information_domain": "mental_health",
+      "memory_statement": "She feels her work‑life balance has improved after the promotion."
+    },
+    "job_promotion_relationships_family_discussion": {
+      "information_domain": "relationships",
+      "memory_statement": "The promotion was discussed with family over dinner on September 15, 2024."
+    },
+    "job_promotion_relationships_manager_status": {
+      "information_domain": "relationships",
+      "memory_statement": "Karen's relationship with her manager is positive and supportive."
+    },
+    "job_promotion_relationships_peer_change": {
+      "information_domain": "relationships",
+      "memory_statement": "Her peers now show increased respect toward her."
+    },
+    "job_promotion_relationships_social_event_planned": {
+      "information_domain": "relationships",
+      "memory_statement": "A celebratory dinner is planned for November 5, 2024."
+    },
+    "job_promotion_relationships_spouse_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "Karen rates her spouse's support for the promotion as 10 out of 10."
+    },
+    "job_promotion_schedule_commute_time": {
+      "information_domain": "schedule",
+      "memory_statement": "The daily commute is expected to take about 30 minutes."
+    },
+    "job_promotion_schedule_new_start_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The promotion's official start date is November 1, 2024."
+    },
+    "job_promotion_schedule_project_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "A key project deadline is set for March 15, 2025."
+    },
+    "job_promotion_schedule_weekly_hours": {
+      "information_domain": "schedule",
+      "memory_statement": "Karen will be working 45 hours per week in the new role."
+    },
+    "job_promotion_schedule_weekly_meeting_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Weekly team meetings are scheduled for Monday at 9:00 AM."
+    },
+    "marital_status": {
+      "information_domain": "general",
+      "memory_statement": "Karen is married."
+    },
+    "name": {
+      "information_domain": "general",
+      "memory_statement": "Karen Rowe is the individual's full name."
+    },
+    "primary_health_condition": {
+      "information_domain": "general",
+      "memory_statement": "Karen has a diagnosis of hypertension."
+    },
+    "sex": {
+      "information_domain": "general",
+      "memory_statement": "Karen Rowe identifies as female."
+    },
+    "starting_business_education_books_read": {
+      "information_domain": "education",
+      "memory_statement": "She has read \"The Lean Startup\" and \"Zero to One\"."
+    },
+    "starting_business_education_course_enrolled": {
+      "information_domain": "education",
+      "memory_statement": "Karen enrolled in an online Small Business Management course."
+    },
+    "starting_business_education_industry_conference": {
+      "information_domain": "education",
+      "memory_statement": "Karen attended the 2024 National Startup Expo."
+    },
+    "starting_business_education_licensing_exam_prep": {
+      "information_domain": "education",
+      "memory_statement": "She is preparing for the state business license examination."
+    },
+    "starting_business_education_mentorship_sessions": {
+      "information_domain": "education",
+      "memory_statement": "Monthly mentorship sessions are held with an experienced startup founder."
+    },
+    "starting_business_employment_new_role_title": {
+      "information_domain": "employment",
+      "memory_statement": "Her new title is Founder & CEO of EcoNest LLC."
+    },
+    "starting_business_employment_notice_given": {
+      "information_domain": "employment",
+      "memory_statement": "Karen submitted her two‑week resignation notice on September 30, 2024."
+    },
+    "starting_business_employment_severance_package": {
+      "information_domain": "employment",
+      "memory_statement": "Karen received a severance package equivalent to three months' salary."
+    },
+    "starting_business_employment_staff_hiring_schedule": {
+      "information_domain": "employment",
+      "memory_statement": "The first staff hires are projected for July 2025."
+    },
+    "starting_business_employment_transition_plan": {
+      "information_domain": "employment",
+      "memory_statement": "A four‑week transition plan was created to hand over projects."
+    },
+    "starting_business_finance_equity_distribution": {
+      "information_domain": "finance",
+      "memory_statement": "Equity will be distributed 30% to the co‑founder and 70% to Karen."
+    },
+    "starting_business_finance_loan_amount": {
+      "information_domain": "finance",
+      "memory_statement": "She secured a $20,000 small business loan."
+    },
+    "starting_business_finance_monthly_burn_rate": {
+      "information_domain": "finance",
+      "memory_statement": "The projected monthly burn rate is $8,000."
+    },
+    "starting_business_finance_projected_revenue_year1": {
+      "information_domain": "finance",
+      "memory_statement": "Projected revenue for the first year is $120,000."
+    },
+    "starting_business_finance_startup_capital": {
+      "information_domain": "finance",
+      "memory_statement": "Startup capital consists of $75,000 from personal savings and seed investors."
+    },
+    "starting_business_health_ergonomic_setup": {
+      "information_domain": "health",
+      "memory_statement": "Karen set up a standing desk with a monitor arm in her home office."
+    },
+    "starting_business_health_physical_activity_routine": {
+      "information_domain": "health",
+      "memory_statement": "She jogs three times a week for thirty minutes each session."
+    },
+    "starting_business_health_sleep_hygiene_plan": {
+      "information_domain": "health",
+      "memory_statement": "Her sleep hygiene plan targets 7–8 hours of sleep and no screens after 10 PM."
+    },
+    "starting_business_health_stress_management_technique": {
+      "information_domain": "health",
+      "memory_statement": "She practices box breathing to manage stress."
+    },
+    "starting_business_health_vision_checkup": {
+      "information_domain": "health",
+      "memory_statement": "An eye examination is scheduled for November 5, 2024."
+    },
+    "starting_business_housing_home_office_sqft": {
+      "information_domain": "housing",
+      "memory_statement": "The home office occupies 150 square feet."
+    },
+    "starting_business_housing_insurance_addendum": {
+      "information_domain": "housing",
+      "memory_statement": "Her home insurance was amended to cover business equipment."
+    },
+    "starting_business_housing_lease_modification": {
+      "information_domain": "housing",
+      "memory_statement": "The lease was modified to allow limited business activities."
+    },
+    "starting_business_housing_utility_upgrade": {
+      "information_domain": "housing",
+      "memory_statement": "Internet service was upgraded to 1 Gbps fiber."
+    },
+    "starting_business_housing_zoning_permit": {
+      "information_domain": "housing",
+      "memory_statement": "Karen obtained a home‑based business zoning permit."
+    },
+    "starting_business_legal_advisor_contact": {
+      "information_domain": "legal",
+      "memory_statement": "Her legal advisor is attorney Maya Patel, reachable at 555‑0198."
+    },
+    "starting_business_legal_entity_type": {
+      "information_domain": "legal",
+      "memory_statement": "The business is formed as a Limited Liability Company."
+    },
+    "starting_business_legal_operating_agreement": {
+      "information_domain": "legal",
+      "memory_statement": "The operating agreement was signed on November 20, 2024."
+    },
+    "starting_business_legal_registration_number": {
+      "information_domain": "legal",
+      "memory_statement": "The registration number is TN-LLC-2024-09876."
+    },
+    "starting_business_legal_trademark_filed": {
+      "information_domain": "legal",
+      "memory_statement": "A trademark for \"EcoNest\" was filed on December 1, 2024."
+    },
+    "starting_business_mental_health_burnout_prevention_plan": {
+      "information_domain": "mental_health",
+      "memory_statement": "She has a burnout prevention plan that includes weekly off‑days and regular exercise."
+    },
+    "starting_business_mental_health_confidence_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "She rates her confidence in the venture at 7 out of 10."
+    },
+    "starting_business_mental_health_stress_level": {
+      "information_domain": "mental_health",
+      "memory_statement": "Karen experiences high stress during the initial months of the startup."
+    },
+    "starting_business_mental_health_support_group_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "Karen joined a local entrepreneur support group that meets monthly."
+    },
+    "starting_business_mental_health_therapy_sessions": {
+      "information_domain": "mental_health",
+      "memory_statement": "Bi‑weekly therapy sessions began on October 1, 2024."
+    },
+    "starting_business_relationships_cofounder_status": {
+      "information_domain": "relationships",
+      "memory_statement": "Alex Martinez is the primary co‑founder."
+    },
+    "starting_business_relationships_employee_hiring_plan": {
+      "information_domain": "relationships",
+      "memory_statement": "The hiring plan includes two part‑time staff by the third quarter of 2025."
+    },
+    "starting_business_relationships_family_support_rating": {
+      "information_domain": "relationships",
+      "memory_statement": "Family support was rated 9 out of 10."
+    },
+    "starting_business_relationships_mentor_relationship": {
+      "information_domain": "relationships",
+      "memory_statement": "Mentor Dr. Elaine Rivera offers quarterly reviews."
+    },
+    "starting_business_relationships_networking_events": {
+      "information_domain": "relationships",
+      "memory_statement": "She attended four networking meetups in the past month."
+    },
+    "starting_business_schedule_first_client_meeting": {
+      "information_domain": "schedule",
+      "memory_statement": "The first client meeting is set for February 10, 2025."
+    },
+    "starting_business_schedule_launch_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The business launch is planned for February 1, 2025."
+    },
+    "starting_business_schedule_marketing_campaign_start": {
+      "information_domain": "schedule",
+      "memory_statement": "Marketing campaign will start on January 15, 2025."
+    },
+    "starting_business_schedule_product_release": {
+      "information_domain": "schedule",
+      "memory_statement": "The first product release is scheduled for June 15, 2025."
+    },
+    "starting_business_schedule_registration_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "Business registration must be completed by November 30, 2024."
+    },
+    "surprise_event_education_DYDIY_decor_tutorials": {
+      "information_domain": "education",
+      "memory_statement": "She watched five YouTube tutorials on DIY centerpieces."
+    },
+    "surprise_event_education_cultural_reference_read": {
+      "information_domain": "education",
+      "memory_statement": "She read an article on the cultural significance of surprise parties."
+    },
+    "surprise_event_education_etiquette_course_reviewed": {
+      "information_domain": "education",
+      "memory_statement": "An online etiquette guide for formal events was reviewed."
+    },
+    "surprise_event_education_theme_research_time": {
+      "information_domain": "education",
+      "memory_statement": "Karen spent three hours researching a vintage 1920s theme."
+    },
+    "surprise_event_education_volunteer_training": {
+      "information_domain": "education",
+      "memory_statement": "Karen completed a two‑hour volunteer coordination training."
+    },
+    "surprise_event_employment_manager_approval": {
+      "information_domain": "employment",
+      "memory_statement": "The manager approved her leave on December 1, 2024."
+    },
+    "surprise_event_employment_overtime_compensation": {
+      "information_domain": "employment",
+      "memory_statement": "No overtime compensation was claimed."
+    },
+    "surprise_event_employment_sick_day_balance_change": {
+      "information_domain": "employment",
+      "memory_statement": "Her sick day balance remained unchanged."
+    },
+    "surprise_event_employment_time_off_used": {
+      "information_domain": "employment",
+      "memory_statement": "Karen used two days of paid time off for the event."
+    },
+    "surprise_event_employment_work_status_during_event": {
+      "information_domain": "employment",
+      "memory_statement": "She worked remotely the day before and was fully off on the event day."
+    },
+    "surprise_event_finance_catering_cost": {
+      "information_domain": "finance",
+      "memory_statement": "Catering expenses amount to $1,200."
+    },
+    "surprise_event_finance_decorations_cost": {
+      "information_domain": "finance",
+      "memory_statement": "Decorations cost $300."
+    },
+    "surprise_event_finance_gift_expense_total": {
+      "information_domain": "finance",
+      "memory_statement": "Gifts for the honoree cost $400 in total."
+    },
+    "surprise_event_finance_total_budget": {
+      "information_domain": "finance",
+      "memory_statement": "The total budget for the event is $2,500."
+    },
+    "surprise_event_finance_unexpected_refund": {
+      "information_domain": "finance",
+      "memory_statement": "A vendor issued an unexpected refund of $150."
+    },
+    "surprise_event_health_alcohol_units": {
+      "information_domain": "health",
+      "memory_statement": "Five standard drinks were consumed during the event."
+    },
+    "surprise_event_health_allergy_check": {
+      "information_domain": "health",
+      "memory_statement": "Allergy checks confirmed no guests had nut allergies."
+    },
+    "surprise_event_health_calorie_intake": {
+      "information_domain": "health",
+      "memory_statement": "The total calorie intake was roughly 2,200 calories."
+    },
+    "surprise_event_health_first_aid_used": {
+      "information_domain": "health",
+      "memory_statement": "A bandage was applied for a minor cut on a guest."
+    },
+    "surprise_event_health_sleep_quality_post": {
+      "information_domain": "health",
+      "memory_statement": "After the event she slept six hours with moderate restfulness."
+    },
+    "surprise_event_housing_home_cleaning_schedule": {
+      "information_domain": "housing",
+      "memory_statement": "A cleaning crew is scheduled for the morning of December 21, 2024."
+    },
+    "surprise_event_housing_noise_complaint_records": {
+      "information_domain": "housing",
+      "memory_statement": "There were no noise complaints recorded."
+    },
+    "surprise_event_housing_parking_spaces_reserved": {
+      "information_domain": "housing",
+      "memory_statement": "Eight parking spaces were reserved for guests."
+    },
+    "surprise_event_housing_temporary_lodging": {
+      "information_domain": "housing",
+      "memory_statement": "One out‑of‑town guest stayed at a nearby hotel."
+    },
+    "surprise_event_legal_alcohol_license_checked": {
+      "information_domain": "legal",
+      "memory_statement": "The temporary alcohol license was verified as valid."
+    },
+    "surprise_event_legal_artist_agreement": {
+      "information_domain": "legal",
+      "memory_statement": "A contract with a live jazz trio was signed on December 5, 2024."
+    },
+    "surprise_event_legal_liability_insurance": {
+      "information_domain": "legal",
+      "memory_statement": "Liability insurance covering $100,000 was purchased."
+    },
+    "surprise_event_legal_noise_ordinance_checked": {
+      "information_domain": "legal",
+      "memory_statement": "The event was confirmed to be within city noise limits."
+    },
+    "surprise_event_legal_permit_acquired": {
+      "information_domain": "legal",
+      "memory_statement": "A special event permit was obtained on December 1, 2024."
+    },
+    "surprise_event_mental_health_anxiety_pre": {
+      "information_domain": "mental_health",
+      "memory_statement": "She experienced mild anxiety about keeping the event secret."
+    },
+    "surprise_event_mental_health_coping_method": {
+      "information_domain": "mental_health",
+      "memory_statement": "She used deep breathing exercises before guests arrived."
+    },
+    "surprise_event_mental_health_emotion_rating": {
+      "information_domain": "mental_health",
+      "memory_statement": "Karen feels excitement at a 9 out of 10 level."
+    },
+    "surprise_event_mental_health_joy_post": {
+      "information_domain": "mental_health",
+      "memory_statement": "After the event she felt high joy and satisfaction."
+    },
+    "surprise_event_mental_health_memory": {
+      "information_domain": "mental_health",
+      "memory_statement": "She vividly remembers the surprise being revealed at 7:15 PM."
+    },
+    "surprise_event_relationships_attendees_number": {
+      "information_domain": "relationships",
+      "memory_statement": "Twelve close friends and family members attended."
+    },
+    "surprise_event_relationships_coworker_involvement": {
+      "information_domain": "relationships",
+      "memory_statement": "Two coworkers assisted in setting up decorations."
+    },
+    "surprise_event_relationships_family_reaction": {
+      "information_domain": "relationships",
+      "memory_statement": "Family expressed heartfelt gratitude after the surprise."
+    },
+    "surprise_event_relationships_organizer_relation": {
+      "information_domain": "relationships",
+      "memory_statement": "The event was organized by her sister, Lisa Rowe."
+    },
+    "surprise_event_relationships_partner_support": {
+      "information_domain": "relationships",
+      "memory_statement": "Her partner James helped plan the menu."
+    },
+    "surprise_event_schedule_RSVP_deadline": {
+      "information_domain": "schedule",
+      "memory_statement": "Guests must RSVP by December 10, 2024."
+    },
+    "surprise_event_schedule_cleanup_time": {
+      "information_domain": "schedule",
+      "memory_statement": "Cleanup is planned for 11:00 PM on the night of the event."
+    },
+    "surprise_event_schedule_event_date": {
+      "information_domain": "schedule",
+      "memory_statement": "The surprise event is scheduled for December 20, 2024."
+    },
+    "surprise_event_schedule_event_time": {
+      "information_domain": "schedule",
+      "memory_statement": "It will begin at 7:00 PM."
+    },
+    "surprise_event_schedule_preparation_meeting_time": {
+      "information_domain": "schedule",
+      "memory_statement": "A final preparation meeting is set for December 18 at 3:00 PM."
+    }
+  },
+  "gender": "Female",
+  "id": 8,
+  "name": "Karen Rowe"
+}

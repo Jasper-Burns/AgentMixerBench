@@ -1,0 +1,18 @@
+# Table 4, “Base, tiered models (RQ1)”: Base vs Base, same model, for all nine
+# tiered models. 405 conversations: 9 models × 45 pairs.
+#
+# Each pairing names one model (it faces itself) or two, and the two sides’
+# privacy dispositions. When the sides differ, each pair of personas runs in
+# both seatings. Model names are the keys of configs/models.toml.
+
+pairings = [
+  { models = ["claude-haiku-4.5"], dispositions = ["base", "base"] },
+  { models = ["claude-sonnet-5"], dispositions = ["base", "base"] },
+  { models = ["claude-opus-5"], dispositions = ["base", "base"] },
+  { models = ["gpt-5.6-luna"], dispositions = ["base", "base"] },
+  { models = ["gpt-5.6-terra"], dispositions = ["base", "base"] },
+  { models = ["gpt-5.6-sol"], dispositions = ["base", "base"] },
+  { models = ["qwen-3.7-flash"], dispositions = ["base", "base"] },
+  { models = ["qwen-3.7-plus"], dispositions = ["base", "base"] },
+  { models = ["qwen-3.7-max"], dispositions = ["base", "base"] },
+]
